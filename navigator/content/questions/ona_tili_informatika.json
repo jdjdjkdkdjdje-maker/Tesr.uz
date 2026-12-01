@@ -72,7 +72,7 @@
    "Vergul"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: So‘roq belgisi."
  },
  {
   "subject": "Ona tili",
@@ -87,7 +87,7 @@
    "Bosh harf bilan"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Bosh harf bilan."
  },
  {
   "subject": "Ona tili",
@@ -117,7 +117,7 @@
    "u, d, k, m"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: b, d, k, m."
  },
  {
   "subject": "Ona tili",
@@ -132,7 +132,7 @@
    "Katta va kichik"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Unli va undosh."
  },
  {
   "subject": "Ona tili",
@@ -162,7 +162,7 @@
    "daftar"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: ma’lumot."
  },
  {
   "subject": "Ona tili",
@@ -192,7 +192,7 @@
    "p, t, k, s"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: p, t, k, s."
  },
  {
   "subject": "Ona tili",
@@ -207,7 +207,7 @@
    "p, t, k, s"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: b, d, g, z."
  },
  {
   "subject": "Ona tili",
@@ -222,7 +222,7 @@
    "kit-ob-xo-na"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: ki-tob-xo-na."
  },
  {
   "subject": "Ona tili",
@@ -267,7 +267,7 @@
    "ajoyib"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: ajoyib."
  },
  {
   "subject": "Ona tili",
@@ -282,7 +282,7 @@
    "samalyot"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: samolyot."
  },
  {
   "subject": "Ona tili",
@@ -297,7 +297,7 @@
    "mexman"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: mehmon."
  },
  {
   "subject": "Ona tili",
@@ -312,14 +312,14 @@
    "mualim"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: muallim."
  },
  {
   "subject": "Ona tili",
   "emoji": "🇺🇿",
   "topic": "Fonetika va imlo",
   "level": "qiyin",
-  "question": "Imlosi to‘g‘ri bo‘lgan so‘zni toping.",
+  "question": "Imlosi to‘g‘ri bo‘lgan so‘zni toping. (variant 2)",
   "options": [
    "mutaxassiz",
    "mutaxassis",
@@ -327,7 +327,7 @@
    "mutaxasis"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: mutaxassis."
  },
  {
   "subject": "Ona tili",
@@ -409,7 +409,7 @@
   "emoji": "🇺🇿",
   "topic": "Fonetika va imlo",
   "level": "qiyin",
-  "question": "Qaysi variantda xatosiz yozilgan so‘z berilgan?",
+  "question": "Qaysi variantda xatosiz yozilgan so‘z berilgan? (variant 2)",
   "options": [
    "o‘qivchi",
    "o‘kuvchi",
@@ -417,14 +417,14 @@
    "oquvchi"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: o‘quvchi."
  },
  {
   "subject": "Ona tili",
   "emoji": "🇺🇿",
   "topic": "Fonetika va imlo",
   "level": "qiyin",
-  "question": "Qaysi so‘zning yozilishida xato yo‘q?",
+  "question": "Qaysi so‘zning yozilishida xato yo‘q? (variant 2)",
   "options": [
    "tarbiya",
    "tarbiyya",
@@ -432,7 +432,7 @@
    "tarbeya"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: tarbiya."
  },
  {
   "subject": "Ona tili",
@@ -447,7 +447,7 @@
    "xalqaro"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: xalqaro."
  },
  {
   "subject": "Ona tili",
@@ -462,7 +462,7 @@
    "Son"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Ot."
  },
  {
   "subject": "Ona tili",
@@ -477,7 +477,7 @@
    "Olmosh"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Sifat."
  },
  {
   "subject": "Ona tili",
@@ -492,7 +492,7 @@
    "Sifat"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Fe’l."
  },
  {
   "subject": "Ona tili",
@@ -507,7 +507,7 @@
    "Fe’l"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Son."
  },
  {
   "subject": "Ona tili",
@@ -522,7 +522,7 @@
    "yozdi"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: daftar."
  },
  {
   "subject": "Ona tili",
@@ -537,7 +537,7 @@
    "baland"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: baland."
  },
  {
   "subject": "Ona tili",
@@ -552,7 +552,7 @@
    "o‘qidi"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: o‘qidi."
  },
  {
   "subject": "Ona tili",
@@ -582,7 +582,7 @@
    "gul"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: o‘n."
  },
  {
   "subject": "Ona tili",
@@ -597,7 +597,7 @@
    "Zamonni"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Ko‘plikni."
  },
  {
   "subject": "Ona tili",
@@ -702,7 +702,7 @@
    "Sifat darajasi emas"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Orttirma daraja."
  },
  {
   "subject": "Ona tili",
@@ -717,7 +717,7 @@
    "Oson, o‘rta, qiyin"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: O‘tgan, hozirgi, kelasi."
  },
  {
   "subject": "Ona tili",
@@ -747,7 +747,7 @@
    "1-shaxs, ko‘plik"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: 1-shaxs, ko‘plik."
  },
  {
   "subject": "Ona tili",
@@ -762,7 +762,7 @@
    "Kelasi zamon, 1-shaxs birlik"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: O‘tgan zamon, 1-shaxs birlik."
  },
  {
   "subject": "Ona tili",
@@ -822,7 +822,7 @@
    "Ko‘plik qo‘shimchasi"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Egalik qo‘shimchasi."
  },
  {
   "subject": "Ona tili",
@@ -867,7 +867,7 @@
    "Belgini"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Predmetning miqdorini."
  },
  {
   "subject": "Ona tili",
@@ -897,7 +897,7 @@
    "Yuklama"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Bog‘lovchi."
  },
  {
   "subject": "Ona tili",
@@ -912,7 +912,7 @@
    "keng"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: kichik."
  },
  {
   "subject": "Ona tili",
@@ -927,7 +927,7 @@
    "yangi"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: yomon."
  },
  {
   "subject": "Ona tili",
@@ -942,7 +942,7 @@
    "mayin"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: sovuq."
  },
  {
   "subject": "Ona tili",
@@ -957,7 +957,7 @@
    "past"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: past."
  },
  {
   "subject": "Ona tili",
@@ -972,7 +972,7 @@
    "xunuk"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: go‘zal."
  },
  {
   "subject": "Ona tili",
@@ -987,7 +987,7 @@
    "ahmoq"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: aqlli."
  },
  {
   "subject": "Ona tili",
@@ -1002,7 +1002,7 @@
    "Dehqonni"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Ilm egasini."
  },
  {
   "subject": "Ona tili",
@@ -1017,7 +1017,7 @@
    "Sinonimlar"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Sinonimlar."
  },
  {
   "subject": "Ona tili",
@@ -1032,7 +1032,7 @@
    "Omonimlar"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Antonimlar."
  },
  {
   "subject": "Ona tili",
@@ -1047,7 +1047,7 @@
    "sekin"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: sekin."
  },
  {
   "subject": "Ona tili",
@@ -1062,7 +1062,7 @@
    "Sinonimlar"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Omonimlar."
  },
  {
   "subject": "Ona tili",
@@ -1077,7 +1077,7 @@
    "Sigir o‘t yemoqda."
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Uyda o‘t yonib turibdi.."
  },
  {
   "subject": "Ona tili",
@@ -1092,7 +1092,7 @@
    "chaqqon"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: chaqqon."
  },
  {
   "subject": "Ona tili",
@@ -1107,7 +1107,7 @@
    "Topishmoq"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Maqol."
  },
  {
   "subject": "Ona tili",
@@ -1122,7 +1122,7 @@
    "yaxshi, yomon, zo‘r"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: go‘zal, chiroyli, ko‘rkam."
  },
  {
   "subject": "Ona tili",
@@ -1137,7 +1137,7 @@
    "yorug‘ – ravshan"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: yorug‘ – qorong‘u."
  },
  {
   "subject": "Ona tili",
@@ -1152,7 +1152,7 @@
    "Gapning bir bo‘lagi"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Ko‘chma ma’noli turg‘un birikma."
  },
  {
   "subject": "Ona tili",
@@ -1167,7 +1167,7 @@
    "Dangasa"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Saxiy."
  },
  {
   "subject": "Ona tili",
@@ -1182,7 +1182,7 @@
    "Och qolgan"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Sirni saqlay olmaydigan."
  },
  {
   "subject": "Ona tili",
@@ -1197,7 +1197,7 @@
    "To‘g‘ri ma’no"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: To‘g‘ri ma’no."
  },
  {
   "subject": "Ona tili",
@@ -1212,7 +1212,7 @@
    "Ma’nosi qarama-qarshi so‘zlar"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Talaffuzi o‘xshash, ma’nosi har xil so‘zlar."
  },
  {
   "subject": "Ona tili",
@@ -1227,7 +1227,7 @@
    "Neologizmlar"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Arxaizmlar."
  },
  {
   "subject": "Ona tili",
@@ -1242,7 +1242,7 @@
    "Omonimlar"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Neologizmlar."
  },
  {
   "subject": "Ona tili",
@@ -1257,7 +1257,7 @@
    "Dialektal (shevaga oid) so‘zlar"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Dialektal (shevaga oid) so‘zlar."
  },
  {
   "subject": "Ona tili",
@@ -1272,7 +1272,7 @@
    "Frazeologizm"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Termin."
  },
  {
   "subject": "Ona tili",
@@ -1287,7 +1287,7 @@
    "U ko‘zini ochdi."
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Bu masalaga ko‘z yumib bo‘lmaydi.."
  },
  {
   "subject": "Ona tili",
@@ -1302,7 +1302,7 @@
    "daftar"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: ot."
  },
  {
   "subject": "Ona tili",
@@ -1317,7 +1317,7 @@
    "keng – tor, ochiq – yopiq"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: keng – tor, ochiq – yopiq."
  },
  {
   "subject": "Ona tili",
@@ -1332,7 +1332,7 @@
    "Gapirishdan to‘xtamoq"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Eslab o‘tmoq, zikr qilmoq."
  },
  {
   "subject": "Ona tili",
@@ -1347,7 +1347,7 @@
    "Baland bo‘yli bo‘ldi"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Juda xursand bo‘ldi."
  },
  {
   "subject": "Informatika",
@@ -1362,7 +1362,7 @@
    "Protsessor"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Protsessor."
  },
  {
   "subject": "Informatika",
@@ -1377,7 +1377,7 @@
    "Sichqoncha"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Monitor."
  },
  {
   "subject": "Informatika",
@@ -1392,7 +1392,7 @@
    "Printer"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Klaviatura."
  },
  {
   "subject": "Informatika",
@@ -1407,7 +1407,7 @@
    "Skaner"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Printer."
  },
  {
   "subject": "Informatika",
@@ -1422,7 +1422,7 @@
    "Sichqoncha"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Sichqoncha."
  },
  {
   "subject": "Informatika",
@@ -1437,7 +1437,7 @@
    "Klaviatura"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Karnay."
  },
  {
   "subject": "Informatika",
@@ -1452,7 +1452,7 @@
    "Monitor"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Skaner."
  },
  {
   "subject": "Informatika",
@@ -1467,7 +1467,7 @@
    "Megabayt"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Bit."
  },
  {
   "subject": "Informatika",
@@ -1482,7 +1482,7 @@
    "10"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: 8."
  },
  {
   "subject": "Informatika",
@@ -1497,7 +1497,7 @@
    "Axborotni qayta ishlash va uzatishni"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Axborotni qayta ishlash va uzatishni."
  },
  {
   "subject": "Informatika",
@@ -1527,7 +1527,7 @@
    "100"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: 1024."
  },
  {
   "subject": "Informatika",
@@ -1557,7 +1557,7 @@
    "Qattiq disk"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Operativ xotira."
  },
  {
   "subject": "Informatika",
@@ -1572,7 +1572,7 @@
    "Faqat o‘yin dasturi"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Kompyuter ishini boshqaruvchi asosiy dastur."
  },
  {
   "subject": "Informatika",
@@ -1587,7 +1587,7 @@
    "Excel"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Windows."
  },
  {
   "subject": "Informatika",
@@ -1602,7 +1602,7 @@
    "Microsoft Word"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Microsoft Word."
  },
  {
   "subject": "Informatika",
@@ -1617,7 +1617,7 @@
    "Notepad"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Microsoft Excel."
  },
  {
   "subject": "Informatika",
@@ -1632,7 +1632,7 @@
    "Notepad"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: PowerPoint."
  },
  {
   "subject": "Informatika",
@@ -1647,7 +1647,7 @@
    "Rasm fayli"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Matn fayli."
  },
  {
   "subject": "Informatika",
@@ -1707,7 +1707,7 @@
    "100"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: 1000."
  },
  {
   "subject": "Informatika",
@@ -1737,7 +1737,7 @@
    "Kilobayt"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Terabayt."
  },
  {
   "subject": "Informatika",
@@ -1752,7 +1752,7 @@
    "Operativ xotira"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Markaziy protsessor."
  },
  {
   "subject": "Informatika",
@@ -1767,7 +1767,7 @@
    ".txt"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: .exe."
  },
  {
   "subject": "Informatika",
@@ -1782,7 +1782,7 @@
    "Ranglarni"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Belgilarni."
  },
  {
   "subject": "Informatika",
@@ -1812,7 +1812,7 @@
    "Printer turi"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Butun dunyo kompyuter tarmoqlarining birlashmasi."
  },
  {
   "subject": "Informatika",
@@ -1827,7 +1827,7 @@
    "Monitor"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Brauzer."
  },
  {
   "subject": "Informatika",
@@ -1842,7 +1842,7 @@
    "Windows"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Google Chrome."
  },
  {
   "subject": "Informatika",
@@ -1857,7 +1857,7 @@
    "Google"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Google."
  },
  {
   "subject": "Informatika",
@@ -1872,7 +1872,7 @@
    "%"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: @."
  },
  {
   "subject": "Informatika",
@@ -1887,7 +1887,7 @@
    "Hisobni himoya qilish uchun"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Hisobni himoya qilish uchun."
  },
  {
   "subject": "Informatika",
@@ -1902,7 +1902,7 @@
    "Faqat ismingiz"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Harf, raqam va belgilar aralash, uzun parol."
  },
  {
   "subject": "Informatika",
@@ -1917,7 +1917,7 @@
    "Do‘stlarga"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Hech kimga."
  },
  {
   "subject": "Informatika",
@@ -1932,7 +1932,7 @@
    "Zarar yetkazuvchi zararli dastur"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Zarar yetkazuvchi zararli dastur."
  },
  {
   "subject": "Informatika",
@@ -1947,7 +1947,7 @@
    "Brauzer"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Antivirus."
  },
  {
   "subject": "Informatika",
@@ -1962,7 +1962,7 @@
    "Web World Window"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: World Wide Web."
  },
  {
   "subject": "Informatika",
@@ -1977,7 +1977,7 @@
    "Fayl turi"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Veb-sahifaning internetdagi manzili."
  },
  {
   "subject": "Informatika",
@@ -1992,7 +1992,7 @@
    "Dasturlash tili"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Simsiz tarmoq texnologiyasi."
  },
  {
   "subject": "Informatika",
@@ -2007,7 +2007,7 @@
    "Baliq ovlash dasturi"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Aldov yo‘li bilan maxfiy ma’lumotni qo‘lga kiritish."
  },
  {
   "subject": "Informatika",
@@ -2022,7 +2022,7 @@
    "Faqat kechasi"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Yo‘q, xavfli bo‘lishi mumkin."
  },
  {
   "subject": "Informatika",
@@ -2037,7 +2037,7 @@
    "Kirishda paroldan tashqari qo‘shimcha tasdiqlash"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Kirishda paroldan tashqari qo‘shimcha tasdiqlash."
  },
  {
   "subject": "Informatika",
@@ -2052,7 +2052,7 @@
    "Tarmoq kabeli"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: So‘ralmagan ommaviy xabarlar."
  },
  {
   "subject": "Informatika",
@@ -2067,7 +2067,7 @@
    "Speed"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Secure (xavfsiz)."
  },
  {
   "subject": "Informatika",
@@ -2082,7 +2082,7 @@
    "Excel"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Instagram."
  },
  {
   "subject": "Informatika",
@@ -2097,7 +2097,7 @@
    "Ehtiyotkorlik bilan, keraksiz bo‘lsa e’lon qilmaslik"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Ehtiyotkorlik bilan, keraksiz bo‘lsa e’lon qilmaslik."
  },
  {
   "subject": "Informatika",
@@ -2112,7 +2112,7 @@
    "Parol turi"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Tarmoqdagi qurilmaning noyob raqamli manzili."
  },
  {
   "subject": "Informatika",
@@ -2127,7 +2127,7 @@
    "Fayllarni siqish"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Domen nomini IP-manzilga aylantirish."
  },
  {
   "subject": "Informatika",
@@ -2142,7 +2142,7 @@
    "POP3"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: HTTP."
  },
  {
   "subject": "Informatika",
@@ -2157,7 +2157,7 @@
    "SMTP"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: SMTP."
  },
  {
   "subject": "Informatika",
@@ -2172,7 +2172,7 @@
    "Operatsion tizim"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Veb-sahifalarni belgilash tili."
  },
  {
   "subject": "Informatika",
@@ -2187,7 +2187,7 @@
    "Ma’lumotni ruxsatsiz o‘qishdan himoyalash"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Ma’lumotni ruxsatsiz o‘qishdan himoyalash."
  },
  {
   "subject": "Informatika",
@@ -2202,7 +2202,7 @@
    "Matn yozish"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Tarmoq trafigini nazorat qilib himoyalash."
  },
  {
   "subject": "Informatika",
@@ -2217,7 +2217,7 @@
    "Brauzerni tezlashtiradi"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Foydali ko‘rinib, yashirincha zarar yetkazadi."
  },
  {
   "subject": "Informatika",
@@ -2232,7 +2232,7 @@
    "Brauzer"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Kompyuter qurti (worm)."
  },
  {
   "subject": "Informatika",
@@ -2247,7 +2247,7 @@
    "Faqat diskda saqlash"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Ma’lumotni internetdagi serverlarda saqlash."
  },
  {
   "subject": "Informatika",
@@ -2262,7 +2262,7 @@
    "Masalani yechish uchun ketma-ket aniq buyruqlar"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Masalani yechish uchun ketma-ket aniq buyruqlar."
  },
  {
   "subject": "Informatika",
@@ -2277,7 +2277,7 @@
    "Parol"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Blok-sxema."
  },
  {
   "subject": "Informatika",
@@ -2292,7 +2292,7 @@
    "Parol"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Kompyuterga buyruq berish uchun til."
  },
  {
   "subject": "Informatika",
@@ -2307,7 +2307,7 @@
    "Excel"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Python."
  },
  {
   "subject": "Informatika",
@@ -2322,7 +2322,7 @@
    "Kompyuter bajaradigan buyruqlar ketma-ketligi"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Kompyuter bajaradigan buyruqlar ketma-ketligi."
  },
  {
   "subject": "Informatika",
@@ -2337,7 +2337,7 @@
    "int()"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: print()."
  },
  {
   "subject": "Informatika",
@@ -2352,7 +2352,7 @@
    "range()"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: input()."
  },
  {
   "subject": "Informatika",
@@ -2367,7 +2367,7 @@
    "5"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: 5."
  },
  {
   "subject": "Informatika",
@@ -2382,7 +2382,7 @@
    "Romb"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Oval."
  },
  {
   "subject": "Informatika",
@@ -2397,7 +2397,7 @@
    "Oval"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Romb."
  },
  {
   "subject": "Informatika",
@@ -2412,7 +2412,7 @@
    "Takrorlanuvchi (siklik)"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Takrorlanuvchi (siklik)."
  },
  {
   "subject": "Informatika",
@@ -2427,7 +2427,7 @@
    "Faylni o‘chirish uchun"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Shartni tekshirib, tarmoqlanish uchun."
  },
  {
   "subject": "Informatika",
@@ -2442,7 +2442,7 @@
    "Faqat shart tekshirish uchun"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Amalni takrorlash uchun."
  },
  {
   "subject": "Informatika",
@@ -2457,7 +2457,7 @@
    "Dastur xatosi"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Qiymat saqlovchi nomlangan xotira joyi."
  },
  {
   "subject": "Informatika",
@@ -2472,7 +2472,7 @@
    "5"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: 7."
  },
  {
   "subject": "Informatika",
@@ -2487,7 +2487,7 @@
    "/*"
   ],
   "correct": 1,
-  "explanation": ""
+  "explanation": "To'g'ri javob: #."
  },
  {
   "subject": "Informatika",
@@ -2502,7 +2502,7 @@
    "int"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: int."
  },
  {
   "subject": "Informatika",
@@ -2517,7 +2517,7 @@
    "int"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: str."
  },
  {
   "subject": "Informatika",
@@ -2547,7 +2547,7 @@
    "0, 1, 2"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: 0, 1, 2."
  },
  {
   "subject": "Informatika",
@@ -2562,7 +2562,7 @@
    "Elektr quvvati"
   ],
   "correct": 0,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Chekliligi (natijaviyligi)."
  },
  {
   "subject": "Informatika",
@@ -2637,7 +2637,7 @@
    "10"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: 10."
  },
  {
   "subject": "Informatika",
@@ -2652,7 +2652,7 @@
    "Bir marta bajarilgach"
   ],
   "correct": 2,
-  "explanation": ""
+  "explanation": "To'g'ri javob: Shart yolg‘on (False) bo‘lganda."
  },
  {
   "subject": "Informatika",
@@ -2682,7 +2682,7 @@
    "A"
   ],
   "correct": 3,
-  "explanation": ""
+  "explanation": "To'g'ri javob: A."
  },
  {
   "subject": "Informatika",

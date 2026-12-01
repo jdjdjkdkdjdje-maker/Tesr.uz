@@ -122,26 +122,62 @@ class AdminLevelCb(CallbackData, prefix="adml"):
     level: int
 
 
+class CategoryCb(CallbackData, prefix="cat"):
+    category: str
+
+
+class SubjectNameCb(CallbackData, prefix="snm"):
+    name: str  # fan nomi (bazadagi nom bilan bir xil)
+
+
 # ---------------------------------------------------------------- ReplyKeyboard
 def main_menu() -> ReplyKeyboardMarkup:
+    """Asosiy menyu — kategoriyalar va bo'limlar, mobilda ixcham."""
     kb = [
         [texts.BTN_START_TEST],
         [texts.BTN_SCHOOL, texts.BTN_ABIT],
         [texts.BTN_UNI, texts.BTN_MATERIALS],
-        [texts.BTN_EN, texts.BTN_MATH, texts.BTN_GEO],
-        [texts.BTN_HISTORY_SUBJ, texts.BTN_CHEM, texts.BTN_PHYS],
-        [texts.BTN_BIO, texts.BTN_IT, texts.BTN_LANG],
-        [texts.BTN_LAW, texts.BTN_LOGIC],
+        # Fanlar kategoriyalarda (5 qator — telefon uchun qulay)
+        [texts.BTN_CAT_STEM, texts.BTN_CAT_NATURE],
+        [texts.BTN_CAT_LANG, texts.BTN_CAT_SOCIAL],
+        [texts.BTN_CAT_LOGIC],
         [texts.BTN_RATING, texts.BTN_RESULTS],
         [texts.BTN_DAILY, texts.BTN_BONUS],
-        [texts.BTN_MISTAKES, texts.BTN_PROFILE, texts.BTN_HELP],
-        [texts.BTN_HISTORY],
+        [texts.BTN_MISTAKES, texts.BTN_PROFILE],
+        [texts.BTN_HISTORY, texts.BTN_HELP],
     ]
     return ReplyKeyboardMarkup(
         keyboard=[[KeyboardButton(text=t) for t in row] for row in kb],
         resize_keyboard=True,
         input_field_placeholder="Bo'limni tanlang…",
     )
+
+
+def category_subjects_kb(category: str) -> InlineKeyboardMarkup:
+    """Bir kategoriyadagi fanlar (inline-kartochkalar)."""
+    from .content.catalog import CATEGORIES, subjects_by_category
+
+    b = InlineKeyboardBuilder()
+    for s in subjects_by_category(category):
+        b.button(text=f"{s['emoji']} {s['name']}",
+                 callback_data=SubjectNameCb(name=s["name"]))
+    b.button(text="🔙 Kategoriyalar", callback_data=MenuCb(action="categories").pack())
+    b.button(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())
+    b.adjust(1, 2, 1)
+    return b.as_markup()
+
+
+def categories_kb() -> InlineKeyboardMarkup:
+    """Barcha fan kategoriyalari."""
+    from .content.catalog import CATEGORIES
+
+    b = InlineKeyboardBuilder()
+    for key, emoji, title in CATEGORIES:
+        b.button(text=f"{emoji} {title}", callback_data=CategoryCb(category=key))
+    b.button(text="📚 Barcha fanlar", callback_data=MenuCb(action="subjects").pack())
+    b.button(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())
+    b.adjust(1, 2, 1)
+    return b.as_markup()
 
 
 def home_kb() -> InlineKeyboardMarkup:
@@ -151,9 +187,39 @@ def home_kb() -> InlineKeyboardMarkup:
 
 # ---------------------------------------------------------------- test oqimi (eski)
 def subjects_kb(subjects: list[dict]) -> InlineKeyboardMarkup:
+    """Barcha fanlar — kategoriya sarlavhalari bilan (mobil uchun tartibli)."""
+    from .content.catalog import CATEGORIES
+
+    name_to_cat = {}
+    try:
+        from .content.catalog import CATALOG
+        for s in CATALOG:
+            name_to_cat[s["name"]] = s.get("category", "stem")
+    except Exception:  # noqa: BLE001
+        pass
+
     b = InlineKeyboardBuilder()
+    by_cat: dict[str, list[dict]] = {}
     for s in subjects:
-        b.button(text=f"{s['emoji']} {s['name']} ({s['qcount']})", callback_data=SubjectCb(subject_id=s["id"]))
+        cat = name_to_cat.get(s["name"], "other")
+        by_cat.setdefault(cat, []).append(s)
+
+    # Avval kategoriyalarga tartiblangan holda, keyin "other"
+    order = [c[0] for c in CATEGORIES] + ["other"]
+    cat_titles = {c[0]: f"{c[1]} {c[2]}" for c in CATEGORIES}
+    cat_titles["other"] = "📚 Boshqa fanlar"
+
+    for cat in order:
+        rows = by_cat.get(cat)
+        if not rows:
+            continue
+        b.button(text=f"— {cat_titles.get(cat, cat)} —",
+                 callback_data=CategoryCb(category=cat))
+        for s in rows:
+            b.button(text=f"{s['emoji']} {s['name']} ({s['qcount']})",
+                     callback_data=SubjectCb(subject_id=s["id"]))
+    b.button(text="🗂 Kategoriyalar", callback_data=MenuCb(action="categories").pack())
+    b.button(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())
     b.adjust(1)
     return b.as_markup()
 

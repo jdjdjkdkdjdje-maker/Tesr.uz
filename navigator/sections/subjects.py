@@ -44,6 +44,33 @@ for _btn, _name in texts.SUBJECT_BUTTONS:
     router.message.register(_handler, F.text == _btn)
 
 
+# ---------------------------------------------------------------- kategoriyalar
+@router.message(F.text.in_([b for b, _ in texts.CATEGORY_BUTTONS]))
+async def btn_category(message: Message, quiz: QuizService):
+    """📐 Aniq fanlar / 🌿 Tabiat / 📖 Til / 🏛 Ijtimoiy / 🧠 Mantiq — kategoriya ichi."""
+    _user(message, quiz)
+    cat = next((c for b, c in texts.CATEGORY_BUTTONS if b == message.text), None)
+    if not cat:
+        await message.answer(texts.welcome(message.from_user.first_name or ""),
+                             reply_markup=kb.main_menu())
+        return
+    from ..content.catalog import CATEGORIES, subjects_by_category
+    title = next((f"{e} {t}" for k, e, t in CATEGORIES if k == cat), cat)
+    subs = subjects_by_category(cat)
+    # Bazada mavjud fanlarni qcount bilan
+    known = {s["name"]: s for s in quiz.subjects()}
+    rows = []
+    for s in subs:
+        if s["name"] in known:
+            rows.append(known[s["name"]])
+    if not rows:
+        await message.answer(f"<b>{title}</b>\n\nHozircha bu kategoriyada fanlar yo'q.",
+                             reply_markup=kb.main_menu())
+        return
+    lines = [f"<b>{title}</b>", "", "Fanni tanlang:"]
+    await message.answer("\n".join(lines), reply_markup=kb.subjects_kb(rows))
+
+
 @router.message(F.text == texts.BTN_LANG)
 async def btn_lang(message: Message, quiz: QuizService):
     """🇺🇿 Ona tili va adabiyot — ikki fan bitta bo'limda."""

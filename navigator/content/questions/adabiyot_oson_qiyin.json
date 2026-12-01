@@ -1,0 +1,902 @@
+[
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "Abdulla Qodiriy qaysi asar muallifi?",
+  "options": [
+   "O'tkan kunlar",
+   "Shohnoma",
+   "Xamsa",
+   "Boburnoma"
+  ],
+  "correct": 0,
+  "explanation": "Abdulla Qodiriy — O'tkan kunlar romani muallifi."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "O'tkan kunlar qaysi asrda yozilgan?",
+  "options": [
+   "XX asr boshlari",
+   "XV asr",
+   "XVI asr",
+   "XIX asr boshi"
+  ],
+  "correct": 0,
+  "explanation": "1920-1930-yillarda yozilgan."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "Cho'lchning asari?",
+  "options": [
+   "Kecha va kunduz",
+   "O'tkan kunlar",
+   "Xamsa",
+   "Navoiy"
+  ],
+  "correct": 0,
+  "explanation": "Cho'lch (Qayum Ramiz) — Kecha va kunduz romani."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "Oybekning mashhur romani?",
+  "options": [
+   "Navoiy",
+   "Sarob",
+   "Xamsa",
+   "Boburnoma"
+  ],
+  "correct": 0,
+  "explanation": "Oybek — Navoiy romani muallifi."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "She'riyat",
+  "level": "oson",
+  "question": "G'afur G'ulom qaysi sohada mashhur?",
+  "options": [
+   "Shoir, yozuvchi",
+   "Rassom emas",
+   "Vazir",
+   "General"
+  ],
+  "correct": 0,
+  "explanation": "G'afur G'ulom — she'r va hikoyalar muallifi."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "Erkin Yusupov qaysi asar?",
+  "options": [
+   "Sarob hikoyasi",
+   "Xamsa",
+   "Boburnoma",
+   "Shohnoma"
+  ],
+  "correct": 0,
+  "explanation": "Erkin Yusupov — Sarob kabi asarlar muallifi."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "She'riyat",
+  "level": "oson",
+  "question": "Hamid Olimjon asari?",
+  "options": [
+   "She'rlar",
+   "Xamsa",
+   "Firdavsiy",
+   "Boburnoma"
+  ],
+  "correct": 0,
+  "explanation": "Hamid Olimjon — klassik she'riyat namunalari."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "Zulfiyaxon Xudoyberdiyeva qaysi turlarda?",
+  "options": [
+   "She'r, nasr",
+   "Faqat ilm",
+   "Faqat tarix",
+   "Faqat tarjima"
+  ],
+  "correct": 0,
+  "explanation": "Modern she'riyat vakillaridan biri."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "She'riyat",
+  "level": "oson",
+  "question": "Rahmat Aziz qaysi asar?",
+  "options": [
+   "Davr va boshqalar",
+   "Xamsa",
+   "Shohnoma",
+   "Boburnoma"
+  ],
+  "correct": 0,
+  "explanation": "Rahmat Aziz — hikoya va romanlari bilan mashhur."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "O'zbek she'riyatining klassigi — kim?",
+  "options": [
+   "Alisher Navoiy",
+   "Qodiriy emas",
+   "Cho'lch",
+   "G'ulom"
+  ],
+  "correct": 0,
+  "explanation": "Navoiy — klassik she'riyat asoschisi."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "Xamsa kimning asari?",
+  "options": [
+   "Alisher Navoiy",
+   "Firdavsiy",
+   "Bobur",
+   "Qodiriy"
+  ],
+  "correct": 0,
+  "explanation": "Xamsa — Navoiyning besh asaridan iborat to'plam."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "Shohnoma kimning?",
+  "options": [
+   "Firdavsiy",
+   "Navoiy",
+   "Bobur",
+   "Qodiriy"
+  ],
+  "correct": 0,
+  "explanation": "Firdavsiyning dostoni (foris tilida)."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "She'riyat",
+  "level": "oson",
+  "question": "Boburnoma qaysi tilda?",
+  "options": [
+   "Chag'atay (o'zbekcha)",
+   "Foris",
+   "Inglizcha",
+   "Arabcha"
+  ],
+  "correct": 0,
+  "explanation": "Bobur chag'atoy tilida yozgan."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "Badiiy asar turlari?",
+  "options": [
+   "Roman, she'r, doston, hikoya",
+   "Faqat hikoya",
+   "Faqat ilm",
+   "Faqat tarjima"
+  ],
+  "correct": 0,
+  "explanation": "Adabiyot turlari xilma-xil."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "Roman — bu?",
+  "options": [
+   "Uzun badiiy asar",
+   "Qisqa she'r",
+   "Ilmiy maqola",
+   "Yangilik"
+  ],
+  "correct": 0,
+  "explanation": "Roman — voqealar rivoji bilan uzun asar."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "Doston — bu?",
+  "options": [
+   "Qo'shib ovoz bilan aytuvchi uzun asar",
+   "Hikoya emas",
+   "Maqola",
+   "Reklama"
+  ],
+  "correct": 0,
+  "explanation": "Doston — epik asosan she'riy forma."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "Hikoya — bu?",
+  "options": [
+   "Qisqa badiiy asar",
+   "Roman",
+   "Doston",
+   "Qonun"
+  ],
+  "correct": 0,
+  "explanation": "Hikoya — bitta voqea atrofida qisqa asar."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "She'riyat",
+  "level": "oson",
+  "question": "She'rdagi o'lchov birligi?",
+  "options": [
+   "She'riy qator (satr)",
+   "Jumla emas",
+   "Sahifa",
+   "Bob"
+  ],
+  "correct": 0,
+  "explanation": "O'lchov — she'riy satr (misra)."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "Qofiya — bu?",
+  "options": [
+   "Satr oxiridagi ovoz uyg'unligi",
+   "O'lchov",
+   "Lavha",
+   "Tahmin"
+  ],
+  "correct": 0,
+  "explanation": "Qofiya she'riy shakl asoslaridan biri."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "She'riyat",
+  "level": "oson",
+  "question": "Ruboiy — bu?",
+  "options": [
+   "To'rt satrli she'r",
+   "Sekiz satr",
+   "Uzun",
+   "Ikkita"
+  ],
+  "correct": 0,
+  "explanation": "Ruboiy — 4 satr, odatda aaba qofiyasi."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "She'riyat",
+  "level": "oson",
+  "question": "Masnaviy — bu?",
+  "options": [
+   "Ikkita qatordan iborat",
+   "To'rt qator",
+   "Bitta qator",
+   "Sahifa"
+  ],
+  "correct": 0,
+  "explanation": "Har bir bayt ikki mustaqil qatordan iborat."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "She'riyat",
+  "level": "oson",
+  "question": "G'azal — bu?",
+  "options": [
+   "Aralash qofiyali she'r",
+   "Faqat 2 qator",
+   "Proza",
+   "Maqola"
+  ],
+  "correct": 0,
+  "explanation": "G'azal — badiiy she'riyatning asosiy turlaridan."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "She'riyat",
+  "level": "oson",
+  "question": "Mazmun — bu?",
+  "options": [
+   "Asar mazmuni, g'oyasi",
+   "Qofiya",
+   "O'lchov",
+   "Sahifa soni"
+  ],
+  "correct": 0,
+  "explanation": "Mazmun — asarning mazmuniy tomoni."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "She'riyat",
+  "level": "oson",
+  "question": "Tasvir — bu?",
+  "options": [
+   "Obraz yaratish usuli",
+   "Qofiya",
+   "O'lchov",
+   "Sahifa"
+  ],
+  "correct": 0,
+  "explanation": "Tasviriy vositalar: metafora, epitet va boshqalar."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "She'riyat",
+  "level": "oson",
+  "question": "Metafora — bu?",
+  "options": [
+   "Ma'nolarning o'xshatish asosida o'tkazilishi",
+   "Raqam",
+   "Savol",
+   "Javob"
+  ],
+  "correct": 0,
+  "explanation": "Metafora — badiiy tasvirning kuchli vositasi."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "She'riyat",
+  "level": "oson",
+  "question": "Epitet — bu?",
+  "options": [
+   "Sifat bilan xossani kuchaytirish",
+   "Fe'l",
+   "Raqam",
+   "Unvon"
+  ],
+  "correct": 0,
+  "explanation": "Epitet — badiiy sifat (ma'no kuchaytirgich)."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "Lavha — badiiy asarda?",
+  "options": [
+   "Voyqea qismi",
+   "Qofiya",
+   "Sahifa emas",
+   "Muqova"
+  ],
+  "correct": 0,
+  "explanation": "Lavha — asardagi alohida epizod."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "Personaj — kim?",
+  "options": [
+   "Asar qahramoni",
+   "Muallif emas",
+   "Nashriyot",
+   "Sahifa"
+  ],
+  "correct": 0,
+  "explanation": "Personaj — badiiy asar qahramoni."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "She'riyat",
+  "level": "oson",
+  "question": "Ovoz (nutq) turlari?",
+  "options": [
+   "Ichki va tashqi",
+   "Faqat tashqi",
+   "Faqat ichki",
+   "Yo'q"
+  ],
+  "correct": 0,
+  "explanation": "Ichki monolog va tashqi dialog farq qiladi."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Nasr",
+  "level": "oson",
+  "question": "Badiiy asarni kim yozadi?",
+  "options": [
+   "Muallif (yozuvchi)",
+   "Nashriyot",
+   "O'qituvchi",
+   "Nazoratchi"
+  ],
+  "correct": 0,
+  "explanation": "Badiiy asar muallif ijodining mahsuli."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Navoiyning Xamsa asarlari soni?",
+  "options": [
+   "5 ta",
+   "3 ta",
+   "7 ta",
+   "10 ta"
+  ],
+  "correct": 0,
+  "explanation": "Xamsa — besh asar to'plami."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Badoe'ul-badoe kimning?",
+  "options": [
+   "Alisher Navoiy",
+   "Firdavsiy",
+   "Bobur",
+   "Qodiriy"
+  ],
+  "correct": 0,
+  "explanation": "Xamsa asarlaridan biri."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Saddi ishq asari?",
+  "options": [
+   "Navoiy",
+   "Firdavsiy",
+   "Qodiriy",
+   "Cho'lch"
+  ],
+  "correct": 0,
+  "explanation": "Xamsa tarkibidagi asar."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Majolis-un-nafois kimning?",
+  "options": [
+   "Navoiy",
+   "Firdavsiy",
+   "Bobur",
+   "Qodiriy"
+  ],
+  "correct": 0,
+  "explanation": "Navoiyning o'zbek tilidagi asarlardan biri."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Navoiyning o'zbek tilidagi mashhur asari?",
+  "options": [
+   "Majolis-un-nafois",
+   "Xamsa (foris)",
+   "Shohnoma",
+   "Boburnoma"
+  ],
+  "correct": 0,
+  "explanation": "O'zbek tilidagi birinchi yirik badiiy asarlardan."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "O'tkan kunlar romani qahramoni asosan?",
+  "options": [
+   "Qodiriy davri hayoti",
+   "Faqat urush",
+   "Faqat maktab",
+   "Faqat saroy"
+  ],
+  "correct": 0,
+  "explanation": "Milliy mustaqillik arafasidagi ijtimoiy hayot tasvirlangan."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Kecha va kunduz kimning?",
+  "options": [
+   "Cho'lch",
+   "Qodiriy",
+   "G'ulom",
+   "Oybek"
+  ],
+  "correct": 0,
+  "explanation": "Cho'lch — Kecha va kunduz romani."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "XX asr o'zbek romani mavzulari?",
+  "options": [
+   "Milliy hayot, mustaqillik arafasi",
+   "Faqat kosmos",
+   "Faqat dengiz",
+   "Faqat sport"
+  ],
+  "correct": 0,
+  "explanation": "Milliy tarix va zamonaviy hayot asosiy mavzu."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Navoiy romani kimda?",
+  "options": [
+   "Oybek",
+   "Qodiriy",
+   "Cho'lch",
+   "G'ulom"
+  ],
+  "correct": 0,
+  "explanation": "Oybek — Navoiy romani yozuvchisi."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Oybek qaysi asrda yozgan?",
+  "options": [
+   "XX asr",
+   "XV asr",
+   "XVI asr",
+   "XIX asr boshi"
+  ],
+  "correct": 0,
+  "explanation": "Oybek (1905-1955) — XX asr yozuvchisi."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "G'afur G'ulom she'riyatida asosan?",
+  "options": [
+   "Sevgi, mehnat, Vatan",
+   "Faqat sport",
+   "Faqat ilm",
+   "Faqat sayyohlik"
+  ],
+  "correct": 0,
+  "explanation": "G'afur G'ulom lirikasi xilma-xil mavzularda."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Kuy kimning asari?",
+  "options": [
+   "G'afur G'ulom",
+   "Oybek",
+   "Qodiriy",
+   "Cho'lch"
+  ],
+  "correct": 0,
+  "explanation": "G'afur G'ulom she'riy to'plamlaridan biri."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Hamid Olimjonning mashhur lirikasi?",
+  "options": [
+   "She'rlar",
+   "Boburnoma",
+   "Xamsa",
+   "Shohnoma"
+  ],
+  "correct": 0,
+  "explanation": "Hamid Olimjon — she'riy asarlar bilan mashhur."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Zulfiyxon she'riyatida asosiy?",
+  "options": [
+   "Ayol his-tuyg'usi, Vatan",
+   "Faqat ilm",
+   "Faqat tarix",
+   "Faqat tarjima"
+  ],
+  "correct": 0,
+  "explanation": "Modern lirika vakili."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Rahmat Aziz — asosan?",
+  "options": [
+   "Hikoya va roman",
+   "Faqat she'r",
+   "Faqat tarix",
+   "Faqat lug'at"
+  ],
+  "correct": 0,
+  "explanation": "Nasr asarlari bilan mashhur."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Sarob — kimning?",
+  "options": [
+   "Erkin Yusupov",
+   "Qodiriy",
+   "Cho'lch",
+   "Oybek"
+  ],
+  "correct": 0,
+  "explanation": "Erkin Yusupov — Sarob hikoyasi."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "O'zbek adabiyotida realistik yo'nalish?",
+  "options": [
+   "Hayot haqiqatini tasvirlash",
+   "Faqat fantastika",
+   "Faqat afsona",
+   "Faqat she'r"
+  ],
+  "correct": 0,
+  "explanation": "Realizm — hayotiy tasvir yo'nalishi."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Romanda inson tasviri asosan?",
+  "options": [
+   "Karakter orqali",
+   "Raqam orqali",
+   "Sahifa orqali",
+   "Muqova orqali"
+  ],
+  "correct": 0,
+  "explanation": "Karakter — personajning ichki dunyosi."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Doston va roman farqi?",
+  "options": [
+   "Doston — asosan she'riy, roman — prozaik",
+   "Bir xil",
+   "Roman kichik",
+   "Doston proza"
+  ],
+  "correct": 0,
+  "explanation": "Forma va ifoda vositalari farq qiladi."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Qo'shib aytuvchi dostonlar qaysi asrda?",
+  "options": [
+   "Qadimdan (epik an'ana)",
+   "Faqat XX",
+   "Faqat 2020",
+   "Yo'q"
+  ],
+  "correct": 0,
+  "explanation": "Qo'shib aytuvchi an'ana — xalq ijodi bilan bog'liq."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Alpomish — bu?",
+  "options": [
+   "Doston",
+   "Roman",
+   "Maqola",
+   "Qonun"
+  ],
+  "correct": 0,
+  "explanation": "O'zbek xalq dostoni."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "G'oro'g'li — bu?",
+  "options": [
+   "Doston",
+   "Hikoya",
+   "She'r emas",
+   "Faqat she'r"
+  ],
+  "correct": 0,
+  "explanation": "Qoraqalpoq xalq dostoni."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Kumush ovoz qaysi janrda?",
+  "options": [
+   "Romans, she'riyat",
+   "Faqat ilm",
+   "Faqat tarix",
+   "Faqat tarjima"
+  ],
+  "correct": 0,
+  "explanation": "Milliy adabiyotda romans janri rivojlangan."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "She'riyatda men kim?",
+  "options": [
+   "Lirik qahramon",
+   "Faqat san'at",
+   "Faqat ilm",
+   "Faqat tarix"
+  ],
+  "correct": 0,
+  "explanation": "Lirik qahramon — she'rdagi men."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "G'oyaviy-badiiy yagona asar qanday?",
+  "options": [
+   "Badiiy vositalar orqali g'oya ifodalanadi",
+   "Faqat ilm",
+   "Faqat tarix",
+   "Faqat qonun"
+  ],
+  "correct": 0,
+  "explanation": "G'oya — asarning ruhiy mazmuni."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Badiiy asar tili qanday?",
+  "options": [
+   "Obrazli, ifodali",
+   "Faqat ilmiy",
+   "Faqat texnik",
+   "Faqat rasmiy"
+  ],
+  "correct": 0,
+  "explanation": "Badiiy til — ifodaviy vosita."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Muallif va qahramon — bu?",
+  "options": [
+   "Bir xil emas",
+   "Bir xil",
+   "Hech kim",
+   "Faqat qahramon"
+  ],
+  "correct": 0,
+  "explanation": "Muallif — yozuvchi, qahramon — asar ichidagi shaxs."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Yulduzli tunlar kimning asari?",
+  "options": [
+   "Oybek",
+   "Qodiriy",
+   "Cho'lch",
+   "G'ulom"
+  ],
+  "correct": 0,
+  "explanation": "Oybekning mashhur romani."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Adabiyotshunoslik — nima?",
+  "options": [
+   "Adabiyotni o'rganish sohasi",
+   "Rasmiy hujjat",
+   "Iqtisodiyot",
+   "Tibbiyot"
+  ],
+  "correct": 0,
+  "explanation": "Adabiy asarlarni tahlil qilish fan sohasi."
+ },
+ {
+  "subject": "Adabiyot",
+  "emoji": "📖",
+  "topic": "Shoir va ijodkorlar",
+  "level": "qiyin",
+  "question": "Sarob hikoyasi qaysi davr haqida?",
+  "options": [
+   "Qishloq hayoti, odob-axloq",
+   "Kosmos",
+   "Dengiz sayohati",
+   "Faqat sport"
+  ],
+  "correct": 0,
+  "explanation": "Erkin Yusupov ijodida ijtimoiy-ma'naviy mavzular."
+ }
+]

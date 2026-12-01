@@ -99,6 +99,34 @@ async def cb_subjects(cb: CallbackQuery, bot: Bot, quiz: QuizService, celebrator
     await _edit_or_send(cb, "📚 <b>Fanni tanlang:</b>", kb.subjects_kb(quiz.subjects()))
 
 
+@router.callback_query(kb.MenuCb.filter(F.action == "categories"))
+async def cb_categories(cb: CallbackQuery, quiz: QuizService):
+    _user(cb, quiz)
+    await cb.answer()
+    await _edit_or_send(cb, "🗂 <b>Fan kategoriyalari</b>\n\nKategoriyani tanlang:", kb.categories_kb())
+
+
+@router.callback_query(kb.CategoryCb.filter())
+async def cb_category(cb: CallbackQuery, callback_data: kb.CategoryCb, quiz: QuizService):
+    _user(cb, quiz)
+    await cb.answer()
+    from .content.catalog import CATEGORIES
+    title = next((f"{emo} {t}" for k, emo, t in CATEGORIES if k == callback_data.category), "Fanlar")
+    await _edit_or_send(cb, f"<b>{title}</b>\n\nFanni tanlang:", kb.category_subjects_kb(callback_data.category))
+
+
+@router.callback_query(kb.SubjectNameCb.filter())
+async def cb_subject_name(cb: CallbackQuery, callback_data: kb.SubjectNameCb, quiz: QuizService):
+    _user(cb, quiz)
+    s = quiz.subject_by_name(callback_data.name)
+    if not s:
+        await cb.answer("Fan topilmadi", show_alert=True)
+        return
+    await cb.answer()
+    await _edit_or_send(cb, f"{s['emoji']} <b>{texts.e(s['name'])}</b>\n\n📖 Mavzuni tanlang:",
+                        kb.topics_kb(s["id"], quiz.topics(s["id"])))
+
+
 @router.callback_query(kb.MenuCb.filter(F.action == "home"))
 async def cb_home(cb: CallbackQuery, quiz: QuizService):
     uid = _user(cb, quiz)

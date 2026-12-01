@@ -1,4 +1,12 @@
-"""Fanlar, mavzular va bazani boshlang'ich to'ldirish (seed) / import."""
+"""Fanlar, mavzular va bazani boshlang'ich to'ldirish (seed) / import.
+
+Kategoriyalar:
+  stem     — Aniq fanlar (matematika, fizika, kimyo, informatika)
+  nature   — Tabiat fanlari (biologiya, geografiya)
+  lang     — Til va adabiyot
+  social   — Ijtimoiy fanlar (tarix, huquq)
+  logic    — Mantiqiy savollar
+"""
 from __future__ import annotations
 
 import json
@@ -16,36 +24,78 @@ LEVEL_ALIASES = {
     "3": 3, "qiyin": 3, "hard": 3,
 }
 
+# Kategoriyalar: (kalit, emoji, nom)
+CATEGORIES: list[tuple[str, str, str]] = [
+    ("stem", "📐", "Aniq fanlar"),
+    ("nature", "🌿", "Tabiat fanlari"),
+    ("lang", "🔤", "Til va adabiyot"),
+    ("social", "🏛", "Ijtimoiy fanlar"),
+    ("logic", "🧠", "Mantiq va masalalar"),
+]
+
+# topic → generator yoki None (JSON / admin import)
 CATALOG: list[dict[str, Any]] = [
-    {"name": "Matematika", "emoji": "🧮", "topics": [
+    # ---------------- Aniq fanlar ----------------
+    {"name": "Matematika", "emoji": "🧮", "category": "stem", "topics": [
         ("Arifmetika", "math.arithmetic"), ("Foizlar", "math.percent"),
         ("Tenglamalar", "math.equation"), ("Geometriya", "math.geometry"),
     ]},
-    {"name": "Ingliz tili", "emoji": "🇬🇧", "topics": [
-        ("So‘z boyligi", "en.words"), ("Noto‘g‘ri fe’llar", "en.verbs"),
+    {"name": "Fizika", "emoji": "⚛️", "category": "stem", "topics": [
+        ("Mexanika va energiya", None),
+        ("Elektr va optika", None),
     ]},
-    {"name": "Geografiya", "emoji": "🌍", "topics": [("Davlatlar poytaxtlari", "geo.capitals")]},
-    {"name": "Tarix", "emoji": "🏛", "topics": [("O‘zbekiston tarixi", None)]},
-    {"name": "Mantiqiy savollar", "emoji": "🧠", "topics": [
-        ("Mantiqiy masalalar", "logic.puzzles"),
+    {"name": "Kimyo", "emoji": "🧪", "category": "stem", "topics": [
+        ("Kimyoviy asoslar", None),
+        ("Reaksiyalar va hisoblar", None),
     ]},
-    # Quyidagi fanlar savollar JSON seed / admin import orqali to'ldiriladi
-    {"name": "Ona tili", "emoji": "🇺🇿", "topics": [
-        ("Fonetika va imlo", None), ("So‘z turkumlari", None), ("Leksika va ma’no", None),
-    ]},
-    {"name": "Adabiyot", "emoji": "📚", "topics": [("Badiiy asarlar", None)]},
-    {"name": "Informatika", "emoji": "💻", "topics": [
-        ("Kompyuter asoslari", None), ("Internet va xavfsizlik", None),
+    {"name": "Informatika", "emoji": "💻", "category": "stem", "topics": [
+        ("Kompyuter asoslari", None),
+        ("Internet va xavfsizlik", None),
         ("Algoritm va dasturlash", None),
     ]},
-    {"name": "Kimyo", "emoji": "🧪", "topics": []},
-    {"name": "Fizika", "emoji": "⚛️", "topics": []},
-    {"name": "Biologiya", "emoji": "🧬", "topics": []},
-    {"name": "Huquq", "emoji": "📜", "topics": []},
+    # ---------------- Tabiat fanlari ----------------
+    {"name": "Biologiya", "emoji": "🧬", "category": "nature", "topics": [
+        ("Hujayra va tizimlar", None),
+        ("O‘simlik va hayvonlar", None),
+        ("Genetika va ekologiya", None),
+    ]},
+    {"name": "Geografiya", "emoji": "🌍", "category": "nature", "topics": [
+        ("Davlatlar poytaxtlari", "geo.capitals"),
+        ("Tabiat va iqlim", None),
+    ]},
+    # ---------------- Til va adabiyot ----------------
+    {"name": "Ingliz tili", "emoji": "🇬🇧", "category": "lang", "topics": [
+        ("So‘z boyligi", "en.words"), ("Noto‘g‘ri fe’llar", "en.verbs"),
+    ]},
+    {"name": "Ona tili", "emoji": "🇺🇿", "category": "lang", "topics": [
+        ("Fonetika va imlo", None), ("So‘z turkumlari", None),
+        ("Leksika va ma’no", None),
+    ]},
+    {"name": "Adabiyot", "emoji": "📚", "category": "lang", "topics": [
+        ("Badiiy asarlar", None),
+        ("Shoir va ijodkorlar", None),
+    ]},
+    # ---------------- Ijtimoiy fanlar ----------------
+    {"name": "Tarix", "emoji": "🏛", "category": "social", "topics": [
+        ("O‘zbekiston tarixi", None),
+        ("Jahon tarixi", None),
+    ]},
+    {"name": "Huquq", "emoji": "📜", "category": "social", "topics": [
+        ("Huquq asoslari", None),
+        ("Konstitutsiya va fuqarolik", None),
+    ]},
+    # ---------------- Mantiq ----------------
+    {"name": "Mantiqiy savollar", "emoji": "🧠", "category": "logic", "topics": [
+        ("Mantiqiy masalalar", "logic.puzzles"),
+    ]},
 ]
 
 SEED_PER_LEVEL = 60  # cheksiz generatorlar uchun boshlang'ich hajm
 QUESTIONS_DIR = Path(__file__).parent / "questions"
+
+
+def subjects_by_category(category: str) -> list[dict[str, Any]]:
+    return [s for s in CATALOG if s.get("category") == category]
 
 
 def generate_for(db: Database, topic_id: int, level: int, count: int, source: str = "generated",
@@ -94,7 +144,7 @@ def seed(db: Database) -> dict[str, int]:
                 stats[f"{subj['name']}/{tname}/{level}"] = generate_for(db, tid, level, max(need, 0), "seed", rng)
     if QUESTIONS_DIR.exists():
         for f in sorted(QUESTIONS_DIR.glob("*.json")):
-            added, _ = import_questions(db, json.loads(f.read_text(encoding="utf-8")), source=f"file:{f.name}")
+            added, _errs = import_questions(db, json.loads(f.read_text(encoding="utf-8")), source=f"file:{f.name}")
             stats[f.name] = added
     return stats
 
@@ -103,7 +153,7 @@ def import_questions(db: Database, items: list[dict[str, Any]], source: str = "i
     """JSON ro'yxatdan savollar qo'shadi.
 
     Format::
-        [{"subject": "Tarix", "topic": "Amir Temur", "level": "oson",
+        [{"subject": "Tarix", "topic": "O‘zbekiston tarixi", "level": "oson",
           "question": "...", "options": ["A", "B", "C", "D"], "correct": 0,
           "explanation": "..."}]
 
@@ -126,6 +176,10 @@ def import_questions(db: Database, items: list[dict[str, Any]], source: str = "i
             if isinstance(correct, str) and not correct.isdigit():
                 correct = options.index(correct.strip())
             correct = int(correct)
+            if not 0 <= correct < len(options):
+                raise ValueError("correct indeksi variantlar chegarasida emas")
+            if len(set(o.lower() for o in options)) != len(options):
+                raise ValueError("variantlar takrorlanmoqda")
             existing = db.one("SELECT emoji FROM subjects WHERE name = ?", (subject,))
             sid = db.ensure_subject(subject, it.get("emoji") or (existing["emoji"] if existing else "📘"), 100)
             tid = db.ensure_topic(sid, topic, None, 100)
