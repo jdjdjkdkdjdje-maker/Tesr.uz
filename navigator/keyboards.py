@@ -5,7 +5,7 @@ from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup, KeyboardBu
 from aiogram.utils.keyboard import InlineKeyboardBuilder
 
 from . import texts
-from .config import OPTION_LETTERS
+from .config import ABIT_SIZES, OPTION_LETTERS
 from .content.catalog import LEVELS
 
 
@@ -51,21 +51,105 @@ class MistakesCb(CallbackData, prefix="m"):
 
 
 class MenuCb(CallbackData, prefix="menu"):
-    action: str  # subjects | mistakes
+    action: str  # subjects | mistakes | home
 
 
+# ---------------------------------------------------------------- yangi CallbackData
+class ClassCb(CallbackData, prefix="cls"):
+    class_no: int
+
+
+class SchoolSubjectCb(CallbackData, prefix="ss"):
+    class_no: int
+    subject_id: int
+
+
+class AbitStepCb(CallbackData, prefix="abit"):
+    action: str  # menu | mandatory | rating
+
+
+class AbitComboCb(CallbackData, prefix="ac"):
+    key: str
+
+
+class AbitLevelCb(CallbackData, prefix="al"):
+    key: str
+    level: int
+
+
+class AbitSizeCb(CallbackData, prefix="asz"):
+    key: str
+    level: int
+    size: int
+
+
+class UniListCb(CallbackData, prefix="ul"):
+    kind: str  # u | i | a | all
+
+
+class UniCb(CallbackData, prefix="uni"):
+    uni_id: int
+
+
+class DirCb(CallbackData, prefix="dir"):
+    dir_id: int
+
+
+class PageCb(CallbackData, prefix="pg"):
+    what: str  # uni
+    kind: str
+    page: int
+
+
+class ClaimCb(CallbackData, prefix="claim"):
+    task: str
+
+
+class SetClassCb(CallbackData, prefix="setc"):
+    class_no: int
+
+
+class SetGoalCb(CallbackData, prefix="setg"):
+    goal: str
+
+
+class AdminCb(CallbackData, prefix="adm"):
+    action: str
+    data: int = 0
+
+
+class AdminLevelCb(CallbackData, prefix="adml"):
+    level: int
+
+
+# ---------------------------------------------------------------- ReplyKeyboard
 def main_menu() -> ReplyKeyboardMarkup:
+    kb = [
+        [texts.BTN_START_TEST],
+        [texts.BTN_SCHOOL, texts.BTN_ABIT],
+        [texts.BTN_UNI, texts.BTN_MATERIALS],
+        [texts.BTN_EN, texts.BTN_MATH, texts.BTN_GEO],
+        [texts.BTN_HISTORY_SUBJ, texts.BTN_CHEM, texts.BTN_PHYS],
+        [texts.BTN_BIO, texts.BTN_IT, texts.BTN_LANG],
+        [texts.BTN_LAW, texts.BTN_LOGIC],
+        [texts.BTN_RATING, texts.BTN_RESULTS],
+        [texts.BTN_DAILY, texts.BTN_BONUS],
+        [texts.BTN_MISTAKES, texts.BTN_PROFILE, texts.BTN_HELP],
+        [texts.BTN_HISTORY],
+    ]
     return ReplyKeyboardMarkup(
-        keyboard=[
-            [KeyboardButton(text=texts.BTN_START_TEST)],
-            [KeyboardButton(text=texts.BTN_MISTAKES)],
-            [KeyboardButton(text=texts.BTN_PROFILE), KeyboardButton(text=texts.BTN_HISTORY)],
-            [KeyboardButton(text=texts.BTN_HELP)],
-        ],
+        keyboard=[[KeyboardButton(text=t) for t in row] for row in kb],
         resize_keyboard=True,
+        input_field_placeholder="Bo'limni tanlang…",
     )
 
 
+def home_kb() -> InlineKeyboardMarkup:
+    return InlineKeyboardMarkup(inline_keyboard=[
+        [InlineKeyboardButton(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())]])
+
+
+# ---------------------------------------------------------------- test oqimi (eski)
 def subjects_kb(subjects: list[dict]) -> InlineKeyboardMarkup:
     b = InlineKeyboardBuilder()
     for s in subjects:
@@ -101,7 +185,7 @@ def answers_kb(test_id: int, pos: int, n_options: int) -> InlineKeyboardMarkup:
 
 
 def next_kb(test_id: int, is_last: bool = False) -> InlineKeyboardMarkup:
-    text = "🏁 Natijani ko‘rish" if is_last else "➡️ Keyingi savol"
+    text = "🏁 Natijani ko'rish" if is_last else "➡️ Keyingi savol"
     return InlineKeyboardMarkup(inline_keyboard=[[InlineKeyboardButton(text=text,
                                                                        callback_data=NextCb(test_id=test_id).pack())]])
 
@@ -119,10 +203,11 @@ def not_enough_kb(subject_id: int, topic_id: int, level: int, can_generate: bool
     if can_generate:
         b.button(text="🤖 Yangi savollar yaratish",
                  callback_data=FillCb(action="gen", subject_id=subject_id, topic_id=topic_id, level=level))
-    b.button(text="📥 Bazani to‘ldirish",
+    b.button(text="📥 Bazani to'ldirish",
              callback_data=FillCb(action="import", subject_id=subject_id, topic_id=topic_id, level=level))
     b.button(text="🔙 Boshqa daraja", callback_data=TopicCb(subject_id=subject_id, topic_id=topic_id))
     b.button(text="🔙 Boshqa mavzu", callback_data=SubjectCb(subject_id=subject_id))
+    b.button(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())
     b.adjust(1)
     return b.as_markup()
 
@@ -132,6 +217,7 @@ def after_summary_kb(has_mistakes: bool) -> InlineKeyboardMarkup:
     b.button(text="📝 Yangi test", callback_data=MenuCb(action="subjects"))
     if has_mistakes:
         b.button(text="🔁 Xatolarim ustida ishlash", callback_data=MenuCb(action="mistakes"))
+    b.button(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())
     b.adjust(1)
     return b.as_markup()
 
@@ -139,4 +225,209 @@ def after_summary_kb(has_mistakes: bool) -> InlineKeyboardMarkup:
 def mistakes_kb() -> InlineKeyboardMarkup:
     b = InlineKeyboardBuilder()
     b.button(text="▶️ Xatolarni qayta ishlash", callback_data=MistakesCb(action="start"))
+    b.button(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())
     return b.as_markup()
+
+
+# ---------------------------------------------------------------- maktab
+def classes_kb() -> InlineKeyboardMarkup:
+    b = InlineKeyboardBuilder()
+    for c in range(1, 12):
+        b.button(text=f"{c}-sinf", callback_data=ClassCb(class_no=c))
+    b.adjust(4)
+    b.button(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())
+    b.adjust(4, 1)
+    return b.as_markup()
+
+
+def school_subjects_kb(class_no: int, subjects: list[dict]) -> InlineKeyboardMarkup:
+    b = InlineKeyboardBuilder()
+    for s in subjects:
+        b.button(text=f"{s['emoji']} {s['name']} ({s['qcount']})",
+                 callback_data=SchoolSubjectCb(class_no=class_no, subject_id=s["id"]))
+    b.button(text="🔙 Sinf tanlash", callback_data=MenuCb(action="school").pack())
+    b.adjust(1)
+    return b.as_markup()
+
+
+# ---------------------------------------------------------------- abituriyentlar
+def abit_menu_kb() -> InlineKeyboardMarkup:
+    return InlineKeyboardMarkup(inline_keyboard=[
+        [InlineKeyboardButton(text="📋 Majburiy fanlar", callback_data=AbitStepCb(action="mandatory").pack())],
+        [InlineKeyboardButton(text="📚 Fan majmuasini tanlash", callback_data=AbitStepCb(action="combos").pack())],
+        [InlineKeyboardButton(text="⏱ Sinov testi (30/60/90)", callback_data=AbitStepCb(action="sizes").pack())],
+        [InlineKeyboardButton(text="🏆 Abituriyent reytingi", callback_data=AbitStepCb(action="rating").pack())],
+        [InlineKeyboardButton(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())],
+    ])
+
+
+def abit_combos_kb() -> InlineKeyboardMarkup:
+    b = InlineKeyboardBuilder()
+    from .config import ABIT_COMBOS
+    for c in ABIT_COMBOS:
+        b.button(text=f"🎯 {c['name']}", callback_data=AbitComboCb(key=c["key"]))
+    b.button(text="🔙 Abituriyentlar", callback_data=AbitStepCb(action="menu").pack())
+    b.adjust(1)
+    return b.as_markup()
+
+
+def abit_levels_kb(key: str) -> InlineKeyboardMarkup:
+    b = InlineKeyboardBuilder()
+    for lvl, name in LEVELS.items():
+        b.button(text=name, callback_data=AbitLevelCb(key=key, level=lvl))
+    b.button(text="🔙 Majmua tanlash", callback_data=AbitStepCb(action="combos").pack())
+    b.adjust(3, 1)
+    return b.as_markup()
+
+
+def abit_sizes_kb(key: str, level: int) -> InlineKeyboardMarkup:
+    b = InlineKeyboardBuilder()
+    for size, sec in ABIT_SIZES.items():
+        b.button(text=f"📝 {size} savol · {sec // 60} daq",
+                 callback_data=AbitSizeCb(key=key, level=level, size=size))
+    b.button(text="🔙 Daraja tanlash", callback_data=AbitLevelCb(key=key, level=level).pack())
+    b.adjust(1)
+    return b.as_markup()
+
+
+# ---------------------------------------------------------------- universitetlar
+def uni_menu_kb() -> InlineKeyboardMarkup:
+    return InlineKeyboardMarkup(inline_keyboard=[
+        [InlineKeyboardButton(text="🏛 Universitetlar", callback_data=UniListCb(kind="u").pack())],
+        [InlineKeyboardButton(text="🏗 Institutlar", callback_data=UniListCb(kind="i").pack())],
+        [InlineKeyboardButton(text="📚 Barchasi", callback_data=UniListCb(kind="all").pack())],
+        [InlineKeyboardButton(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())],
+    ])
+
+
+def uni_list_kb(kind: str, rows: list[dict], page: int = 0, per_page: int = 8) -> InlineKeyboardMarkup:
+    b = InlineKeyboardBuilder()
+    total_pages = max(1, (len(rows) + per_page - 1) // per_page)
+    page = max(0, min(page, total_pages - 1))
+    for u in rows[page * per_page:(page + 1) * per_page]:
+        b.button(text=f"{u['name']} ({u['dcount']})",
+                 callback_data=UniCb(uni_id=u["id"]))
+    nav: list[InlineKeyboardButton] = []
+    if page > 0:
+        nav.append(InlineKeyboardButton(text="⬅️", callback_data=PageCb(what="uni", kind=kind, page=page - 1).pack()))
+    if page < total_pages - 1:
+        nav.append(InlineKeyboardButton(text="➡️", callback_data=PageCb(what="uni", kind=kind, page=page + 1).pack()))
+    if nav:
+        b.row(*nav)
+    b.button(text="🔙 Bo'lim", callback_data=MenuCb(action="uni").pack())
+    b.adjust(1)
+    return b.as_markup()
+
+
+def uni_detail_kb(uni_id: int, has_dirs: bool) -> InlineKeyboardMarkup:
+    b = InlineKeyboardBuilder()
+    if has_dirs:
+        b.button(text="📚 Yo'nalishlar", callback_data=UniCb(uni_id=uni_id))  # uni sahifasida ro'yxat
+    b.button(text="🔙 Ro'yxat", callback_data=UniListCb(kind="all").pack())
+    b.button(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())
+    b.adjust(1)
+    return b.as_markup()
+
+
+def dir_list_kb(uni_id: int, dirs: list[dict]) -> InlineKeyboardMarkup:
+    b = InlineKeyboardBuilder()
+    for d in dirs:
+        b.button(text=f"📚 {d['name']}", callback_data=DirCb(dir_id=d["id"]))
+    b.button(text="🔙 Universitet", callback_data=UniCb(uni_id=uni_id).pack())
+    b.adjust(1)
+    return b.as_markup()
+
+
+def dir_detail_kb(dir_id: int, uni_id: int) -> InlineKeyboardMarkup:
+    b = InlineKeyboardBuilder()
+    b.button(text="🔙 Yo'nalishlar", callback_data=UniCb(uni_id=uni_id).pack())
+    b.button(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())
+    b.adjust(1)
+    return b.as_markup()
+
+
+# ---------------------------------------------------------------- darsliklar
+def materials_kb() -> InlineKeyboardMarkup:
+    b = InlineKeyboardBuilder()
+    for c in range(1, 12):
+        b.button(text=f"{c}-sinf", callback_data=ClassCb(class_no=100 + c))  # 101..111 = darsliklar
+    b.adjust(4)
+    b.button(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())
+    b.adjust(4, 1)
+    return b.as_markup()
+
+
+# ---------------------------------------------------------------- reyting / natija / kunlik / bonus
+def results_kb() -> InlineKeyboardMarkup:
+    return InlineKeyboardMarkup(inline_keyboard=[
+        [InlineKeyboardButton(text="📈 Grafikni yangilash", callback_data=MenuCb(action="results").pack())],
+        [InlineKeyboardButton(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())],
+    ])
+
+
+def daily_kb(progress: dict[str, tuple[int, int]], claimed: set[str]) -> InlineKeyboardMarkup:
+    from .config import DAILY_TASKS
+    titles = {k: m for k, m, _ in DAILY_TASKS}
+    b = InlineKeyboardBuilder()
+    for key, (cur, target) in progress.items():
+        title = titles.get(key, key)
+        if key in claimed:
+            b.button(text=f"✅ {title}", callback_data=ClaimCb(task=key))  # allaqachon olingan
+        elif cur >= target:
+            b.button(text=f"🎁 Bonusni olish: {title}", callback_data=ClaimCb(task=key))
+        else:
+            b.button(text=f"⬜ {title} ({cur}/{target})", callback_data=ClaimCb(task=key))
+    b.button(text="🔄 Yangilash", callback_data=MenuCb(action="daily").pack())
+    b.button(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())
+    b.adjust(1)
+    return b.as_markup()
+
+
+def bonus_kb() -> InlineKeyboardMarkup:
+    return InlineKeyboardMarkup(inline_keyboard=[
+        [InlineKeyboardButton(text="🔄 Yangilash", callback_data=MenuCb(action="bonus").pack())],
+        [InlineKeyboardButton(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())],
+    ])
+
+
+def profile_kb(p: dict) -> InlineKeyboardMarkup:
+    b = InlineKeyboardBuilder()
+    b.button(text="🏫 Sinfni tanlash", callback_data=MenuCb(action="setclass"))
+    b.button(text="🎯 Maqsadni tanlash", callback_data=MenuCb(action="setgoal"))
+    b.button(text=texts.BTN_HISTORY, callback_data=MenuCb(action="history"))
+    b.button(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())
+    b.adjust(2, 2)
+    return b.as_markup()
+
+
+def setclass_kb() -> InlineKeyboardMarkup:
+    b = InlineKeyboardBuilder()
+    for c in range(1, 12):
+        b.button(text=str(c), callback_data=SetClassCb(class_no=c))
+    b.adjust(6, 5, 1)
+    return b.as_markup()
+
+
+GOALS = ["Maktabni a'lo bitirish", "Oliy ta'limga kirish", "Fan olimpiadasi", "Kunlik bilimni oshirish"]
+
+
+def setgoal_kb() -> InlineKeyboardMarkup:
+    b = InlineKeyboardBuilder()
+    for g in GOALS:
+        b.button(text=g, callback_data=SetGoalCb(goal=g))
+    b.adjust(1)
+    return b.as_markup()
+
+
+# ---------------------------------------------------------------- admin
+def admin_kb() -> InlineKeyboardMarkup:
+    return InlineKeyboardMarkup(inline_keyboard=[
+        [InlineKeyboardButton(text="➕ Yangi savol", callback_data=AdminCb(action="addq").pack()),
+         InlineKeyboardButton(text="🗑 Savol o'chirish", callback_data=AdminCb(action="delq").pack())],
+        [InlineKeyboardButton(text="📡 Ommaviy xabar", callback_data=AdminCb(action="broadcast").pack()),
+         InlineKeyboardButton(text="🚫 Bloklash", callback_data=AdminCb(action="block").pack())],
+        [InlineKeyboardButton(text="🏫 Universitetlar", callback_data=AdminCb(action="unis").pack()),
+         InlineKeyboardButton(text="➕ Universitet", callback_data=AdminCb(action="adduni").pack())],
+        [InlineKeyboardButton(text="📈 Statistika", callback_data=AdminCb(action="stats").pack())],
+        [InlineKeyboardButton(text=texts.BTN_HOME, callback_data=MenuCb(action="home").pack())],
+    ])

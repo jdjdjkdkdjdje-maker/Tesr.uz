@@ -26,6 +26,22 @@ CATALOG: list[dict[str, Any]] = [
     ]},
     {"name": "Geografiya", "emoji": "🌍", "topics": [("Davlatlar poytaxtlari", "geo.capitals")]},
     {"name": "Tarix", "emoji": "🏛", "topics": [("O‘zbekiston tarixi", None)]},
+    {"name": "Mantiqiy savollar", "emoji": "🧠", "topics": [
+        ("Mantiqiy masalalar", "logic.puzzles"),
+    ]},
+    # Quyidagi fanlar savollar JSON seed / admin import orqali to'ldiriladi
+    {"name": "Ona tili", "emoji": "🇺🇿", "topics": [
+        ("Fonetika va imlo", None), ("So‘z turkumlari", None), ("Leksika va ma’no", None),
+    ]},
+    {"name": "Adabiyot", "emoji": "📚", "topics": [("Badiiy asarlar", None)]},
+    {"name": "Informatika", "emoji": "💻", "topics": [
+        ("Kompyuter asoslari", None), ("Internet va xavfsizlik", None),
+        ("Algoritm va dasturlash", None),
+    ]},
+    {"name": "Kimyo", "emoji": "🧪", "topics": []},
+    {"name": "Fizika", "emoji": "⚛️", "topics": []},
+    {"name": "Biologiya", "emoji": "🧬", "topics": []},
+    {"name": "Huquq", "emoji": "📜", "topics": []},
 ]
 
 SEED_PER_LEVEL = 60  # cheksiz generatorlar uchun boshlang'ich hajm

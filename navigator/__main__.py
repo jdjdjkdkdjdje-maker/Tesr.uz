@@ -1,4 +1,7 @@
-"""Ishga tushirish: ``python -m navigator``"""
+"""Ishga tushirish: ``python bot.py`` yoki ``python -m navigator``.
+
+Render Start Command: ``python bot.py``
+"""
 from __future__ import annotations
 
 import asyncio
@@ -17,8 +20,11 @@ from .content.catalog import seed
 from .db import Database
 from .effects import Celebrator
 from .fireworks import ensure_fireworks
-from .handlers import router
+from .handlers import router as handlers_router
 from .quiz import QuizService
+from .sections import abit, admin, materials, school, social, subjects, uni
+
+log = logging.getLogger(__name__)
 
 
 def build(config: Config, bot: Bot | None = None) -> tuple[Dispatcher, Bot, Database, Celebrator]:
@@ -26,15 +32,47 @@ def build(config: Config, bot: Bot | None = None) -> tuple[Dispatcher, Bot, Data
     seed(db)
     bot = bot or Bot(config.bot_token, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
     try:
-        gifs = ensure_fireworks()
+        gifs = ensure_fireworks() if os.getenv("USE_GIF", "0").strip() in ("1", "true", "True") else []
     except Exception:  # noqa: BLE001 — GIF yaratilmasa ham bot ishlayveradi (matnli effekt)
         logging.exception("Salyut GIF yaratilmadi")
         gifs = []
     celebrator = Celebrator(bot, db, config, gifs)
-    dp = Dispatcher(quiz=QuizService(db), celebrator=celebrator, config=config)
-    if router.parent_router is not None:  # build() qayta chaqirilganda (masalan, testlarda)
-        router._parent_router = None
-    dp.include_router(router)
+    dp = Dispatcher(
+        quiz=QuizService(db),
+        celebrator=celebrator,
+        config=config,
+        db=db,
+    )
+
+    # Bloklangan foydalanuvchilar uchun oddiy himoya
+    @dp.update.outer_middleware()
+    async def _block_guard(handler, event, data):
+        user = event.from_user
+        if user is not None and db.is_blocked(user.id):
+            msg = event.message or (event.callback_query.message if event.callback_query else None)
+            if msg is not None:
+                from .texts import BLOCKED_NOTICE
+                try:
+                    await msg.answer(BLOCKED_NOTICE)
+                except Exception:  # noqa: BLE001
+                    pass
+            if event.callback_query is not None:
+                try:
+                    await event.callback_query.answer("⛔ Bloklangansiz", show_alert=True)
+                except Exception:  # noqa: BLE001
+                    pass
+            return None
+        return await handler(event, data)
+
+    # Barcha bo'lim routerlari
+    if handlers_router.parent_router is not None:  # build() qayta chaqirilganda
+        handlers_router._parent_router = None
+    dp.include_router(handlers_router)
+    for section in (school, abit, uni, materials, subjects, social, admin):
+        r = section.router
+        if r.parent_router is not None:
+            r._parent_router = None
+        dp.include_router(r)
     return dp, bot, db, celebrator
 
 
@@ -59,7 +97,11 @@ async def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
     config = Config.from_env()
     if not config.bot_token:
-        sys.exit("BOT_TOKEN topilmadi. .env faylini yarating (.env.example ga qarang).")
+        # .env / token.txt — Render uchun env orqali beriladi
+        if os.path.exists("token.txt"):
+            config.bot_token = open("token.txt", encoding="utf-8").read().strip()
+    if not config.bot_token:
+        sys.exit("BOT_TOKEN topilmadi. .env faylini yarating yoki BOT_TOKEN muhit o'zgaruvchisini bering.")
     dp, bot, db, celebrator = build(config)
     health = await _start_health_server()
     try:
@@ -70,8 +112,13 @@ async def main() -> None:
             BotCommand(command="mistakes", description="Xatolarim ustida ishlash"),
             BotCommand(command="profile", description="Profil va umumiy ball"),
             BotCommand(command="history", description="Test tarixi"),
+            BotCommand(command="rating", description="Reyting"),
+            BotCommand(command="result", description="Mening natijalarim"),
+            BotCommand(command="daily", description="Kunlik vazifalar"),
+            BotCommand(command="admin", description="Admin panel"),
             BotCommand(command="help", description="Yordam"),
         ])
+        print("Bot ishga tushdi — /start yuboring", flush=True)
         await dp.start_polling(bot)
     finally:
         if health is not None:
@@ -80,5 +127,27 @@ async def main() -> None:
         await bot.session.close()
 
 
+def run_forever() -> None:
+    """Bot.py uchun barqaror ishga tushirish (xatodan keyin qayta urinish)."""
+    try:
+        sys.stdout.reconfigure(line_buffering=True)
+    except Exception:  # noqa: BLE001
+        pass
+    while True:
+        try:
+            asyncio.run(main())
+            break
+        except (KeyboardInterrupt, SystemExit):
+            raise
+        except BaseException as e:  # noqa: BLE001
+            import traceback
+            print("XATO:", repr(e), flush=True)
+            traceback.print_exc(file=sys.stdout)
+            sys.stdout.flush()
+            print("5 soniyadan keyin qayta uriniladi...", flush=True)
+            import time
+            time.sleep(5)
+
+
 if __name__ == "__main__":
-    asyncio.run(main())
+    run_forever()
