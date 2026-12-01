@@ -296,3 +296,146 @@ def test_no_hardcoded_token_in_sources():
     for p in list(ROOT.glob("*.py")) + list((ROOT / "navigator").rglob("*.py")):
         text = p.read_text(encoding="utf-8", errors="ignore")
         assert not pat.search(text), f"Token topildi: {p}"
+
+
+# ---------------------------------------------------------------- Update / middleware
+def _make_user(uid: int = 42, name: str = "Test"):
+    from aiogram.types import User
+    return User(id=uid, is_bot=False, first_name=name)
+
+
+def _make_message(uid: int = 42):
+    from aiogram.types import Chat, Message
+    return Message(message_id=1, date=1, chat=Chat(id=uid, type="private"),
+                   from_user=_make_user(uid))
+
+
+def test_update_has_no_from_user_attr():
+    """Ildiz sabab: aiogram 3 Update'da from_user attribute YO'Q."""
+    from aiogram.types import Update
+    assert not hasattr(Update, "from_user")
+    assert "from_user" not in Update.model_fields
+
+
+def test_extract_user_from_all_update_types():
+    """_extract_user_and_reply barcha update turlaridan user oladi."""
+    from aiogram.types import CallbackQuery, Chat, ChatMemberUpdated, ChatMemberMember, Update
+    from navigator.__main__ import _extract_user_and_reply
+
+    def _cmu(uid: int) -> ChatMemberUpdated:
+        # aiogram 3 da my_chat_member va chat_member uchun bitta ChatMemberUpdated
+        from aiogram.types import ChatMemberBanned, ChatMemberMember
+        bot_user = _make_user(999, "Bot")
+        return ChatMemberUpdated(
+            date=1, chat=Chat(id=uid, type="private"), from_user=_make_user(uid),
+            old_chat_member=ChatMemberMember(user=bot_user, status="member"),
+            new_chat_member=ChatMemberBanned(user=bot_user, status="kicked", until_date=0),
+        )
+
+    # 1) message
+    msg = _make_message(101)
+    u, r = _extract_user_and_reply(Update(update_id=1, message=msg))
+    assert u is not None and u.id == 101 and r is msg
+
+    # 2) callback_query
+    cb = CallbackQuery(id="cb1", chat_instance="ci", from_user=_make_user(202),
+                       message=_make_message(202))
+    u, r = _extract_user_and_reply(Update(update_id=2, callback_query=cb))
+    assert u is not None and u.id == 202 and r is cb.message
+
+    # 3) edited_message
+    em = _make_message(303)
+    u, r = _extract_user_and_reply(Update(update_id=3, edited_message=em))
+    assert u is not None and u.id == 303 and r is em
+
+    # 4) my_chat_member — ChatMemberUpdated'da message yo'q, reply=None
+    mcm = _cmu(404)
+    u, r = _extract_user_and_reply(Update(update_id=4, my_chat_member=mcm))
+    assert u is not None and u.id == 404 and r is None
+
+    # 5) chat_member
+    cm = _cmu(505)
+    u, r = _extract_user_and_reply(Update(update_id=5, chat_member=cm))
+    assert u is not None and u.id == 505 and r is None
+
+    # 6) boshqa update turi (inline_query) — user yo'q, xato YO'Q
+    from aiogram.types import InlineQuery
+    iq = InlineQuery(id="iq", from_user=_make_user(606), query="", offset="")
+    u, r = _extract_user_and_reply(Update(update_id=6, inline_query=iq))
+    assert u is None and r is None  # xato emas — shunchaki user aniqlanmaydi
+
+    # 7) bo'sh update ham xato bermaydi
+    u, r = _extract_user_and_reply(Update(update_id=7))
+    assert u is None and r is None
+
+
+def test_block_guard_middleware_blocked_user(tmp_path):
+    """Bloklangan user update o'tkazmaydi; bloklangan — o'tkazadi."""
+    import asyncio
+    from aiogram.types import Update
+    from navigator.config import Config
+    from navigator.__main__ import build
+
+    cfg = Config(bot_token="123:TEST", db_path=str(tmp_path / "bg.db"))
+    dp, bot, db, _cel = build(cfg)
+    try:
+        # set_blocked faqat mavjud userda ishlaydi — avval yaratamiz
+        from navigator.db import now as _now
+        t = _now()
+        db.execute(
+            "INSERT INTO users (id, first_name, username, created_at, updated_at) "
+            "VALUES (?, ?, ?, ?, ?) ON CONFLICT(id) DO NOTHING",
+            (777, "Blocked", "blocked", t, t),
+        )
+        db.set_blocked(777, True)
+        assert db.is_blocked(777)
+        # middleware ni topish: aiogram birinchi ErrorsMiddleware qo'shadi —
+        # o'zimiznikini __name__ bo'yicha ajratamiz
+        mws = list(dp.update.outer_middleware)
+        assert mws, "outer middleware ro'yxatida emas"
+        mw = next((m for m in mws if getattr(m, "__name__", "") == "_block_guard"), None)
+        assert mw is not None, f"_block_guard topilmadi: {[getattr(m, '__name__', type(m).__name__) for m in mws]}"
+
+        handler_calls = {"n": 0}
+
+        async def fake_handler(event, data):
+            handler_calls["n"] += 1
+            return "OK"
+
+        # bloklangan user — handler chaqirilmaydi (None)
+        blocked_update = Update(update_id=1, message=_make_message(777))
+        res = asyncio.get_event_loop().run_until_complete(mw(fake_handler, blocked_update, {}))
+        assert res is None
+        assert handler_calls["n"] == 0
+
+        # bloklangan bo'lmagan user — o'tadi
+        ok_update = Update(update_id=2, message=_make_message(778))
+        res = asyncio.get_event_loop().run_until_complete(mw(fake_handler, ok_update, {}))
+        assert res == "OK"
+        assert handler_calls["n"] == 1
+
+        # callback_query bilan ham (eski xato shu edi)
+        from aiogram.types import CallbackQuery
+        cb = CallbackQuery(id="c1", chat_instance="x", from_user=_make_user(777),
+                           message=_make_message(777))
+        res = asyncio.get_event_loop().run_until_complete(
+            mw(fake_handler, Update(update_id=3, callback_query=cb), {}))
+        assert res is None
+        assert handler_calls["n"] == 1
+    finally:
+        db.close()
+
+
+def test_handlers_do_not_use_update_from_user():
+    """Hech bir handlerda Update.from_user ishlatilmasin."""
+    import re
+    bad = re.compile(r"\bupdate\.from_user\b|\bevent\.from_user\b")
+    roots = [ROOT / "navigator"]
+    offenders = []
+    for root in roots:
+        for p in root.rglob("*.py"):
+            text = p.read_text(encoding="utf-8", errors="ignore")
+            for i, line in enumerate(text.splitlines(), 1):
+                if bad.search(line):
+                    offenders.append(f"{p}:{i}: {line.strip()}")
+    assert not offenders, "Update.from_user ishlatilgan:\n" + "\n".join(offenders)

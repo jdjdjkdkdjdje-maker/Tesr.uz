@@ -27,6 +27,29 @@ from .sections import abit, admin, materials, school, social, subjects, uni
 log = logging.getLogger(__name__)
 
 
+def _extract_user_and_reply(update):
+    """Update'dan foydalanuvchi va javob beriladigan xabarni ajratib oladi.
+
+    AIogram 3 da ``Update`` obyektida to'g'ridan-to'g'ri ``from_user``
+    attribute yo'q — u faqat update turida (message, callback_query,
+    edited_message, my_chat_member, chat_member) mavjud.
+    Qaytaradi: ``(User | None, Message | None)``.
+    ``ChatMemberUpdated`` da ``message`` yo'q — reply=None qaytariladi.
+    """
+    if update.message is not None:
+        return update.message.from_user, update.message
+    if update.callback_query is not None:
+        return update.callback_query.from_user, update.callback_query.message
+    if update.edited_message is not None:
+        return update.edited_message.from_user, update.edited_message
+    if update.my_chat_member is not None:
+        # ChatMemberUpdated'da message fieldi yo'q — faqat user kerak
+        return update.my_chat_member.from_user, None
+    if update.chat_member is not None:
+        return update.chat_member.from_user, None
+    return None, None
+
+
 def build(config: Config, bot: Bot | None = None) -> tuple[Dispatcher, Bot, Database, Celebrator]:
     db = Database(config.db_path)
     seed(db)
@@ -45,15 +68,17 @@ def build(config: Config, bot: Bot | None = None) -> tuple[Dispatcher, Bot, Data
     )
 
     # Bloklangan foydalanuvchilar uchun oddiy himoya
+    # AIogram 3: outer_middleware ga Update keladi — unda to'g'ridan-to'g'ri
+    # from_user YO'Q (_extract_user_and_reply orqali update turidan olamiz).
     @dp.update.outer_middleware()
     async def _block_guard(handler, event, data):
-        user = event.from_user
-        if user is not None and db.is_blocked(user.id):
-            msg = event.message or (event.callback_query.message if event.callback_query else None)
-            if msg is not None:
+        tg_user, reply_to = _extract_user_and_reply(event)
+
+        if tg_user is not None and db.is_blocked(tg_user.id):
+            if reply_to is not None:
                 from .texts import BLOCKED_NOTICE
                 try:
-                    await msg.answer(BLOCKED_NOTICE)
+                    await reply_to.answer(BLOCKED_NOTICE)
                 except Exception:  # noqa: BLE001
                     pass
             if event.callback_query is not None:
