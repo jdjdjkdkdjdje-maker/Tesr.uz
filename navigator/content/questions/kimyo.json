@@ -1,0 +1,1352 @@
+[
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Atom nima?",
+  "options": [
+   "Molekulani hosil qiluvchi eng kichik zarracha",
+   "Faqat proton",
+   "Faqat elektron",
+   "Neytron to'plami"
+  ],
+  "correct": 0,
+  "explanation": "Atom — moddaning kimyoviy xossalarini saqlovchi eng kichik zarracha."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Atom markazida nima joylashgan?",
+  "options": [
+   "Yadro",
+   "Elektron buluti",
+   "Orbita",
+   "Proton"
+  ],
+  "correct": 0,
+  "explanation": "Yadro atom markazida joylashgan; u proton va neytronlardan iborat."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Elektron qaysi zaryadda?",
+  "options": [
+   "Manfiy",
+   "Musbat",
+   "Nol",
+   "Ikkala turdagi ham"
+  ],
+  "correct": 0,
+  "explanation": "Elektron manfiy zaryadga ega."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Proton qaysi zaryadda?",
+  "options": [
+   "Musbat",
+   "Manfiy",
+   "Nol",
+   "O'zgarmaydi"
+  ],
+  "correct": 0,
+  "explanation": "Proton musbat zaryadga ega."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Neytron qaysi zaryadda?",
+  "options": [
+   "Nol",
+   "Musbat",
+   "Manfiy",
+   "Yarim musbat"
+  ],
+  "correct": 0,
+  "explanation": "Neytronsiz zaryadga ega."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Kimyoviy element — bu?",
+  "options": [
+   "Bitta xil atomlardan iborat modda",
+   "Ikkita xil atom",
+   "Faqat gaz",
+   "Faqat suyuqlik"
+  ],
+  "correct": 0,
+  "explanation": "Kimyoviy element — bir xil atomlardan tashkil topgan modda."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Suvning kimyoviy formulasi?",
+  "options": [
+   "H2O",
+   "CO2",
+   "O2",
+   "NaCl"
+  ],
+  "correct": 0,
+  "explanation": "Suv 2 ta vodorod va 1 ta kisloroddan iborat: H2O."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Kislorodning belgisi?",
+  "options": [
+   "O",
+   "K",
+   "C",
+   "H"
+  ],
+  "correct": 0,
+  "explanation": "Kislorod — O belgisi bilan yoziladi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Vodorodning belgisi?",
+  "options": [
+   "H",
+   "O",
+   "N",
+   "C"
+  ],
+  "correct": 0,
+  "explanation": "Vodorod — H belgisi bilan yoziladi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Kislorod havoda qaysi holatda?",
+  "options": [
+   "Gaz",
+   "Suyuqlik",
+   "Qattiq",
+   "Plazma"
+  ],
+  "correct": 0,
+  "explanation": "Kislorod — rangsiz, hidsiz gaz."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Temir rudasida qaysi element bor?",
+  "options": [
+   "Temir",
+   "Oltin",
+   "Kumush",
+   "Mis"
+  ],
+  "correct": 0,
+  "explanation": "Temir rudasining asosiy elementi — temir (Fe)."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Tuzning kimyoviy nomi?",
+  "options": [
+   "Natriy xlorid",
+   "Kalium yodid",
+   "Kalsiy oksid",
+   "Temir sulfid"
+  ],
+  "correct": 0,
+  "explanation": "Osh tuzi — natriy xlorid (NaCl)."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Kislotalar qanday ta'mga ega?",
+  "options": [
+   "Nordon",
+   "Shirin",
+   "Achchiq",
+   "Tuzli"
+  ],
+  "correct": 0,
+  "explanation": "Kislotalar nordon ta'mga ega."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Asoslar qanday ta'mga ega?",
+  "options": [
+   "Achchiq",
+   "Nordon",
+   "Shirin",
+   "Yong'oq"
+  ],
+  "correct": 0,
+  "explanation": "Asoslar (masalan, osh soda) achchiq ta'mga ega."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Qizil kislota litmusni qanday o'zgartiradi?",
+  "options": [
+   "Ko'kka",
+   "Yashilga",
+   "Sariqqa",
+   "Oqqa"
+  ],
+  "correct": 0,
+  "explanation": "Qizil kislota litmus ko'k rangga o'tkazadi (nordon muhit)."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Ko'k litmus nordon muhitda?",
+  "options": [
+   "Qizilga o'tadi",
+   "Yashilga o'tadi",
+   "O'zgarmaydi",
+   "Oqqa o'tadi"
+  ],
+  "correct": 0,
+  "explanation": "Ko'k litmus nordon muhitda qizilga o'tadi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Kimyoviy o'zgarish turlaridan biri?",
+  "options": [
+   "Yonish",
+   "Erish",
+   "Qaynash",
+   "Muzlash"
+  ],
+  "correct": 0,
+  "explanation": "Yonish — kimyoviy o'zgarish; erish va qaynash — fizik o'zgarish."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Kislorod yonishda nima kerak?",
+  "options": [
+   "Kislorod",
+   "Azot",
+   "Vodorod",
+   "Karbonat angidrid"
+  ],
+  "correct": 0,
+  "explanation": "Yonish uchun kislorod kerak."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Ko'mir asosan qaysi elementdan iborat?",
+  "options": [
+   "Karbonat",
+   "Temir",
+   "Vodorod",
+   "Kalsiy"
+  ],
+  "correct": 0,
+  "explanation": "Ko'mir asosan karbondan (C) iborat."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Fotosintezda qaysi gaz so'riladi?",
+  "options": [
+   "Karbonat angidrid",
+   "Kislorod",
+   "Azot",
+   "Vodorod"
+  ],
+  "correct": 0,
+  "explanation": "O'simliklar fotosintezda CO2 so'riladi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Fotosintezda qaysi gaz ajraladi?",
+  "options": [
+   "Kislorod",
+   "Karbonat angidrid",
+   "Azot",
+   "Metan"
+  ],
+  "correct": 0,
+  "explanation": "Fotosintez mahsuloti — kislorod."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Suv qaynash harorati (bosim ostida)?",
+  "options": [
+   "100 °C",
+   "0 °C",
+   "50 °C",
+   "212 °C"
+  ],
+  "correct": 0,
+  "explanation": "Standart bosimda suv 100 °C da qaynaydi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Muzning erish harorati?",
+  "options": [
+   "0 °C",
+   "100 °C",
+   "-10 °C",
+   "50 °C"
+  ],
+  "correct": 0,
+  "explanation": "Standart bosimda muz 0 °C da eriydi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Issiqlik birligi — bu?",
+  "options": [
+   "Joul",
+   "Metr",
+   "Kilogramm",
+   "Litri"
+  ],
+  "correct": 0,
+  "explanation": "Issiqlik miqdori joul (J) bilan o'lchanadi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Kimyoviy formula nima ko'rsatadi?",
+  "options": [
+   "Elementlar sonini va nisbatini",
+   "Faqat rangni",
+   "Faqat haroratni",
+   "Bosimni"
+  ],
+  "correct": 0,
+  "explanation": "Formula modda tarkibidagi elementlar va ularning nisbatini ko'rsatadi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Oltinning belgisi?",
+  "options": [
+   "Au",
+   "Ag",
+   "Fe",
+   "Cu"
+  ],
+  "correct": 0,
+  "explanation": "Oltin — Au (lotin: Aurum)."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Kumushning belgisi?",
+  "options": [
+   "Ag",
+   "Au",
+   "Pb",
+   "Hg"
+  ],
+  "correct": 0,
+  "explanation": "Kumush — Ag (lotin: Argentum)."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Temirning belgisi?",
+  "options": [
+   "Fe",
+   "Te",
+   "Fr",
+   "Fi"
+  ],
+  "correct": 0,
+  "explanation": "Temir — Fe (lotin: Ferrum)."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Misning belgisi?",
+  "options": [
+   "Cu",
+   "C",
+   "Co",
+   "Ca"
+  ],
+  "correct": 0,
+  "explanation": "Mis — Cu (lotin: Cuprum)."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "oson",
+  "question": "Og'ir suvning formula shakli?",
+  "options": [
+   "D2O",
+   "H2O",
+   "H3O",
+   "O3"
+  ],
+  "correct": 0,
+  "explanation": "Og'ir suv — deyteriy oksid (D2O); oddiy suv H2O."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Bir atomda nechta proton bo'lsa, o'sha element?",
+  "options": [
+   "Atom raqamiga teng",
+   "Neytron soniga",
+   "Elektron sonidan katta",
+   "Har doim 8"
+  ],
+  "correct": 0,
+  "explanation": "Atom raqami — yadrodagi protonlar soniga teng."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Izotoplar — bu?",
+  "options": [
+   "Bitta elementning neytron soni farq qiluvchi atomlari",
+   "Boshqa elementlar",
+   "Ionlar",
+   "Molekulalar"
+  ],
+  "correct": 0,
+  "explanation": "Izotoplarda proton soni bir xil, neytron soni farq qiladi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Iyon — bu?",
+  "options": [
+   "Zaryadlangan atom yoki guruh",
+   "Bir xil atom",
+   "Molekula emas",
+   "Faqat gaz"
+  ],
+  "correct": 0,
+  "explanation": "Iyon — elektron ortiqcha yoki kamaygan zaryadlangan atom yoki guruh."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Kation — bu zaryad?",
+  "options": [
+   "Musbat",
+   "Manfiy",
+   "Nol",
+   "O'zgaruvchan"
+  ],
+  "correct": 0,
+  "explanation": "Kation — musbat zaryadli ion (elektron yo'qotgan)."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Anion — bu zaryad?",
+  "options": [
+   "Manfiy",
+   "Musbat",
+   "Nol",
+   "Yarim"
+  ],
+  "correct": 0,
+  "explanation": "Anion — manfiy zaryadli ion (elektron qo'shib olgan)."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "NaCl eritmasida ionlar?",
+  "options": [
+   "Na+ va Cl-",
+   "Na- va Cl+",
+   "Na2+ va Cl2-",
+   "Faqat Na"
+  ],
+  "correct": 0,
+  "explanation": "Natriy xlorid suvda Na+ va Cl- ionlariga ajraladi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Oksidlanish — bu?",
+  "options": [
+   "Elektron berish (zaryad oshishi)",
+   "Elektron olish",
+   "Faqat qizish",
+   "Erish"
+  ],
+  "correct": 0,
+  "explanation": "Oksidlanish — zaryadning oshishi, elektron berish."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Qaytarilish — bu?",
+  "options": [
+   "Elektron olish (zaryad kamayishi)",
+   "Elektron berish",
+   "Qaynash",
+   "Muzlash"
+  ],
+  "correct": 0,
+  "explanation": "Qaytarilish — zaryadning kamayishi, elektron olish."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Kislorod odatda qaysi zaryad oladi?",
+  "options": [
+   "-2",
+   "+2",
+   "+1",
+   "0"
+  ],
+  "correct": 0,
+  "explanation": "Ko'pchilik birikmalarda kislorod -2 zaryad oladi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "H2O dagi vodorod zaryadi?",
+  "options": [
+   "+1",
+   "-1",
+   "0",
+   "+2"
+  ],
+  "correct": 0,
+  "explanation": "Vodorod odatda +1 zaryad oladi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Suvning tuzilishi burchagi?",
+  "options": [
+   "104,5°",
+   "90°",
+   "180°",
+   "120°"
+  ],
+  "correct": 0,
+  "explanation": "Suv molekulasi burchakli tuzilishga ega (~104,5°)."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Molekula — bu?",
+  "options": [
+   "Atomlarning kimyoviy bog'lanishidan hosil bo'lgan zarracha",
+   "Yakka atom",
+   "Iyon",
+   "Elektron"
+  ],
+  "correct": 0,
+  "explanation": "Molekula — bir necha atomning bog'lanishidan hosil bo'lgan zarracha."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Avogadro soni taxminan?",
+  "options": [
+   "6,02×10^23",
+   "3,14×10^8",
+   "1,6×10^-19",
+   "9,8"
+  ],
+  "correct": 0,
+  "explanation": "Avogadro soni — 1 mol moddagi zarrachalar soni."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Mol nima?",
+  "options": [
+   "Modda miqdori birligi",
+   "Harorat birligi",
+   "Bosim birligi",
+   "Zaryad birligi"
+  ],
+  "correct": 0,
+  "explanation": "Mol — modda miqdorining SI birligi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Konsentratsiya nima ko'rsatadi?",
+  "options": [
+   "Erutmadagi modda miqdorini",
+   "Haroratni",
+   "Bosimni",
+   "Rangni"
+  ],
+  "correct": 0,
+  "explanation": "Konsentratsiya — eritmadagi eruvchi modda miqdorini bildiradi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "10% eritma nima anglatadi?",
+  "options": [
+   "100 g eruvchi moddada 10 g eruvchi modda",
+   "10 g suv",
+   "10 ml kislorod",
+   "10 atom"
+  ],
+  "correct": 0,
+  "explanation": "Massa foizi: 100 g eritmadagi eruvchi modda ulushi 10%."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Gazlar qonuni (Gay-Lüssac)?",
+  "options": [
+   "P/T = doimiy (V va n doimiy)",
+   "PV = doimiy",
+   "V/T = doimiy",
+   "P = nRT"
+  ],
+  "correct": 0,
+  "explanation": "Gay-Lüssac qonuni: doimiy hajmda P ∝ T."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Boyl qonuni qaysi o'zgaruvchilar?",
+  "options": [
+   "Hajm va bosim (T doimiy)",
+   "Harorat va hajm",
+   "Mol va harorat",
+   "Zaryad va hajm"
+  ],
+  "correct": 0,
+  "explanation": "Boyl qonuni: PV = doimiy (T va n doimiy)."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Sharl qonuni?",
+  "options": [
+   "V ∝ T (P, n doimiy)",
+   "P ∝ n",
+   "V ∝ P",
+   "T ∝ n"
+  ],
+  "correct": 0,
+  "explanation": "Sharl qonuni: doimiy bosimda hajm haroratga proporsional."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Ideal gaz qonuni?",
+  "options": [
+   "PV = nRT",
+   "P = mg",
+   "F = ma",
+   "E = mc2"
+  ],
+  "correct": 0,
+  "explanation": "Ideal gaz holati tenglamasi: PV = nRT."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Kimyoviy tenglama nima uchun tenglanadi?",
+  "options": [
+   "Atomlar soni teng bo'lishi uchun",
+   "Rang uchun",
+   "Harorat uchun",
+   "Bosim uchun"
+  ],
+  "correct": 0,
+  "explanation": "Tenglamada har bir elementning atomlar soni chap va o'ng tomonda teng bo'lishi shart."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "2H2 + O2 → 2H2O — bu nechta molekula H2O?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "correct": 0,
+  "explanation": "Koeffitsient 2 — 2 ta suv molekulasi hosil bo'ladi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Neytralizatsiya — bu?",
+  "options": [
+   "Kislota + asos → tuz + suv",
+   "Faqat erish",
+   "Yonish",
+   "Qaynash"
+  ],
+  "correct": 0,
+  "explanation": "Neytralizatsiyada kislota va asos birikib tuz va suv beradi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "HCl + NaOH → ?",
+  "options": [
+   "NaCl + H2O",
+   "NaCl + H2",
+   "H2 + O2",
+   "NaOH + HCl"
+  ],
+  "correct": 0,
+  "explanation": "Xlorid kislota natriy oksidi bilan neytralizatsiyada tuz va suv beradi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "pH shkali 7 — bu?",
+  "options": [
+   "Neytral muhit",
+   "Juda nordon",
+   "Juda achchiq",
+   "Gaz"
+  ],
+  "correct": 0,
+  "explanation": "pH = 7 neytral muhit; 0–6 nordon, 8–14 achchiq."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Nordon muhit pH qiymati?",
+  "options": [
+   "7 dan kichik",
+   "7 dan katta",
+   "Teng 7",
+   "14"
+  ],
+  "correct": 0,
+  "explanation": "Nordon muhitda pH < 7."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Achchiq muhit pH?",
+  "options": [
+   "7 dan katta",
+   "7 dan kichik",
+   "Teng 0",
+   "Teng 7"
+  ],
+  "correct": 0,
+  "explanation": "Achchiq (asosli) muhitda pH > 7."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Osh soda qaysi asos?",
+  "options": [
+   "Natriy gidroksidi",
+   "Kalsiy gidroksidi",
+   "Kalium gidroksidi",
+   "Amonyak"
+  ],
+  "correct": 0,
+  "explanation": "Osh soda (NaHCO3) — natriy bir karbonat; sof asos — NaOH."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "Karbonat angidrid qaysi formula?",
+  "options": [
+   "CO2",
+   "CO",
+   "C2O",
+   "CaO"
+  ],
+  "correct": 0,
+  "explanation": "Karbonat angidrid — CO2."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Kimyoviy asoslar",
+  "level": "orta",
+  "question": "CO2 havoda qaysi gaz?",
+  "options": [
+   "Karbonat angidrid",
+   "Kislorod",
+   "Azot",
+   "Vodorod"
+  ],
+  "correct": 0,
+  "explanation": "CO2 — karbonat angidrid, havoda kichik ulushda bo'ladi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Oksidlanish-qaytarilish reaksiyasida oksidlovchi?",
+  "options": [
+   "Elektron oluvchi modda",
+   "Elektron beruvchi modda",
+   "Faqat kislorod",
+   "Faqat suv"
+  ],
+  "correct": 0,
+  "explanation": "Oksidlovchi — o'ziga elektron oluvchi (boshqani oksidlovchi) modda."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Qaytaruvchi — bu?",
+  "options": [
+   "Elektron beruvchi modda",
+   "Elektron oluvchi",
+   "Neytral gaz",
+   "Erituvchi"
+  ],
+  "correct": 0,
+  "explanation": "Qaytaruvchi — boshqa moddaga elektron beruvchi modda."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Fe2O3 + 3CO → 2Fe + 3CO2 — Fe qaysi zaryadda (boshlang'ich)?",
+  "options": [
+   "+3",
+   "+2",
+   "0",
+   "-3"
+  ],
+  "correct": 0,
+  "explanation": "Fe2O3 da temir +3 zaryadga ega; u qaytarilib Fe (0) ga aylanadi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Molyar massa nima?",
+  "options": [
+   "1 mol moddaning massasi",
+   "1 atom massasi",
+   "Hajm",
+   "Bosim"
+  ],
+  "correct": 0,
+  "explanation": "Molyar massa — 1 mol moddaning grammakiy massasi (g/mol)."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "H2O ning molyar massasi?",
+  "options": [
+   "18 g/mol",
+   "2 g/mol",
+   "16 g/mol",
+   "36 g/mol"
+  ],
+  "correct": 0,
+  "explanation": "2×1 + 16 = 18 g/mol."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "CO2 ning molyar massasi?",
+  "options": [
+   "44 g/mol",
+   "12 g/mol",
+   "16 g/mol",
+   "28 g/mol"
+  ],
+  "correct": 0,
+  "explanation": "12 + 2×16 = 44 g/mol."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "0,5 mol O2 necha gramm?",
+  "options": [
+   "16 g",
+   "8 g",
+   "32 g",
+   "4 g"
+  ],
+  "correct": 0,
+  "explanation": "M(O2)=32 g/mol; 0,5×32 = 16 g."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Standart sharoitda 1 mol gazon hajmi?",
+  "options": [
+   "22,4 L",
+   "1 L",
+   "10 L",
+   "2,24 L"
+  ],
+  "correct": 0,
+  "explanation": "Standart sharoitda ideal gaz uchun 1 mol ≈ 22,4 L."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Tenglamani balanslang: __H2 + O2 → H2O",
+  "options": [
+   "2H2 + O2 → 2H2O",
+   "H2 + O2 → H2O",
+   "H2 + 2O2 → H2O",
+   "3H2 + O2 → H2O"
+  ],
+  "correct": 0,
+  "explanation": "H va O atomlarini tenglash uchun 2H2 + O2 → 2H2O."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Al + O2 → Al2O3 — alüminium zaryadi mahsulotda?",
+  "options": [
+   "+3",
+   "+2",
+   "+1",
+   "0"
+  ],
+  "correct": 0,
+  "explanation": "Al2O3 da alüminium +3 zaryadga ega."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Kislota + metal → ?",
+  "options": [
+   "Tuz + vodorod",
+   "Tuz + kislorod",
+   "Faqat suv",
+   "Asos"
+  ],
+  "correct": 0,
+  "explanation": "Kislota bilan aktiv metal reaksiyada tuz va vodorod beradi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Zn + 2HCl → ZnCl2 + H2 — nechta HCl ishtirok etadi?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "correct": 0,
+  "explanation": "Tenglama balansiga ko'ra 2 ta HCl."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Kalsiy karbonat qizdirilsa?",
+  "options": [
+   "CaO + CO2",
+   "Ca + C + O2",
+   "Ca(OH)2",
+   "CaCl2"
+  ],
+  "correct": 0,
+  "explanation": "CaCO3 →(qizdirish) CaO + CO2 — termik parchalanish."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Erishgan eritma nima?",
+  "options": [
+   "Yana modda qo'shib bo'lmaydigan eritma",
+   "Barcha eritma",
+   "Gaz",
+   "Suv"
+  ],
+  "correct": 0,
+  "explanation": "Eritma erishgan — unda eruvchi modda maksimal miqdorda."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Yuzma-yuz, ko'paytirish va ajralish — bu?",
+  "options": [
+   "Fizik o'zgarishlar",
+   "Kimyoviy o'zgarishlar",
+   "Yadro reaksiyalari",
+   "Plazma"
+  ],
+  "correct": 0,
+  "explanation": "Uchalasi ham fizik o'zgarishlarga kiradi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Katolizator — bu?",
+  "options": [
+   "Reaksiya tezlashtiruvchi, o'zi o'zgarmaydigan modda",
+   "Reaksiya mahsuloti",
+   "Erituvchi",
+   "Indikator"
+  ],
+  "correct": 0,
+  "explanation": "Katolizator tezlikni oshiradi, reaksiya oxirida o'z holida qoladi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Ichki energiya nima?",
+  "options": [
+   "Modda molekulalarining kinetik va potensial energiyasi",
+   "Faqat issiqlik",
+   "Faqat yorug'lik",
+   "Zaryad"
+  ],
+  "correct": 0,
+  "explanation": "Ichki energiya — tarkibiy zarrachalar harakat va o'zaro ta'sir energiyasi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Tepish qonuni?",
+  "options": [
+   "Q → Q1 + Q2 (energiya saqlanadi)",
+   "E = mc2",
+   "F = ma",
+   "PV = nRT"
+  ],
+  "correct": 0,
+  "explanation": "Ges qonuni: reaksiyada ajralgan/yutilgan issiqlik qoldiq energiyaga teng."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Eksotermik reaksiya — bu?",
+  "options": [
+   "Issiqlik beruvchi",
+   "Issiqlik yutuvchi",
+   "Neytral",
+   "Faqat gaz beruvchi"
+  ],
+  "correct": 0,
+  "explanation": "Eksotermik reaksiyada muhitga issiqlik chiqadi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Endotermik reaksiya — bu?",
+  "options": [
+   "Issiqlik yutuvchi",
+   "Issiqlik beruvchi",
+   "Yonuvchi",
+   "Neytral"
+  ],
+  "correct": 0,
+  "explanation": "Endotermik reaksiya uchun tashqi energiya kerak."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Elektroliz — bu?",
+  "options": [
+   "Tok ta'sirida moddaning ajralishi",
+   "Qaynash",
+   "Erish",
+   "Muzlash"
+  ],
+  "correct": 0,
+  "explanation": "Elektrolizda tok orqali modda elementlariga ajraladi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Suv elektrolizida ajraladigan gazlar?",
+  "options": [
+   "Vodorod va kislorod",
+   "Azot va kislorod",
+   "CO2 va O2",
+   "Faqat H2"
+  ],
+  "correct": 0,
+  "explanation": "2H2O → 2H2 + O2."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Kusht (Na2CO3) qaysi guruh moddasi?",
+  "options": [
+   "Tuz",
+   "Kislota",
+   "Asos",
+   "Oksid"
+  ],
+  "correct": 0,
+  "explanation": "Natriy karbonat — kislota asos tuzi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Oksid — bu?",
+  "options": [
+   "Element va kislorod birikmasi",
+   "Faqat suv",
+   "Kislota",
+   "Gaz"
+  ],
+  "correct": 0,
+  "explanation": "Oksid — ikki elementdan iborat, ulardan biri kislorod."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "SO2 — bu oksidmi?",
+  "options": [
+   "Ha, kislota oksidi",
+   "Yo'q",
+   "Tuz",
+   "Base"
+  ],
+  "correct": 0,
+  "explanation": "Kukuruch kislota angidridi — kislota oksidi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "MgO — bu?",
+  "options": [
+   "Bazik oksid",
+   "Kislota oksidi",
+   "Aralash oksid",
+   "Tuz"
+  ],
+  "correct": 0,
+  "explanation": "MgO suv bilan Mg(OH)2 beradi — bazik oksid."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Qaysi gaz kislotali yomg'irga sabab bo'ladi?",
+  "options": [
+   "SO2 va NO2",
+   "O2 va N2",
+   "CH4 va He",
+   "H2 va Ar"
+  ],
+  "correct": 0,
+  "explanation": "Kukuruch angidridi va azot oksidlari suv bilan kislota hosil qiladi."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Natriy reaksiyada suv bilan?",
+  "options": [
+   "NaOH + H2",
+   "Na2O + H2",
+   "NaH + O2",
+   "Reaksiya bo'lmaydi"
+  ],
+  "correct": 0,
+  "explanation": "2Na + 2H2O → 2NaOH + H2↑."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Vodorod yonishida hosil bo'ladi?",
+  "options": [
+   "Suv",
+   "CO2",
+   "O3",
+   "N2"
+  ],
+  "correct": 0,
+  "explanation": "2H2 + O2 → 2H2O."
+ },
+ {
+  "subject": "Kimyo",
+  "emoji": "🧪",
+  "topic": "Reaksiyalar va hisoblar",
+  "level": "qiyin",
+  "question": "Metan (CH4) — tabiatda qayerda?",
+  "options": [
+   "Tabiiy gaz tarkibida",
+   "Suvda",
+   "Tuproqda",
+   "Havoda 20%"
+  ],
+  "correct": 0,
+  "explanation": "Metan — tabiiy gazning asosiy tarkibiy qismi."
+ }
+]

@@ -439,3 +439,150 @@ def test_handlers_do_not_use_update_from_user():
                 if bad.search(line):
                     offenders.append(f"{p}:{i}: {line.strip()}")
     assert not offenders, "Update.from_user ishlatilgan:\n" + "\n".join(offenders)
+
+
+# ---------------------------------------------------------------- audit: savollar bazasi
+def test_question_files_per_subject_level_counts():
+    """Har bir fan uchun har bir darajada kamida 30 ta savol bo'lishi shart."""
+    from collections import Counter
+    qdir = ROOT / "navigator" / "content" / "questions"
+    by_sl: Counter = Counter()
+    for f in qdir.glob("*.json"):
+        for it in json.loads(f.read_text(encoding="utf-8")):
+            by_sl[(it["subject"], it["level"])] += 1
+    subjects = {
+        "Ona tili", "Informatika", "Matematika", "Ingliz tili",
+        "Geografiya", "Tarix", "Kimyo", "Fizika", "Biologiya",
+        "Huquq", "Adabiyot", "Mantiqiy savollar",
+    }
+    levels = ("oson", "orta", "qiyin")
+    # Generator subjectlari (Matematika, Ingliz, Mantiq, Geografiya qismi) JSON'siz ham 60/level oladi.
+    # JSON banklari majburiy fanlar:
+    json_required = {
+        "Ona tili", "Informatika", "Tarix", "Kimyo", "Fizika",
+        "Biologiya", "Huquq", "Adabiyot",
+    }
+    for s in json_required:
+        for lv in levels:
+            n = by_sl[(s, lv)]
+            assert n >= 30, f"{s}/{lv}: {n} < 30"
+    # Hech bo'lmasa 8 ta fan nomi JSON'da uchraydi
+    json_subjects = {s for s, _ in by_sl}
+    assert json_required <= json_subjects, f"missing: {json_required - json_subjects}"
+
+
+def test_answers_are_valid_indices_and_unique_options():
+    """Har bir savolda 4 mantiqiy variant, bitta to'g'ri javob, variantlar takrorlanmasin."""
+    qdir = ROOT / "navigator" / "content" / "questions"
+    for f in qdir.glob("*.json"):
+        for i, it in enumerate(json.loads(f.read_text(encoding="utf-8"))):
+            opts = it["options"]
+            assert len(opts) == 4, f"{f.name}[{i}]: {len(opts)} options"
+            assert len(set(opts)) == 4, f"{f.name}[{i}]: duplicate options"
+            assert 0 <= it["correct"] <= 3, f"{f.name}[{i}]: correct={it['correct']}"
+            assert it["question"].strip(), f"{f.name}[{i}]: empty question"
+            assert it["explanation"].strip(), f"{f.name}[{i}]: empty explanation"
+            assert it["level"] in ("oson", "orta", "qiyin")
+            assert it["topic"], f"{f.name}[{i}]: empty topic"
+
+
+def test_no_duplicate_question_text_within_subject():
+    """Bitta fan ichida bir xil savol matni takrorlanmasin."""
+    from collections import defaultdict
+    qdir = ROOT / "navigator" / "content" / "questions"
+    by_key = defaultdict(list)
+    for f in qdir.glob("*.json"):
+        for it in json.loads(f.read_text(encoding="utf-8")):
+            by_key[(it["subject"], it["question"].strip())].append(f.name)
+    dups = {k: v for k, v in by_key.items() if len(v) > 1}
+    assert not dups, f"duplicate questions: {list(dups)[:5]}"
+
+
+def test_catalog_categories_and_subjects():
+    """Kategoriyalar va CATALOG to'g'ri tuzilgan."""
+    from navigator.content.catalog import CATEGORIES, CATALOG, subjects_by_category
+    keys = [c[0] for c in CATEGORIES]
+    assert keys == ["stem", "nature", "lang", "social", "logic"]
+    names = [s["name"] for s in CATALOG]
+    # dublikat yo'q
+    assert len(names) == len(set(names)), "duplicate subject names"
+    # har bir fan kategoriyada
+    for s in CATALOG:
+        assert s.get("category") in keys, s["name"]
+    # to'liq ro'yxat
+    for need in ("Kimyo", "Fizika", "Biologiya", "Huquq", "Tarix", "Adabiyot",
+                 "Ona tili", "Informatika", "Matematika"):
+        assert need in names, need
+    # kategoriya bo'yicha fanlar
+    stem = [s["name"] for s in subjects_by_category("stem")]
+    assert "Kimyo" in stem and "Fizika" in stem and "Matematika" in stem
+    lang = [s["name"] for s in subjects_by_category("lang")]
+    assert "Ona tili" in lang and "Ingliz tili" in lang and "Adabiyot" in lang
+
+
+def test_import_questions_bounds_and_duplicates():
+    """import_questions noto'g'ri index va takror variantlarni rad etadi."""
+    from navigator.content.catalog import import_questions, seed
+    from navigator.db import Database
+    import tempfile
+    td = tempfile.mkdtemp()
+    db = Database(str(Path(td) / "t.db"))
+    seed(db)
+
+    bad_idx = [{
+        "subject": "Kimyo", "emoji": "🧪", "topic": "Kimyoviy asoslar",
+        "level": "oson", "question": "Xato indexli savol?",
+        "options": ["A", "B", "C", "D"], "correct": 99, "explanation": "x",
+    }]
+    import_questions(db, bad_idx)  # skip, raise qilmasligi kerak
+
+    bad_dup = [{
+        "subject": "Kimyo", "emoji": "🧪", "topic": "Kimyoviy asoslar",
+        "level": "oson", "question": "Takror variantli savol?",
+        "options": ["A", "A", "B", "C"], "correct": 0, "explanation": "x",
+    }]
+    import_questions(db, bad_dup)
+
+    # yaxshi savol qo'shiladi
+    good = [{
+        "subject": "Kimyo", "emoji": "🧪", "topic": "Kimyoviy asoslar",
+        "level": "oson", "question": "Yaxshi savol testi?",
+        "options": ["A", "B", "C", "D"], "correct": 2, "explanation": "ok",
+    }]
+    import_questions(db, good)
+    # xato savol bazaga tushmagan
+    rows = db.conn.execute(
+        "SELECT COUNT(*) FROM questions WHERE text IN (?, ?)",
+        ("Xato indexli savol?", "Takror variantli savol?"),
+    ).fetchone()[0]
+    assert rows == 0
+    ok = db.conn.execute(
+        "SELECT COUNT(*) FROM questions WHERE text = ?",
+        ("Yaxshi savol testi?",),
+    ).fetchone()[0]
+    assert ok == 1
+    db.close()
+
+
+def test_main_menu_has_category_buttons():
+    """Asosiy menyuda kategoriya tugmalari bor va ular texts bilan mos."""
+    from navigator import keyboards as kb, texts
+    menu = kb.main_menu()
+    flat = [b.text for row in menu.keyboard for b in row]
+    for btn, _key in texts.CATEGORY_BUTTONS:
+        assert btn in flat, btn
+    # eskilar saqlangan
+    assert texts.BTN_START_TEST in flat
+    assert texts.BTN_PROFILE in flat
+
+
+def test_seed_imports_new_question_files(quiz_env):
+    """Seed yangi savollar fayllarini ham yuklaydi (Kimyo/Fizika/...)."""
+    db, quiz = quiz_env
+    for name in ("Kimyo", "Fizika", "Biologiya", "Huquq", "Tarix", "Adabiyot"):
+        s = quiz.subject_by_name(name)
+        assert s, name
+        n = db.conn.execute(
+            "SELECT COUNT(*) FROM questions WHERE subject_id = ?", (s["id"],)
+        ).fetchone()[0]
+        assert n >= 90, f"{name}: only {n} questions"

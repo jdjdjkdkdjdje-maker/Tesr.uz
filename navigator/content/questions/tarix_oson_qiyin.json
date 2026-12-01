@@ -1,0 +1,902 @@
+[
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "O'zbekiston mustaqilligi qachon e'lon qilingan?",
+  "options": [
+   "1991-yil 1-sentabr",
+   "1992-yil 8-dekabr",
+   "1990-yil 20-iyun",
+   "1980-yil"
+  ],
+  "correct": 0,
+  "explanation": "1991-yil 1-sentabr — Mustaqillik e'lon qilingan sana."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "O'zbekiston bayrog'ida nechta yulduz bor?",
+  "options": [
+   "12",
+   "5",
+   "3",
+   "8"
+  ],
+  "correct": 0,
+  "explanation": "12 yulduz — 12 oy va yulduzlar tasviri."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Amir Temur qaysi asrda yashagan?",
+  "options": [
+   "XIV asr",
+   "X asr",
+   "XIX asr",
+   "XX asr"
+  ],
+  "correct": 0,
+  "explanation": "Amir Temur (Tamerlan) 1336-1405-yillarda yashagan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Amir Temur poytaxti qaysi shahar edi?",
+  "options": [
+   "Samarqand",
+   "Toshkent",
+   "Buxoro",
+   "Xiva"
+  ],
+  "correct": 0,
+  "explanation": "Samarqand — Temuriylar davlatining markazi."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Registon qaysi shaharda?",
+  "options": [
+   "Samarqand",
+   "Buxoro",
+   "Xiva",
+   "Andijon"
+  ],
+  "correct": 0,
+  "explanation": "Registon majmuasi Samarqand markazida."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Buxoro qaysi asrda shahar bo'lgan?",
+  "options": [
+   "Katta qadimdan",
+   "Faqat XX asrda",
+   "Faqat 2020",
+   "Yo'q edi"
+  ],
+  "correct": 0,
+  "explanation": "Buxoro — ming yillik tarixga ega qadimiy shahar."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Xiva ichki shahrining nomi?",
+  "options": [
+   "Ichan qal'a",
+   "Registon",
+   "Ark",
+   "Kreml"
+  ],
+  "correct": 0,
+  "explanation": "Ichan qal'a — Xivaning qadimiy markazi."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "O'zbek tili qaysi turkumga kiradi?",
+  "options": [
+   "Turkiy (o'zbek) tillari",
+   "Slavyan",
+   "Roma",
+   "German"
+  ],
+  "correct": 0,
+  "explanation": "O'zbek tili turkiy tillar oilasida."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Yozuv turlaridan biri?",
+  "options": [
+   "Ertak",
+   "Alifbo",
+   "Raqam emas",
+   "Belgi emas"
+  ],
+  "correct": 0,
+  "explanation": "O'zbek tilida lotin va kirill alifbolari qo'llaniladi."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Birinchi o'zbek gazetasi?",
+  "options": [
+   "Zarafshon",
+   "Pravda",
+   "Komsomol",
+   "Toshkent haqiqati emas"
+  ],
+  "correct": 0,
+  "explanation": "19-asr oxirida o'zbek tilida gazetalar paydo bo'la boshladi."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Mirzo Ulug'bek qaysi sohada mashhur?",
+  "options": [
+   "Astronomiya",
+   "Tibbiyat",
+   "Rassomlik",
+   "Qurilish emas"
+  ],
+  "correct": 0,
+  "explanation": "Ulug'bek — buyuk astronom va Samarqand rasadxonasi asoschisi."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Samarqand rasadxonasi?",
+  "options": [
+   "Ulug'bek rasadxonasi",
+   "Buxoro rasadxonasi",
+   "Xiva rasadxonasi",
+   "Toshkent"
+  ],
+  "correct": 0,
+  "explanation": "15-asrda Ulug'bek qurdirgan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Alisher Navoiy qaysi asrda?",
+  "options": [
+   "XV asr",
+   "X asr",
+   "XIX asr",
+   "XX asr"
+  ],
+  "correct": 0,
+  "explanation": "Alisher Navoiy 1441-1501-yillarda yashagan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Maktab — bu?",
+  "options": [
+   "Birinchi bosqich maktabi (tarixan)",
+   "Oliy o'quv yurti emas",
+   "Universitet",
+   "Madrasa emas"
+  ],
+  "correct": 0,
+  "explanation": "Maktab — eski davrda boshlang'ich ta'lim muassasasi."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Madrasa — bu?",
+  "options": [
+   "Yuqori o'quv yurti",
+   "Maktab emas",
+   "Bozor",
+   "Saroy"
+  ],
+  "correct": 0,
+  "explanation": "Madrasa — islom ta'lim muassasasi."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Carlik davri qachon?",
+  "options": [
+   "XVIII asr boshi",
+   "XIX asr o'rtasi",
+   "XX asr",
+   "X asr"
+  ],
+  "correct": 0,
+  "explanation": "XVIII asr boshida o'lkada siyosiy parokandalik kuchaygan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Yuqori darbadarlik qachon tugadi?",
+  "options": [
+   "1920-yilda",
+   "1991-yilda",
+   "1868-yilda",
+   "1700-yilda"
+  ],
+  "correct": 0,
+  "explanation": "1920-yilda O'zbekiston SSR e'lon qilingan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "O'zbekiston ASSR qachon tashkil etilgan?",
+  "options": [
+   "1924-yilda",
+   "1991",
+   "1917",
+   "1930"
+  ],
+  "correct": 0,
+  "explanation": "1924-yilda milliy-hududiy chegaralanish asosida."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Mustaqillik Deklaratsiyasi qachon?",
+  "options": [
+   "1991-yil 20-iyun",
+   "1990-yil 1-sentabr",
+   "1992-yil 1-yanvar",
+   "1985"
+  ],
+  "correct": 0,
+  "explanation": "1991-yil 20-iyun — Mustaqillik Deklaratsiyasi."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Konstitutsiya qachon?",
+  "options": [
+   "1992-yil 8-dekabr",
+   "1991-yil 1-sentabr",
+   "1990",
+   "2000"
+  ],
+  "correct": 0,
+  "explanation": "Hozirgi Konstitutsiya 1992-yilda qabul qilingan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Alisher Navoiyning asari?",
+  "options": [
+   "Xamsa",
+   "Shohnoma",
+   "Firdavsiy emas",
+   "Bobur emas"
+  ],
+  "correct": 0,
+  "explanation": "Navoiyning mashhur to'plami — Xamsa."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Bobur qaysi asrda?",
+  "options": [
+   "XVI asr",
+   "XV asr",
+   "XVII",
+   "XIX"
+  ],
+  "correct": 0,
+  "explanation": "Zahiriddin Muhammad Bobur (1483-1530)."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Bobur nomidagi asar?",
+  "options": [
+   "Boburnoma",
+   "Xamsa",
+   "Mehmonnoma",
+   "Hamsa"
+  ],
+  "correct": 0,
+  "explanation": "Boburnoma — uning xotiralar asari."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Mehmonhoja nomidagi asar?",
+  "options": [
+   "Zafarnoma",
+   "Shohnoma",
+   "Firdavsiy emas",
+   "Donishmand"
+  ],
+  "correct": 0,
+  "explanation": "Mehmonhoja — Zafarnoma muallifi."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Samarqand nechta asrlik shahar?",
+  "options": [
+   "Kamida 2700 yil",
+   "100 yil",
+   "50 yil",
+   "2020-yildan"
+  ],
+  "correct": 0,
+  "explanation": "Qadimiy Afrosiyob zaminida."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Toshkent qaysi asrda shahar bo'lgan?",
+  "options": [
+   "Qadimdan (Sog'diyona)",
+   "Faqat 1920",
+   "Faqat 2000",
+   "Yo'q edi"
+  ],
+  "correct": 0,
+  "explanation": "Toshkent — qadimiy Chach shahri zaminida."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Xiva qaysi vohada?",
+  "options": [
+   "Xorazm vohasi",
+   "Farg'ona",
+   "Surxondaryo",
+   "Qashqadaryo"
+  ],
+  "correct": 0,
+  "explanation": "Xiva — Amudaryo o'ng qirg'og'idagi tarixiy shahar."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Farg'ona vodiysi qaysi daryo bilan?",
+  "options": [
+   "Sirdaryo va Qoradaryo",
+   "Amudaryo",
+   "Zarafshon",
+   "Chirchiq emas"
+  ],
+  "correct": 0,
+  "explanation": "Sirdaryo va Qoradaryo birikib Amudaryoni hosil qiladi."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "Zarafshon daryosi qaysi shaharlardan oqadi?",
+  "options": [
+   "Samarqand, Buxoro atrofi",
+   "Toshkent",
+   "Xiva",
+   "Andijon"
+  ],
+  "correct": 0,
+  "explanation": "Zarafshon — Samarqand va Buxoro vodiysining hayot manbasi."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "O'zbekiston tarixi",
+  "level": "oson",
+  "question": "O'zbekiston nechta viloyatga bo'linadi?",
+  "options": [
+   "12",
+   "10",
+   "14",
+   "8"
+  ],
+  "correct": 0,
+  "explanation": "12 viloyat + Qoraqalpog'iston + Toshkent shahri."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Amir Temur davlatining poytaxti qachon Samarqandga ko'chirildi?",
+  "options": [
+   "1370-yillar",
+   "1400-yil",
+   "1350",
+   "1420"
+  ],
+  "correct": 0,
+  "explanation": "Samarqand — davlat markazi sifatida mustahkamlangan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Temuriylar davrida madaniy taraqqiyot?",
+  "options": [
+   "Ulkan qurilish, ilm-fan",
+   "O'ta kam",
+   "Hech narsa",
+   "Faqat urush"
+  ],
+  "correct": 0,
+  "explanation": "Samarqand, Buxoro, Xivada obidalar qurilgan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Ulug'bek vafoti?",
+  "options": [
+   "1449-yil",
+   "1405",
+   "1500",
+   "1420"
+  ],
+  "correct": 0,
+  "explanation": "Mirzo Ulug'bek 1449-yilda vafot etgan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Alisher Navoiy vafoti?",
+  "options": [
+   "1501-yil",
+   "1441",
+   "1530",
+   "1550"
+  ],
+  "correct": 0,
+  "explanation": "Navoiy 1501-yilda Hiratda vafot etgan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Boburning asosiy raqibi Hindistonda?",
+  "options": [
+   "Lodiylar (Suriylar)",
+   "Mo'g'ullar",
+   "Temuriylar emas",
+   "Portugallar"
+  ],
+  "correct": 0,
+  "explanation": "Bobur Hindistonda hukmronlik o'rnatgan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Mughal (Boburiylar) sulolasi qaysi mamlakatda?",
+  "options": [
+   "Hindiston",
+   "O'zbekiston",
+   "Eron",
+   "Turkiya"
+  ],
+  "correct": 0,
+  "explanation": "Bobur avlodi Hindistonda hukmronlik qilgan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "XVI asr O'zbekistonda qaysi voqea?",
+  "options": [
+   "Shayboniylar davlati",
+   "Mustaqillik",
+   "Konstitutsiya",
+   "Revolutsiya"
+  ],
+  "correct": 0,
+  "explanation": "Shayboniylar davri — XVI asr."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Buxoro xonligi qachon shakllangan?",
+  "options": [
+   "XVII asr",
+   "XIX asr o'rtasi (emirlik)",
+   "XVI asr",
+   "1920"
+  ],
+  "correct": 0,
+  "explanation": "XIX asrda Buxoro emirlikka aylangan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Xiva xonligi?",
+  "options": [
+   "XVII asr boshidan mustaqil",
+   "Faqat 1920",
+   "XV asr",
+   "XX asr"
+  ],
+  "correct": 0,
+  "explanation": "Xiva xonligi XVII asr boshida shakllangan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Angliya va Rossiya o'rtasidagi raqobat?",
+  "options": [
+   "Markaziy Osiyoda sezilgan",
+   "Faqat O'zbekiston",
+   "Hindiston",
+   "Xitoy"
+  ],
+  "correct": 0,
+  "explanation": "Buyuk davlatlar raqobati Markaziy Osiyoda sezilgan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "1868-yil reformasi?",
+  "options": [
+   "Turkiston o'lkasida ma'muriy islohot",
+   "Mustaqillik",
+   "Konstitutsiya",
+   "Inqilob"
+  ],
+  "correct": 0,
+  "explanation": "Rossiya Turkistonda ma'muriy tuzilish o'rnatgan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "1916-yil qo'zg'olon sababi?",
+  "options": [
+   "Jasorat to'plami (harbiy xizmat)",
+   "Saylov",
+   "Bayram",
+   "Tug'ilgan kun"
+  ],
+  "correct": 0,
+  "explanation": "Turkiston o'lkasida jasorat to'plami kiritilganda qo'zg'olon boshlangan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "1917-yil inqilobidan keyingi davr?",
+  "options": [
+   "Turkiston ASSR shakllanishi",
+   "Mustaqillik darhol",
+   "Faqat tinchlik",
+   "Reformatsiya"
+  ],
+  "correct": 0,
+  "explanation": "1918-1924-yillarda milliy-hududiy chegaralanish bo'lib o'tgan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "1924-yilgi milliy-hududiy chegaralanish?",
+  "options": [
+   "O'zbekiston ASSR tashkil etildi",
+   "Hech narsa",
+   "Faqat Buxoro",
+   "Xiva yo'q"
+  ],
+  "correct": 0,
+  "explanation": "Respublikalar tuzilishi shakllangan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "1920-yilda Buxoro?",
+  "options": [
+   "Xalq soveti e'lon qilingan",
+   "Erkin xonlik qoldi",
+   "Rossiya tarkibiga",
+   "Mustaqil qoldi"
+  ],
+  "correct": 0,
+  "explanation": "1920-yilda Buxoro Xalq soveti respublikasi e'lon qilingan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "XX asr 20-yillar islohotlari?",
+  "options": [
+   "Yangi o'zbek yozuvi, savodxonlik",
+   "Hech narsa",
+   "Faqat urush",
+   "Yo'q"
+  ],
+  "correct": 0,
+  "explanation": "1923-yilda o'zbek lotin alifbosi joriy etilgan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "1930-yillar repressiyalarda kimlar?",
+  "options": [
+   "Ziyolilar, yozuvchilar",
+   "Faqat askarlar",
+   "Faqat dehqonlar",
+   "Hech kim"
+  ],
+  "correct": 0,
+  "explanation": "O'z vaqtining ilg'or ziyolilari ta'qibga uchragan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "1941-1945 urushida O'zbekiston?",
+  "options": [
+   "Katta yordam berdi",
+   "Umuman ishtiroq",
+   "Faqat poytaxt",
+   "Yo'q"
+  ],
+  "correct": 0,
+  "explanation": "O'zbekiston frontga oziq-ovqat, kiyim, qurol yuborgan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Mustaqillikdan keyin birinchi prezident?",
+  "options": [
+   "Islom Karimov",
+   "Shavkat Mirziyoyev",
+   "Chingiz Aytmatov",
+   "Olimjon"
+  ],
+  "correct": 0,
+  "explanation": "1991-yilda Islom Karimov saylangan."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "2016-yilda kim prezident bo'ldi?",
+  "options": [
+   "Shavkat Mirziyoyev",
+   "Karimov",
+   "Boshqa nomzod",
+   "Boshqasi"
+  ],
+  "correct": 0,
+  "explanation": "2016-yil 4-dekabr saylovida."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "O'zbekiston poytaxti?",
+  "options": [
+   "Toshkent — yagona poytaxt",
+   "2 ta",
+   "3 ta",
+   "Yo'q"
+  ],
+  "correct": 0,
+  "explanation": "Yagona poytaxt — Toshkent."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Milliy g'oya asosida nima?",
+  "options": [
+   "Mustaqillik, demokratiya, huquq",
+   "Faqat pul",
+   "Faqat urush",
+   "Faqat sport"
+  ],
+  "correct": 0,
+  "explanation": "Milliy g'oya — davlat taraqqiyotining asosiy yo'nalishi."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Yoshlar kuni qachon?",
+  "options": [
+   "1-sentabr",
+   "1-yanvar",
+   "8-mart",
+   "9-may"
+  ],
+  "correct": 0,
+  "explanation": "O'zbekistonda Yoshlar kuni nishonlanadi."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "O'zbekiston bayrog'ida ranglar?",
+  "options": [
+   "Ko'k, oq, yashil",
+   "Qizil, oq",
+   "Qora, oq",
+   "Sariq, ko'k"
+  ],
+  "correct": 0,
+  "explanation": "Uch rangli bayrog' ramzi."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Gerbda quyosh bormi?",
+  "options": [
+   "Ha, quyosh va yulduzlar",
+   "Yo'q",
+   "Faqat qush",
+   "Faqat daryo"
+  ],
+  "correct": 0,
+  "explanation": "Gerbda quyosh tasviri bor."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "O'zbekiston nechta davlat bilan chegaradosh?",
+  "options": [
+   "5 ta",
+   "14 ta",
+   "20 ta",
+   "1 ta"
+  ],
+  "correct": 0,
+  "explanation": "Qo'shnilari: Qozog'iston, Qirg'iziston, Tojikiston, Afg'oniston, Turkmaniston."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Eng uzun daryo (Markaziy Osiyo)?",
+  "options": [
+   "Amudaryo",
+   "Zarafshon",
+   "Chirchiq",
+   "Sirdaryo"
+  ],
+  "correct": 0,
+  "explanation": "Amudaryo — eng uzun va katta daryolardan biri."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Eng yirik cho'l?",
+  "options": [
+   "Qizilqum",
+   "Kum",
+   "Sahro",
+   "Gobi"
+  ],
+  "correct": 0,
+  "explanation": "Qizilqum — O'zbekistonning yirik cho'li."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Amudaryodagi yirik suv ombori?",
+  "options": [
+   "Katta Toshkan",
+   "Zarafshon",
+   "Farg'ona",
+   "Xiva"
+  ],
+  "correct": 0,
+  "explanation": "Amudaryoda joylashgan yirik suv ombori."
+ },
+ {
+  "subject": "Tarix",
+  "emoji": "📜",
+  "topic": "Jahon tarixi",
+  "level": "qiyin",
+  "question": "Buyuk ipak yo'li asosan qaysi asrlarda rivojlangan?",
+  "options": [
+   "II asr - XV asr",
+   "XX asr",
+   "XXI asr",
+   "I asr boshigina"
+  ],
+  "correct": 0,
+  "explanation": "Buyuk ipak yo'li qadimdan o'rta asrlarga qadar xalqaro savdo yo'li bo'lib xizmat qilgan."
+ }
+]

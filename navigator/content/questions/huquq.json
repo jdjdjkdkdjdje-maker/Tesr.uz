@@ -1,0 +1,1382 @@
+[
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Huquq — bu?",
+  "options": [
+   "Jamiyat qoidalari tizimi (majburiy tartibga solish)",
+   "Faqat jazo",
+   "Faqat politsiya",
+   "Shartnoma emas"
+  ],
+  "correct": 0,
+  "explanation": "Huquq — ijtimoiy munosabatlarni tartibga soluvchi qoidalar tizimi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Qonun kim tomonidan qabul qilinadi?",
+  "options": [
+   "Oliy Majlis",
+   "Mahkama",
+   "Politsiya",
+   "Prezident yolg'iz"
+  ],
+  "correct": 0,
+  "explanation": "Qonunlarni Oliy Majlis qabul qiladi (O'zbekiston Konstitutsiyasi)."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Konstitutsiya — bu?",
+  "options": [
+   "Asosiy qonun",
+   "Odat qonuni",
+   "Shartnoma",
+   "Farmon"
+  ],
+  "correct": 0,
+  "explanation": "Konstitutsiya — davlat tuzilishi va fuqaro huquqlarini belgilovchi asosiy hujjat."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Fuqaro — bu?",
+  "options": [
+   "Davlat fuqaroligiga ega shaxs",
+   "Mehmon",
+   "Sudya",
+   "Prokuror"
+  ],
+  "correct": 0,
+  "explanation": "Fuqaro — davlat bilan huquqiy bog'lanishga ega shaxs."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Qonun oldida barcha?",
+  "options": [
+   "Teng",
+   "Teng emas",
+   "Sudya yuqori",
+   "Hokim yuqori"
+  ],
+  "correct": 0,
+  "explanation": "Konstitutsiya tenglikni kafolatlaydi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Yosh to'g'risida: O'zbekistonda saylov huquqi nechta yoshdan?",
+  "options": [
+   "18",
+   "16",
+   "21",
+   "25"
+  ],
+  "correct": 0,
+  "explanation": "Konstitutsiyaga ko'ra saylov huquqi 18 yoshdan."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Bolalar huquqini himoya qiluvchi tashkilot?",
+  "options": [
+   "YUNISEF (BMT)",
+   "FIFA",
+   "UNESCO faqat sport",
+   "NATO"
+  ],
+  "correct": 0,
+  "explanation": "BMT Bolalar huquqlari bo'yicha konvensiyasi va YUNISEF."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Majburiylik — bu?",
+  "options": [
+   "Bajarilishi shart bo'lgan xatti-harakat",
+   "Ruxsat",
+   "Tavsiya",
+   "Odat"
+  ],
+  "correct": 0,
+  "explanation": "Huquqiy majburiyat qonun bilan belgilanadi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Huquqbuzarlik — bu?",
+  "options": [
+   "Qonunga zid harakat",
+   "Yaxshi ish",
+   "Mukofot",
+   "Bayram"
+  ],
+  "correct": 0,
+  "explanation": "Huquqbuzarlik ma'muriy yoki jinoiy javobgarlikka sabab bo'ladi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Javobgarlik turlari?",
+  "options": [
+   "Ma'muriy, jinoiy, moddiy",
+   "Faqat jinoiy",
+   "Faqat axloqiy",
+   "Yo'q"
+  ],
+  "correct": 0,
+  "explanation": "Turli sohalarda turli javobgarlik turlari bor."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Jinoiy javobgarlik yoshi (og'ir jinoyatlar uchun umumiy)?",
+  "options": [
+   "16 yoshdan",
+   "14 yoshdan",
+   "18 yoshdan",
+   "21 yoshdan"
+  ],
+  "correct": 0,
+  "explanation": "Odatda 16 yoshdan; og'ir jinoyatlar uchun ayrim hollarda 14."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Sud — bu?",
+  "options": [
+   "Adolatni amalga oshiruvchi organ",
+   "Hokimlik",
+   "Politsiya",
+   "Maktab"
+  ],
+  "correct": 0,
+  "explanation": "Sud mustaqil organ bo'lib, adolatni qo'llaydi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Advokat vazifasi?",
+  "options": [
+   "Mijoz huquqlarini himoya qiladi",
+   "Sudlaydi",
+   "Jazo beradi",
+   "Qonun chiqaradi"
+  ],
+  "correct": 0,
+  "explanation": "Advokat (himoyachi) qonuniy himoyani ta'minlaydi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Prokuratura vazifasi?",
+  "options": [
+   "Qonun bajarilishini nazorat qiladi",
+   "Sudlaydi",
+   "Yig'im yig'adi",
+   "Savdo qiladi"
+  ],
+  "correct": 0,
+  "explanation": "Prokuror qonun bajarilishini umumiy nazorat qiladi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Shartnoma — bu?",
+  "options": [
+   "Tomonlarning o'zaro kelishuvi",
+   "Bir tomonlama buyruq",
+   "Qonun emas",
+   "Sud hukmi"
+  ],
+  "correct": 0,
+  "explanation": "Shartnoma — erkin iroda ifodasi, majburiy kuchga ega."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Mulkchilik — bu?",
+  "options": [
+   "Mulkka ega bo'lish huquqi",
+   "Faqat ijaraga olish",
+   "Nazorat",
+   "Kafolat"
+  ],
+  "correct": 0,
+  "explanation": "Mulkdor o'z moliga egalik, foydalanish va tasarruf qiladi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Soliq — bu?",
+  "options": [
+   "Davlat daromadi uchun majburiy to'lov",
+   "Naxr",
+   "Hadiya",
+   "Jarima faqat"
+  ],
+  "correct": 0,
+  "explanation": "Soliqlar byudjet daromadlarini shakllantiradi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Poytaxt qaysi shahar?",
+  "options": [
+   "Toshkent",
+   "Samarqand",
+   "Buxoro",
+   "Andijon"
+  ],
+  "correct": 0,
+  "explanation": "O'zbekiston poytaxti — Toshkent."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Davlat ramzi — bayroq?",
+  "options": [
+   "Ha, davlat bayrog'i",
+   "Yo'q",
+   "Fugrat",
+   "Gerb emas"
+  ],
+  "correct": 0,
+  "explanation": "Bayrog' — davlat ramzlaridan biri."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Erkin va majburiy farz — bu?",
+  "options": [
+   "Ijtimoiy tartibga solish turlari",
+   "Faqat erkin",
+   "Faqat majburiy",
+   "Umuman yo'q"
+  ],
+  "correct": 0,
+  "explanation": "Huquq normalari majburiy; odob-axloq erkin bo'lishi mumkin."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Qonun ustuvorligi — bu?",
+  "options": [
+   "Barcha qonunga bo'ysunadi",
+   "Sud istisno",
+   "Hokim istisno",
+   "Fuqaro istisno"
+  ],
+  "correct": 0,
+  "explanation": "Hech kim qonundan yuqori turmaydi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Fuqarolik holati hujjati?",
+  "options": [
+   "Pasport",
+   "Kupon",
+   "Chipta",
+   "Diagnostika"
+  ],
+  "correct": 0,
+  "explanation": "Shaxsni tasdiqlovchi asosiy hujjat — pasport."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Nikoh — bu?",
+  "options": [
+   "Er-xotinning qonuniy birikmasi",
+   "Do'stlik",
+   "Ish bitimi",
+   "Kafolat"
+  ],
+  "correct": 0,
+  "explanation": "Nikoh qonunga muvofiq rasmiylashtiriladi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Vasiylik kim tomonidan?",
+  "options": [
+   "Sud yoki hokimlik organlari",
+   "Faqat maktab",
+   "Do'stlar",
+   "Hech kim"
+  ],
+  "correct": 0,
+  "explanation": "Bolalarni himoya qilish maqsadida vasiylik tayinlanadi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Me'yoriy hujjat — bu?",
+  "options": [
+   "Qoida belgilovchi hujjat",
+   "Xat",
+   "Rasme",
+   "Ovqat retsepti"
+  ],
+  "correct": 0,
+  "explanation": "Qonun, kodeks, nizom — me'yoriy hujjatlar."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Kodeks — bu?",
+  "options": [
+   "Yirik qonun to'plami",
+   "Kitob emas",
+   "Talqin",
+   "Pul birligi"
+  ],
+  "correct": 0,
+  "explanation": "Masalan, Jinoyat kodeksi, Fuqarolik kodeksi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Jinoyat — bu?",
+  "options": [
+   "Jamoat xavfli, qonun bilan taqiqlangan harakat",
+   "Kichik xato",
+   "Odat",
+   "Mukofot"
+  ],
+  "correct": 0,
+  "explanation": "Jinoyat uchun jinoiy javobgarlik belgilanadi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Ma'muriy huquqbuzarlik — bu?",
+  "options": [
+   "Qonun buzilgani, jinoyat emas",
+   "Og'ir jinoyat",
+   "Sud hukmi",
+   "Qonun"
+  ],
+  "correct": 0,
+  "explanation": "Yengil huquqbuzarliklar ma'muriy tartibda ko'riladi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Garov — bu?",
+  "options": [
+   "Majburiyat bajarilishi kafolati",
+   "Hadiya",
+   "Sovga",
+   "Mukofot"
+  ],
+  "correct": 0,
+  "explanation": "Moddiy kafolat sifatida qarz yoki majburiyat uchun qo'llaniladi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Fuqarolik ishi — bu?",
+  "options": [
+   "Shaxslar o'rtasidagi mojaro",
+   "Jinoyat ishi",
+   "Davlat ishi",
+   "Ishchi ishi emas"
+  ],
+  "correct": 0,
+  "explanation": "Mulk, shartnoma, oila munosabatlari — fuqarolik ishlari."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "oson",
+  "question": "Huquqiy yordam — bu?",
+  "options": [
+   "Qonuniy himoyani ta'minlash",
+   "Pul berish",
+   "Tibbiy yordam",
+   "Transport"
+  ],
+  "correct": 0,
+  "explanation": "Davlat ayrim hollarda bepul yuridik yordam kafolatlaydi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "O'zbekiston Konstitutsiyasi qachon qabul qilindi?",
+  "options": [
+   "1992-yil 8-dekabr",
+   "1991-yil 1-sentabr",
+   "2000-yil",
+   "1970-yil"
+  ],
+  "correct": 0,
+  "explanation": "1992-yil 8-dekabrda qabul qilingan."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Konstitutsiyada nechta bo'lim bor?",
+  "options": [
+   "6 ta (asosan)",
+   "2 ta",
+   "10 ta",
+   "20 ta"
+  ],
+  "correct": 0,
+  "explanation": "Asosiy bo'limlar: umumiy, fuqarolik huquqlari, tuzilish va h.k."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Oliy Majlis qaysi tizimda?",
+  "options": [
+   "Ikki palatali (Milliy Majlis va Senat)",
+   "Bir palatali",
+   "Palatasiz",
+   "Mahalliy"
+  ],
+  "correct": 0,
+  "explanation": "Ikki palatali Parlament — qonun chiqaruvchi hokimiyat."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Ijro hokimiyati kim rahbarida?",
+  "options": [
+   "Prezident",
+   "Bosh vazir yolgiz",
+   "Sud raisi",
+   "Prokuror"
+  ],
+  "correct": 0,
+  "explanation": "Prezident — davlat boshlig'i va ijro hokimiyati rahbari."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Sud hokimiyati mustaqilmi?",
+  "options": [
+   "Ha, mustaqil",
+   "Yo'q, hokimga bo'ysunadi",
+   "Faqat prokuratura",
+   "Faqat Oliy Majlis"
+  ],
+  "correct": 0,
+  "explanation": "Konstitutsiya sudyalar mustaqilligini kafolatlaydi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "O'zbekiston hududiy tuzilishi?",
+  "options": [
+   "12 viloyat, Qoraqalpog'iston Res., Toshkent shahri",
+   "5 viloyat",
+   "1 viloyat",
+   "20 region"
+  ],
+  "correct": 0,
+  "explanation": "12 viloyat + Qoraqalpog'iston + poytaxt."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Qoraqalpog'iston nima?",
+  "options": [
+   "Avtonom Respublika",
+   "Viloyat",
+   "Shahar",
+   "Tuman"
+  ],
+  "correct": 0,
+  "explanation": "Konstitutsiyaviy maqomga ega avtonomiya."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Saylov qachon bo'ladi?",
+  "options": [
+   "Qonunda belgilangan muddatlarda",
+   "Har kuni",
+   "Faqat urushda",
+   "Tasodifan"
+  ],
+  "correct": 0,
+  "explanation": "Saylovlar qonun va Konstitutsiyaga muvofiq e'lon qilinadi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Ovoz berish qaysi yoshdan?",
+  "options": [
+   "18",
+   "16",
+   "21",
+   "25"
+  ],
+  "correct": 0,
+  "explanation": "Barcha saylovlarda umumiy yosh — 18."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Majburiy davlat xizmati — bu?",
+  "options": [
+   "Qonunda belgilangan xizmat",
+   "Ixtiyoriy ish",
+   "Soliq",
+   "Sud"
+  ],
+  "correct": 0,
+  "explanation": "Milliy mudofaa va ayrim majburiyatlar qonun bilan."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Erkinlik — bu?",
+  "options": [
+   "Qonun doirasida erkin xatti-harakat",
+   "Cheksiz erkinlik",
+   "Faqat jazo",
+   "Ruxsat yo'q"
+  ],
+  "correct": 0,
+  "explanation": "Erkinlik boshqalarning huquqlariga putur yetkazmasin."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Majburiy huquqiy qoida?",
+  "options": [
+   "Bajarilishi shart",
+   "Tavsiya",
+   "Odat",
+   "Ehtimol"
+  ],
+  "correct": 0,
+  "explanation": "Huquq normalari majburiy kuchga ega."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Nazorat organlari kim?",
+  "options": [
+   "Prokuratura, sud, nazorat organlari",
+   "Faqat maktab",
+   "Faqat bank",
+   "Klub"
+  ],
+  "correct": 0,
+  "explanation": "Qonun bajarilishi nazorat qilinadi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Xalqaro huquq nima?",
+  "options": [
+   "Davlatlar o'rtasidagi munosabat qoidalari",
+   "Faqat ichki",
+   "Maktab qoidasi",
+   "Sport qoidasi"
+  ],
+  "correct": 0,
+  "explanation": "Xalqaro shartnomalar va konvensiyalar."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Qonun kuchiga kirganda?",
+  "options": [
+   "E'lon qilinadi va nashr etiladi",
+   "Yashirin bo'ladi",
+   "Faqat politsiyaga",
+   "Faqat o'qituvchiga"
+  ],
+  "correct": 0,
+  "explanation": "Ochiqlik — huquqiy davlat tamoyili."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Erkin tijorat — bu?",
+  "options": [
+   "Qonun doirasida savdo qilish huquqi",
+   "Contraband",
+   "Soliqsiz savdo",
+   "Ta'qib"
+  ],
+  "correct": 0,
+  "explanation": "Tijorat erkinligi qonun bilan cheklanishi mumkin."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Intellektual mulk — bu?",
+  "options": [
+   "Mualliflik va ixtiro huquqi",
+   "Faqat uy",
+   "Faqat pul",
+   "Yer"
+  ],
+  "correct": 0,
+  "explanation": "Patent, mualliflik, tovar belgisi — intellektual mulk."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Mualliflik huquqi qachon tugaydi?",
+  "options": [
+   "Muallif vafotidan keyin muayyan muddat (odatda 50 yil)",
+   "Darhol",
+   "Hech qachon",
+   "1 yil"
+  ],
+  "correct": 0,
+  "explanation": "Muddat davlatda farq qiladi; O'zbekistonda odatda 50 yil."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Tovar belgisi — bu?",
+  "options": [
+   "Savdo belgisini himoya qiluvchi huquq",
+   "Faqat rasm",
+   "Pul",
+   "Qonun emas"
+  ],
+  "correct": 0,
+  "explanation": "Tovar belgisi brendni himoya qiladi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Shartnoma erkinligi — bu?",
+  "options": [
+   "Tomonlar kelishadi",
+   "Davlat majburlaydi",
+   "Sud tuzadi",
+   "Politsiya"
+  ],
+  "correct": 0,
+  "explanation": "Fuqarolik huquqida asos — erkin iroda."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Bajarilmagan shartnoma oqibati?",
+  "options": [
+   "Javobgarlik (badal, jarima)",
+   "Hech narsa",
+   "Mukofot",
+   "Bayram"
+  ],
+  "correct": 0,
+  "explanation": "Buzish uchun moddiy javobgarlik belgilanadi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Ish haqi — bu?",
+  "options": [
+   "Mehnat evazi to'lov",
+   "Soliq",
+   "Naxr",
+   "Jarima"
+  ],
+  "correct": 0,
+  "explanation": "Mehnat munosabatlarida ish haqi asosiy to'lov."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Mehnat shartnomasi — bu?",
+  "options": [
+   "Ishchi va ish beruvchi o'rtasidagi kelishuv",
+   "Sud hukmi",
+   "Qonun",
+   "Bayram"
+  ],
+  "correct": 0,
+  "explanation": "Yozma shartnoma mehnat huquqining asosi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Ish beruvchi majburiyati?",
+  "options": [
+   "Oylik to'lash va xavfsiz sharoit",
+   "Faqat jazo",
+   "Nazorat",
+   "Soliq yig'ish"
+  ],
+  "correct": 0,
+  "explanation": "Ish beruvchi haq va mehnat muhofizasini ta'minlaydi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Ishchi huquqi?",
+  "options": [
+   "Dam olish, mehnat muhofizasi",
+   "Faqat ishlash",
+   "Jazo",
+   "Soliq"
+  ],
+  "correct": 0,
+  "explanation": "Haftalik dam olish, ta'til kafolatlangan."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Oilaviy huquq — bu?",
+  "options": [
+   "Nikoh, farzand, vasiylik masalalari",
+   "Faqat soliq",
+   "Faqat jinoiy",
+   "Savdo"
+  ],
+  "correct": 0,
+  "explanation": "Nikoh, ajralish, bola huquqlari oilaviy huquqqa kiradi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Bola huquqlari qachondan?",
+  "options": [
+   "Tug'ilishdan",
+   "18 yoshdan",
+   "21 dan",
+   "Nikohdan"
+  ],
+  "correct": 0,
+  "explanation": "Bolalar huquqlari tug'ilishdan kafolatlanadi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Katta yoshga etmagan — bu?",
+  "options": [
+   "18 yoshga to'lmagan",
+   "21",
+   "16",
+   "14"
+  ],
+  "correct": 0,
+  "explanation": "Konstitutsiyada katta yoshga etmagan — 18 yoshgacha."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Sud hukmi bajariladimi?",
+  "options": [
+   "Ha, majburiy",
+   "Yo'q",
+   "Faqat xohlasa",
+   "Faqat kechasi"
+  ],
+  "correct": 0,
+  "explanation": "Sud hukmlari qonun kuchida bajariladi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Huquq asoslari",
+  "level": "orta",
+  "question": "Yuridik shaxs — bu?",
+  "options": [
+   "Tashkilot (jamoat tuzilmasi)",
+   "Faqat odam",
+   "Faqat hokim",
+   "Bolalar"
+  ],
+  "correct": 0,
+  "explanation": "Korxona, muassasa — yuridik shaxs."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Konstitutsiya o'zgarishi (tuzatish) tartibi?",
+  "options": [
+   "Maxsus tartibda — referendum yoki parlament",
+   "Odday qonundek",
+   "Prezident yolg'iz",
+   "Sud yolg'iz"
+  ],
+  "correct": 0,
+  "explanation": "Asosiy qonun o'zgartirish og'irroq tartibda bo'ladi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Sud mustaqilligi nima anglatadi?",
+  "options": [
+   "Sud faqat qonga bo'ysunadi",
+   "Prezidentga",
+   "Hokimga",
+   "Prokurorga"
+  ],
+  "correct": 0,
+  "explanation": "Sud qonun va Konstitutsiyaga muvofiq mustaqil hukm chiqaradi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Konstitutsiyaviy sud kim?",
+  "options": [
+   "Konstitutsiya muammolarini ko'radi",
+   "Jinoyat ishini",
+   "Ish haqini",
+   "Savdoni"
+  ],
+  "correct": 0,
+  "explanation": "Konstitutsiyaviy sud normalar va qarorlarning konfiguratsiyaviylikini nazorat qiladi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Referendum — bu?",
+  "options": [
+   "Xalq ovoz berishi",
+   "Sud",
+   "Politsiya",
+   "Majlis yolg'iz"
+  ],
+  "correct": 0,
+  "explanation": "Muhim masalalar bo'yicha umumxalq ovoz berishi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Xalqaro shartnoma qaysi hujjatdan yuqori turadi?",
+  "options": [
+   "Ratifikatsiya qilingan shartnoma qonun bilan teng yoki yuqori",
+   "Faqat farmon",
+   "Bayroq",
+   "Nizom"
+  ],
+  "correct": 0,
+  "explanation": "Xalqaro huquq qonuniylik prinsipi bilan."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Norma-huquq tuzilishi?",
+  "options": [
+   "Hypothesis, sanction, disposit",
+   "Faqat jazo",
+   "Faqat ruxsat",
+   "Faqat tushuntirish"
+  ],
+  "correct": 0,
+  "explanation": "Klassik norma: shart — talab — javob."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Subyektiv huquq — bu?",
+  "options": [
+   "Shaxsning o'z qaroriga ega bo'lishi",
+   "Majburiyat",
+   "Jazo",
+   "Nazorat"
+  ],
+  "correct": 0,
+  "explanation": "Talab qilish, erkinlik, murojaat qilish huquqlari."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Obyektiv huquq — bu?",
+  "options": [
+   "Jamiyat qoidalari (barcha uchun)",
+   "Faqat bir kishiga",
+   "Odat",
+   "Tavsiya"
+  ],
+  "correct": 0,
+  "explanation": "Huquq normalari — obyektiv tartib."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Huquq qoidasi tuzilishi (tartib-taomil)?",
+  "options": [
+   "Umumiy, xususiy, alohida",
+   "Faqat umumiy",
+   "Faqat jinoiy",
+   "Faqat ma'muriy"
+  ],
+  "correct": 0,
+  "explanation": "Umumiy qoidalar barchaga, xususiylari ma'lum guruhga."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Prezidentning qonun chiqarish tashabbusi?",
+  "options": [
+   "Taklif qilishi mumkin",
+   "Yo'q",
+   "Faqat veto",
+   "Faqat ratifikatsiya"
+  ],
+  "correct": 0,
+  "explanation": "Prezident qonun loyihalarini kiritishi mumkin."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Veto — bu?",
+  "options": [
+   "Qonunni rad etish huquqi",
+   "Qonun chiqarish",
+   "Sud hukmi",
+   "Saylov"
+  ],
+  "correct": 0,
+  "explanation": "Rasmiy rad etish — veto huquqi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Milliy Majlis vakillari saylovi?",
+  "options": [
+   "Qonunda belgilangan tartibda",
+   "Tasodifan",
+   "Faqat internetda",
+   "Klubda"
+  ],
+  "correct": 0,
+  "explanation": "Saylov qonuni va Konstitutsiya tartibni belgilaydi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Mahalliy davlat hokimiyati organlari?",
+  "options": [
+   "Viloyat, tuman, shahar kengashlari",
+   "Faqat Toshkent",
+   "Faqat sud",
+   "Faqat prokuratura"
+  ],
+  "correct": 0,
+  "explanation": "Mahalliy vakillik organlari — xalq deputatlari kengashlari."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Fuqaro murojaati (petitsiya)?",
+  "options": [
+   "Organga yozma murojaat huquqi",
+   "Yo'q",
+   "Faqat o'zi",
+   "Faqat advokat"
+  ],
+  "correct": 0,
+  "explanation": "Konstitutsiya murojaat huquqini kafolatlaydi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Shikoyat va murojaat farqi?",
+  "options": [
+   "Shikoyat — buzilgan huquq, murojaat — taklif",
+   "Bir xil",
+   "Shikoyat katta",
+   "Murojaat kichik"
+  ],
+  "correct": 0,
+  "explanation": "Shikoyat — qonun buzilishi, murojaat — umumiy masala."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Qonun loyihasi muhokamasi?",
+  "options": [
+   "Ochiq, jamoatchilik bilan",
+   "Yashirin doimo",
+   "Faqat politsiya",
+   "Faqat maktabda"
+  ],
+  "correct": 0,
+  "explanation": "Ochiqlik va jamoatchilik fikri — demokratik talab."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Yuridik maslahat — bu?",
+  "options": [
+   "Huqubiy yordam ko'rsatish",
+   "Tibbiy",
+   "Psixologik",
+   "Moliyaviy audit"
+  ],
+  "correct": 0,
+  "explanation": "Yuridik shaxs — huquq bo'yicha maslahat beradi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Qamoq jazosi — bu?",
+  "options": [
+   "Erkinlikdan mahrum qilish jazosi",
+   "Jarima",
+   "Ko'rgizma",
+   "Tanbeh"
+  ],
+  "correct": 0,
+  "explanation": "Og'ir jinoyatlar uchun jinoiy kodeksdagi jazolardan biri."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Jarima — bu?",
+  "options": [
+   "Pul miqdoridagi jazo",
+   "Qamoq",
+   "Ko'rgizma",
+   "Haydash"
+  ],
+  "correct": 0,
+  "explanation": "Ma'muriy yoki jinoiy jarima pulda belgilanadi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Ko'rgizma jazosi?",
+  "options": [
+   "Ijtimoiy foydali ish (yengil)",
+   "Qamoq",
+   "O'lim jazosi (O'zbekistonda yo'q)",
+   "O'lim"
+  ],
+  "correct": 0,
+  "explanation": "Yengilroq jazo turlaridan biri; O'zbekistonda o'lim jazosi bekor qilingan."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "O'lim jazosi O'zbekistonda?",
+  "options": [
+   "Bekor qilingan (2008)",
+   "Amalda",
+   "Faqat urushda",
+   "Nol"
+  ],
+  "correct": 0,
+  "explanation": "2008-yilda o'lim jazosi bekor qilingan."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Nazorat muddati — bu?",
+  "options": [
+   "Jazo o'taganidan keyin nazorat davri",
+   "Jazo muddati",
+   "Sud muddati",
+   "Saylov"
+  ],
+  "correct": 0,
+  "explanation": "Og'ir jinoyatlar uchun nazorat muddati belgilanadi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Jinoyat yuzaga chiqishida sabab?",
+  "options": [
+   "Jamoat xavfi",
+   "Shaxsiy xohish faqat",
+   "Bayram",
+   "Odat"
+  ],
+  "correct": 0,
+  "explanation": "Jinoyat tushunchasida asosiy mezon — jamoat xavfliligi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Takroriy jinoyat?",
+  "options": [
+   "Qayta sodir etilsa og'irlashuv",
+   "Yengillashuv",
+   "O'zgarmaydi",
+   "Nol"
+  ],
+  "correct": 0,
+  "explanation": "Recidivada javobgarlik og'irlashishi mumkin."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Qonuniy vakolat — bu?",
+  "options": [
+   "Rasmiy vakolat berilganlik",
+   "Do'stlik",
+   "Tanish",
+   "Pul"
+  ],
+  "correct": 0,
+  "explanation": "Vakillik qonunda yoki ishonchnomada asoslanadi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Ertalabki muddat — bu?",
+  "options": [
+   "Ish boshlanish vaqti (mehnat huquqi)",
+   "Sud vaqti",
+   "Saylov vaqti",
+   "Bayram"
+  ],
+  "correct": 0,
+  "explanation": "Ish vaqti me'yoriy hujjatda belgilanadi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Dam olish kunlari?",
+  "options": [
+   "Qonunda belgilangan (odatda dam)",
+   "Har kuni",
+   "Faqat yozda",
+   "Yo'q"
+  ],
+  "correct": 0,
+  "explanation": "Haftalik dam olish kuni kafolatlangan."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Ta'til huquqi?",
+  "options": [
+   "Yillik ta'til",
+   "Yo'q",
+   "Faqat bemor",
+   "Faqat o'qituvchi"
+  ],
+  "correct": 0,
+  "explanation": "Yillik ta'til mehnat qonunchiligida kafolatlanadi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Sud xarajatlari — bu?",
+  "options": [
+   "Jarayon xarajatlari tartibda taqsimlanadi",
+   "Faqat sudya",
+   "Faqat prokuror",
+   "Hech kim"
+  ],
+  "correct": 0,
+  "explanation": "To'lovchi tomon va sud xarajatlarni belgilaydi."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Adolat tamoyili?",
+  "options": [
+   "Oxir-oqat adolatli hukm",
+   "Faqat qat'iy",
+   "Faqat shaxsiy",
+   "Faqat tez"
+  ],
+  "correct": 0,
+  "explanation": "Qonun qat'iyligi va adolat muvozanati — huquq tamoyili."
+ },
+ {
+  "subject": "Huquq",
+  "emoji": "⚖️",
+  "topic": "Konstitutsiya va fuqarolik",
+  "level": "qiyin",
+  "question": "Huquqiy davlat belgisi?",
+  "options": [
+   "Adolat, tenglik, qonun ustuvorligi",
+   "Faqat kuch",
+   "Faqat boylik",
+   "Faqat armiya"
+  ],
+  "correct": 0,
+  "explanation": "Inson huquqlari va qonun ustuvorligi asosiy belgi."
+ }
+]

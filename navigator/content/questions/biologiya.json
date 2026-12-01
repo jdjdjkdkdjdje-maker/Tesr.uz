@@ -1,0 +1,1427 @@
+[
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Hujayra — bu?",
+  "options": [
+   "Jonli organizmlarning asosiy tuzilish birligi",
+   "Faqat o'simlik",
+   "Faqat hayvon",
+   "Tuxum qobig'i"
+  ],
+  "correct": 0,
+  "explanation": "Barcha jonli organizmlar hujayralardan tashkil topgan."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Hujayra membranasi nima qiladi?",
+  "options": [
+   "Hujayra ichini atrofdan ajratadi",
+   "Energiya ishlaydi",
+   "DNK saqlaydi",
+   "Nafas oladi"
+  ],
+  "correct": 0,
+  "explanation": "Plazma membranasi moddalar kirib chiqishini nazorat qiladi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Hujayra yadrosida nima bor?",
+  "options": [
+   "DNK",
+   "Kloroplast",
+   "Vakuola",
+   "Ribosoma"
+  ],
+  "correct": 0,
+  "explanation": "Yadroda genetik material (DNK) saqlanadi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "DNK nima?",
+  "options": [
+   "O'rmiruvchi kislota — genetik kod",
+   "Protein",
+   "Yog'",
+   "Kislota faqat"
+  ],
+  "correct": 0,
+  "explanation": "Dezoksiribonuklein kislota — irsiyat ma'lumotini o'zida saqlaydi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Gen — bu?",
+  "options": [
+   "Ma'lum bir xossani shakllantiruvchi DNK qismi",
+   "Hujayra",
+   "Organ",
+   "Tuxum"
+  ],
+  "correct": 0,
+  "explanation": "Gen — irsiyat birligi, oqsil kodlaydi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "O'simlik hujayrasida qaysi organoid ko'p?",
+  "options": [
+   "Kloroplast",
+   "Lizosoma",
+   "Mitoxondriya faqat",
+   "Ribosoma faqat"
+  ],
+  "correct": 0,
+  "explanation": "Kloroplastlar fotosintez uchun kerak."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Fotosintez qayerda bo'ladi?",
+  "options": [
+   "Kloroplastda",
+   "Yadroning o'zida",
+   "Membranada",
+   "Vakuolada"
+  ],
+  "correct": 0,
+  "explanation": "Fotosintez kloroplastlarda kechadi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Fotosintez formulasi?",
+  "options": [
+   "6CO2 + 6H2O → C6H12O6 + 6O2",
+   "C6H12O6 → CO2 + H2O",
+   "H2O → H2 + O2",
+   "2H2 + O2 → H2O"
+  ],
+  "correct": 0,
+  "explanation": "Karbonat angidrid va suvdan glyukoza va kislorod hosil bo'ladi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Nafas olish formulasi (oddiy)?",
+  "options": [
+   "C6H12O6 + 6O2 → 6CO2 + 6H2O",
+   "6CO2 → C6H12O6",
+   "H2O → H2",
+   "N2 + O2"
+  ],
+  "correct": 0,
+  "explanation": "Organik modda kisloroddan foydalanib parchalanadi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Hujayra bo'linishi qaysi turlarda bo'ladi?",
+  "options": [
+   "Mitoz va meyoz",
+   "Faqat mitoz",
+   "Faqat meyoz",
+   "Bo'linmaydi"
+  ],
+  "correct": 0,
+  "explanation": "Mitoz — somatik, meyoz — jinsiy hujayralar uchun."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Tuproq nima?",
+  "options": [
+   "Organik va noorganik moddalar aralashmasi",
+   "Faqat qum",
+   "Faqat suv",
+   "Havo"
+  ],
+  "correct": 0,
+  "explanation": "Tuproq — mineral, organik moddalar va suvdan iborat."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "O'simlik ildizi nima qiladi?",
+  "options": [
+   "Suv va minerallarni so'radi",
+   "Fotosintez qiladi",
+   "Gul ochadi",
+   "Tuxum qo'yadi"
+  ],
+  "correct": 0,
+  "explanation": "Ildiz tuproqdan suv va oziqa moddalarini oladi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "O'simlik po'stlog'i?",
+  "options": [
+   "Himoya qiladi va bug'lanishdan saqlaydi",
+   "Fotosintez qiladi",
+   "Rang beradi",
+   "Ulg'uradi"
+  ],
+  "correct": 0,
+  "explanation": "Po'stlog'i jarohat va suv yo'qotishdan himoya qiladi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Xlorofil nima?",
+  "options": [
+   "Yashil pigment — yorug'likni yutadi",
+   "Protein",
+   "Yog'",
+   "Tuz"
+  ],
+  "correct": 0,
+  "explanation": "Xlorofil yorug'lik energiyasini fotosintezga aylantiradi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Hayvonlar qaysi tuzilishga ega?",
+  "options": [
+   "Ko'p hujayrali",
+   "Barchasi birtuzilishli",
+   "Fugratsiz",
+   "Faqat bir hujayrali"
+  ],
+  "correct": 0,
+  "explanation": "Ko'p hujayrali hayvonlarda organlar tizimi bo'ladi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Skelet vazifasi?",
+  "options": [
+   "Tasqiqlash va himoya",
+   "Nafas olish",
+   "Hid bilish",
+   "Ko'rish"
+  ],
+  "correct": 0,
+  "explanation": "Skelet tana shaklini ushlaydi va a'zolarni himoya qiladi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Odam yuragi nechta bo'shlig'i?",
+  "options": [
+   "4 ta",
+   "2 ta",
+   "3 ta",
+   "1 ta"
+  ],
+  "correct": 0,
+  "explanation": "Yurakda 2 qorcha va 2 bo'shlik bo'ladi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Qon aylanish tizimi nima qiladi?",
+  "options": [
+   "Oksigen va oziqani tarqatadi",
+   "Nafas oladi",
+   "Ko'radi",
+   "Eshitadi"
+  ],
+  "correct": 0,
+  "explanation": "Qon organizm bo'ylab moddalarni tashiydi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "O2 qonda qaysi tuzilishda tashiladi?",
+  "options": [
+   "Gemoglobin bilan",
+   "Plazmada erigan",
+   "Faqat suvda",
+   "Yadrolarda"
+  ],
+  "correct": 0,
+  "explanation": "Gemoglobin oksigen bilan birikadi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Buyrak vazifasi?",
+  "options": [
+   "Chiqindi moddalarni filtr qiladi",
+   "Tinish oladi",
+   "Ko'radi",
+   "Eshitadi"
+  ],
+  "correct": 0,
+  "explanation": "Buyrak qonni filtrlab siydik hosil qiladi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Miya qaysi tizimni boshqaradi?",
+  "options": [
+   "Nerv tizimini",
+   "Hazm tizimini",
+   "Suyakni",
+   "Tomoqni"
+  ],
+  "correct": 0,
+  "explanation": "Miya asosiy boshqaruv markazi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Nerv hujayrasi tuzilishi?",
+  "options": [
+   "Dendrit, tanacha, akson",
+   "Kloroplast",
+   "Vakuola",
+   "Ildiz"
+  ],
+  "correct": 0,
+  "explanation": "Nevron — axson va dendritlardan iborat."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Hid bilish organi?",
+  "options": [
+   "Burun",
+   "Quloq",
+   "Ko'z",
+   "Til"
+  ],
+  "correct": 0,
+  "explanation": "Burun — hid bilish analizatori."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Hozirgi zamon odami qaysi turkumga mansub?",
+  "options": [
+   "Primates",
+   "Qushlar",
+   "Reptiliyalar",
+   "Baliqlar"
+  ],
+  "correct": 0,
+  "explanation": "Odam — primatlar turkumiga kiradi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "O'simliklar va hayvonlar o'xshashligi?",
+  "options": [
+   "Hujayrali",
+   "Faqat o'simlik",
+   "Faqat hayvon",
+   "Yo'q"
+  ],
+  "correct": 0,
+  "explanation": "Ikkalasi ham ko'p hujayrali eukariotlar."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Bir hujayralilar misoli?",
+  "options": [
+   "Amoeba",
+   "Odam",
+   "Palma",
+   "Mushuk"
+  ],
+  "correct": 0,
+  "explanation": "Amoeba — bir hujayrali jonli organizm."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "O'tqazgich organ (o'simlik)?",
+  "options": [
+   "Yaproq",
+   "Ildiz",
+   "Gul",
+   "Urug'"
+  ],
+  "correct": 0,
+  "explanation": "Yaproq — asosiy o'tqazgich organ."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Suv o'simliklarga nima beradi?",
+  "options": [
+   "Suv va eruvchi minerallar",
+   "Faqat rang",
+   "Faqat hid",
+   "Faqat shakar"
+  ],
+  "correct": 0,
+  "explanation": "Ildiz tizimi suv bilan ta'minlaydi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Urug'dan nima o'sadi?",
+  "options": [
+   "Yangi o'simlik",
+   "Tosh",
+   "Suv",
+   "Havo"
+  ],
+  "correct": 0,
+  "explanation": "Urug' — yangi o'simlikning boshlanishi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Gul qaysi qismlardan iborat?",
+  "options": [
+   "Barg, ildiz, poya (asosiy)",
+   "Faqat barg",
+   "Faqat ildiz",
+   "Faqat gulxan"
+  ],
+  "correct": 0,
+  "explanation": "Asosiy organlar: ildiz, poya, barg; gul — ko'paytirish organi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Hayvonlar ovqatlanish turlari?",
+  "options": [
+   "Go'shtxo'r, o'txo'r, aralash",
+   "Faqat go'shtxo'r",
+   "Faqat o'txo'r",
+   "Ovqatlanmaydi"
+  ],
+  "correct": 0,
+  "explanation": "Rationalizmga qarab ovqatlanish farq qiladi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Hujayra va tizimlar",
+  "level": "oson",
+  "question": "Mikroorganizmlar — bu?",
+  "options": [
+   "Mikroskopik jonli organizmlar",
+   "Katta hayvonlar",
+   "O'simliklar",
+   "Toshlar"
+  ],
+  "correct": 0,
+  "explanation": "Bakteriyalar, protozoalar — mikroorganizmlar."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Protoplazma — bu?",
+  "options": [
+   "Hujayra mazgasi (yadro + sitoplazma)",
+   "Faqat yadro",
+   "Membrana",
+   "Kloroplast"
+  ],
+  "correct": 0,
+  "explanation": "Protoplazma — jonli modda, yadro va sitoplazmadan iborat."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Ribosoma vazifasi?",
+  "options": [
+   "Oqsil sintez qiladi",
+   "Energiya beradi",
+   "DNK saqlaydi",
+   "Himoya qiladi"
+  ],
+  "correct": 0,
+  "explanation": "Ribosomada protein biosintezi kechadi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Mitoxondriya nima qiladi?",
+  "options": [
+   "ATP — energiya ishlaydi",
+   "Rang beradi",
+   "Suv saqlaydi",
+   "Nafas oladi (to'g'ridan)"
+  ],
+  "correct": 0,
+  "explanation": "Mitoxondriya — hujayraning energiya stansiyasi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "ATP nima?",
+  "options": [
+   "Energiya ombori — adenozin trifosfat",
+   "Oqsil",
+   "DNK",
+   "Yog'"
+  ],
+  "correct": 0,
+  "explanation": "ATP hujayra energiyasining asosiy manbasi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Lizosoma vazifasi?",
+  "options": [
+   "Parchalovchi fermentlar",
+   "Fotosintez",
+   "Oqsil sintezi",
+   "Chiqindi chiqarish"
+  ],
+  "correct": 0,
+  "explanation": "Lizosoma eski organoidlarni parchalaydi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Vakuola vazifasi?",
+  "options": [
+   "Suv va chiqindi saqlaydi",
+   "Energiya",
+   "Genetika",
+   "Himoya (faqat)"
+  ],
+  "correct": 0,
+  "explanation": "O'simlik katta vakuolasi turgor bosimini ushlaydi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Mitoz natijasida?",
+  "options": [
+   "Ikki bir xil hujayra",
+   "Ikki xil hujayra",
+   "4 hujayra",
+   "Hech narsa"
+  ],
+  "correct": 0,
+  "explanation": "Mitoz — klonlash, irsiyat materiali bir xil."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Meyoz natijasida?",
+  "options": [
+   "4 ta gameta (yarim nabor)",
+   "2 ta somatik",
+   "1 ta hujayra",
+   "8 ta"
+  ],
+  "correct": 0,
+  "explanation": "Meyoz — jinsiy hujayralar uchun, kromosomlar yarimga tushadi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Odamda nechta kromosom?",
+  "options": [
+   "46 ta",
+   "23 ta",
+   "44 ta",
+   "48 ta"
+  ],
+  "correct": 0,
+  "explanation": "23 juft — umumiy 46 kromosom."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "O'simlik hujayra devori tarkibi?",
+  "options": [
+   "Selluloza",
+   "Kitin",
+   "Kollagen",
+   "Keratin"
+  ],
+  "correct": 0,
+  "explanation": "Selluloza — o'simlik devorining asosi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Hayvon hujayrasida devor bormi?",
+  "options": [
+   "Yo'q",
+   "Ha, sellulozali",
+   "Ha, toshli",
+   "Faqat bir tomonlama"
+  ],
+  "correct": 0,
+  "explanation": "Hayvon hujayralarida rigid devor yo'q."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Xujayra qatlamlari (hayvon)?",
+  "options": [
+   "Epitelial, biriktiruvchi, nerv, mushak",
+   "Faqat epitelial",
+   "Faqat suyak",
+   "Faqat qon"
+  ],
+  "correct": 0,
+  "explanation": "Asosiy to'qimalar: epitelial, bog'lovchi, nerv, mushak."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Suyak to'qimasi nima qiladi?",
+  "options": [
+   "Tasqiqlash va mineral ombori",
+   "Nafas",
+   "Ko'rish",
+   "Eshitish"
+  ],
+  "correct": 0,
+  "explanation": "Suyak skeletni tashkil qiladi, kalsiy saqlaydi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Mushak qisqarishi qaysi oqsil bilan?",
+  "options": [
+   "Aktin va miozin",
+   "Keratin",
+   "Kollagen",
+   "Xlorofil"
+  ],
+  "correct": 0,
+  "explanation": "Sarlaminga asoslanib qisqaradi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Nafas olish organlari (o'simlik)?",
+  "options": [
+   "Tomurchalar orqali",
+   "Og'iz",
+   "Burun",
+   "Buyrak"
+  ],
+  "correct": 0,
+  "explanation": "O'simlik tomurchalari gaz almashinuvini bajaradi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Tomoq vazifasi?",
+  "options": [
+   "Nafas va oziq o'tkazadi",
+   "Qon aylantiradi",
+   "Eshitadi",
+   "Ko'radi"
+  ],
+  "correct": 0,
+  "explanation": "Tomoq — havo va oziq yo'llarini ajratadi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Oshqozon fermetlari?",
+  "options": [
+   "Parchalovchi",
+   "Qaytaruvchi",
+   "Yig'uvchi",
+   "Yaratuvchi"
+  ],
+  "correct": 0,
+  "explanation": "Pepsin va boshqa fermentlar oziqni parchalaydi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Yaproq vazifasi?",
+  "options": [
+   "Gaz almashinuvi va bug'lanish",
+   "Eshitish",
+   "Hid bilish",
+   "Ta'm"
+  ],
+  "correct": 0,
+  "explanation": "Yaproq ustki qismida stomalar gaz almashinuvini boshqaradi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Bug'lanish qaysi organ orqali?",
+  "options": [
+   "Yaproq stomalari",
+   "Ildiz",
+   "Gul",
+   "Urug'"
+  ],
+  "correct": 0,
+  "explanation": "Transpiratsiya — stomalar orqali suv bug'lanishi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "O'simlik oqargani sababi?",
+  "options": [
+   "Xlorofil yo'qoladi",
+   "Suv ko'p",
+   "Yorug'lik kam",
+   "Harorat yuqori"
+  ],
+  "correct": 0,
+  "explanation": "Kuzda xlorofil parchalanib, boshqa pigmentlar ko'rinadi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Urug' tuzilishi?",
+  "options": [
+   "Embryo + oziqa ombori",
+   "Faqat embryo",
+   "Faqat qobiq",
+   "Suv"
+  ],
+  "correct": 0,
+  "explanation": "Embryo rivojlanishi uchun oziqa zaxirasi kerak."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Ko'paytirish usullari?",
+  "options": [
+   "Vegetativ, generativ, aralash",
+   "Faqat urug'",
+   "Faqat kesish",
+   "Yo'q"
+  ],
+  "correct": 0,
+  "explanation": "O'simliklar urug', kesish, ko'kartirish bilan ko'payadi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Changlanish — bu?",
+  "options": [
+   "Gulchangdan urug'lik naychasiga tushishi",
+   "Unibrq",
+   "Suv so'rilishi",
+   "Rang o'zgarishi"
+  ],
+  "correct": 0,
+  "explanation": "Пыльца (male gameta) pistilga tushadi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Ovoz qutisi qaysi hayvonlarda?",
+  "options": [
+   "Odam va ba'zi hayvonlarda",
+   "Barcha baliqlarda",
+   "Barcha o'simliklarda",
+   "Hech qandayda"
+  ],
+  "correct": 0,
+  "explanation": "Ovoz apparati ba'zi hayvonlarda rivojlangan."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Bolalar qaysi tizim rivoji?",
+  "options": [
+   "Nerv tizimi erta rivojlanadi",
+   "Suyak kech",
+   "Ko'z o'sha",
+   "Jigar o'sha"
+  ],
+  "correct": 0,
+  "explanation": "Nerv tizimi tug'ilishdan oldin va erta davrda faol."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Immunitet — bu?",
+  "options": [
+   "Organizmning kasallikka qarshi himoyasi",
+   "Nafas",
+   "Ovqat hazmi",
+   "Ko'rish"
+  ],
+  "correct": 0,
+  "explanation": "Immunitet — himoya mexanizmi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Oq qon tanachalari vazifasi?",
+  "options": [
+   "Mikroblarga qarshi kurashadi",
+   "Oksigen tashiydi",
+   "Qon quyish",
+   "Fotosintez"
+  ],
+  "correct": 0,
+  "explanation": "Leukositlar yallig'lanish va immunitetda ishtirok etadi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Qon plazmasi nima?",
+  "options": [
+   "Suyuq qism",
+   "Qizil tanachalar",
+   "Leukositlar",
+   "Trombotsitlar"
+  ],
+  "correct": 0,
+  "explanation": "Plazma — qonning suyuq komponenti (asosan suv)."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Trombotsitlar nima qiladi?",
+  "options": [
+   "Qon quyilishini to'xtatadi (zaxirasi)",
+   "Oksigen tashiydi",
+   "Mikrob o'ldiradi",
+   "Eritma"
+  ],
+  "correct": 0,
+  "explanation": "Trombotsitlar — qon quyilish mexanizmi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Buyrak nefronlari vazifasi?",
+  "options": [
+   "Plazmada filtr qiladi",
+   "Qon ishlab chiqadi",
+   "Ovqat hazm qiladi",
+   "Havoni tozalaydi"
+  ],
+  "correct": 0,
+  "explanation": "Nefron — buyrakning ish birlikcha filtratsiya bajaradi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "O'simlik va hayvonlar",
+  "level": "orta",
+  "question": "Diabet — bu?",
+  "options": [
+   "Qondada shakar ortishi",
+   "Ko'rish buzilishi",
+   "Suyak sinishi",
+   "Yurak urishi"
+  ],
+  "correct": 0,
+  "explanation": "Qonda glyukoza nazoratsiz oshadi (insulin muammosi)."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "DNK ikki zanjir qanday joylashadi?",
+  "options": [
+   "Aralashma (komplementar)",
+   "Parallel",
+   "Aralashmaydi",
+   "Faqat bir zanjir"
+  ],
+  "correct": 0,
+  "explanation": "A-T, G-C juftlanishi — komplementarlik."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Nukleotid tarkibi?",
+  "options": [
+   "Shakar, fosfat, azotli asos",
+   "Faqat shakar",
+   "Faqat protein",
+   "Faqat yog'"
+  ],
+  "correct": 0,
+  "explanation": "Uch komponent: pentoz, fosfat kislota, bazalar."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Replikatsiya — bu?",
+  "options": [
+   "DNK nusxalanishi",
+   "Oqsil sintezi",
+   "Hujayra bo'linishi",
+   "Fotosintez"
+  ],
+  "correct": 0,
+  "explanation": "S- davrida DNK ikki nusxaga ko'payadi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Gen kodoni nechta nukleotiddan iborat?",
+  "options": [
+   "3 ta",
+   "1 ta",
+   "2 ta",
+   "6 ta"
+  ],
+  "correct": 0,
+  "explanation": "Bir kodon — uch nukleotid, bitta aminokislota."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Transkripsiya qayerda?",
+  "options": [
+   "Yadrodan (RNK sintezi)",
+   "Ribosomada",
+   "Mitoxondriyada",
+   "Membranada"
+  ],
+  "correct": 0,
+  "explanation": "DNK dan RNK nusxasi yasaladi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Translate qayerda?",
+  "options": [
+   "Ribosomada",
+   "Yadrodan",
+   "Lizosomada",
+   "Kloroplastda"
+  ],
+  "correct": 0,
+  "explanation": "mRNA bo'yicha oqsil zanjiri yig'iladi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Meyozda kromosomlar soni?",
+  "options": [
+   "Yarimga tushadi",
+   "Oshadi",
+   "O'zgarmaydi",
+   "Tuttaga aylanadi"
+  ],
+  "correct": 0,
+  "explanation": "2n → n — gametalar uchun."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "O'ta o'zgaruvchanlik (mutatsiya)?",
+  "options": [
+   "DNK ketma-ketligining o'zgarishi",
+   "Oqsil normal",
+   "Faqat rang",
+   "Hujayra o'lmasin"
+  ],
+  "correct": 0,
+  "explanation": "Mutatsiya genetik material o'zgarishi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Tabiiy tanlanish kim tomonidan?",
+  "options": [
+   "Darvin",
+   "Mendel",
+   "Pavlov",
+   "Lavuazye"
+  ],
+  "correct": 0,
+  "explanation": "Darwin — evolyutsiya nazariyasi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Mendel qonunlari qaysi tajribada?",
+  "options": [
+   "No'xat",
+   "Sichqon",
+   "Odam",
+   "Baliq"
+  ],
+  "correct": 0,
+  "explanation": "No'xat o'simliklarida irsiyat qonunlarini kashf etdi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Genotip — bu?",
+  "options": [
+   "Genlar majmui",
+   "Ko'rinish",
+   "Faqat fenotip",
+   "Kromosom soni"
+  ],
+  "correct": 0,
+  "explanation": "Genotip — organizmning genetik tarkibi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Fenotip — bu?",
+  "options": [
+   "Ko'rinish va xossalar",
+   "Faqat gen",
+   "DNK",
+   "Kromosom"
+  ],
+  "correct": 0,
+  "explanation": "Fenotip — genotip va muhit ta'siridagi ko'rinish."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Homozigot — bu?",
+  "options": [
+   "Bir xil allellar",
+   "Boshqacha allellar",
+   "Hibrid",
+   "Mutatsiya"
+  ],
+  "correct": 0,
+  "explanation": "Masalan, AA yoki aa — homozigot."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Ko'k ko'z dominantmi?",
+  "options": [
+   "Yo'q, recessiv (odatda)",
+   "Ha, doimo",
+   "Nol",
+   "Faqat ayollarda"
+  ],
+  "correct": 0,
+  "explanation": "Ko'k ko'z — recessiv xossa (ko'p hollarda)."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "O'simliklarda urug'lanish turi?",
+  "options": [
+   "Ikki turli",
+   "Faqat o'z-o'zidan",
+   "Faqat sun'iy",
+   "Umuman yo'q"
+  ],
+  "correct": 0,
+  "explanation": "O'simliklarda o'z-o'zidan va boshqa changlanish uchraydi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Xromosomalar qayerda?",
+  "options": [
+   "Sitoplazmada emas, yadrodan bo'linishda",
+   "Membranada",
+   "Faqat ildizda",
+   "Lizosomada"
+  ],
+  "correct": 0,
+  "explanation": "Mitoz/meyozda kromosomlar ko'rinadi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Qon guruhlari qanday belgilanadi?",
+  "options": [
+   "A, B, AB, 0 (O)",
+   "Faqat A va B",
+   "1,2,3,4",
+   "Rang bilan"
+  ],
+  "correct": 0,
+  "explanation": "AB0 tizimi — eritrotsit yuzasidagi antigenlar."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Rh faktor nima?",
+  "options": [
+   "Eritrotsit antigeni (+ yoki −)",
+   "Qon bosimi",
+   "Shakar",
+   "Harorat"
+  ],
+  "correct": 0,
+  "explanation": "Rh (+) yoki Rh (−) — gemogenlik muammosida ahamiyatli."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Transfuziya qachon kerak?",
+  "options": [
+   "Qon yo'qotilganda",
+   "Bosh og'rig'ida",
+   "Isitma",
+   "Yo'tal"
+  ],
+  "correct": 0,
+  "explanation": "Qon quyish qon yo'qotish va ayrim kasalliklarda."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Oziq zanjiri kim boshlaydi?",
+  "options": [
+   "O'simlik",
+   "Yirtqich",
+   "Shamollatuvchi",
+   "Mikrob"
+  ],
+  "correct": 0,
+  "explanation": "Oziq zanjiri o'simliklar bilan boshlanadi (producent)."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Dekompozitorlar — bu?",
+  "options": [
+   "Chiqindilarni parchalovchi",
+   "Yirtqichlar",
+   "O'simliklar",
+   "Yovvoyi"
+  ],
+  "correct": 0,
+  "explanation": "G'ubor qo'ziqorinlari va bakteriyalar qayta aylantiradi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Ekotizim — bu?",
+  "options": [
+   "Organizmlar va muhit o'zaro ta'siri",
+   "Faqat o'simlik",
+   "Faqat hayvon",
+   "Shahar"
+  ],
+  "correct": 0,
+  "explanation": "Tirik va notirik muhit yagona tizim."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Qutb zonasi o'simliklari?",
+  "options": [
+   "Qisqa, butalar",
+   "Baland daraxtlar",
+   "Palma",
+   "Bambuk"
+  ],
+  "correct": 0,
+  "explanation": "Sovuq va qisqa mavsum sababli baland o'simliklar yo'q."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Suv ekotizimida oziqlanish?",
+  "options": [
+   "Fitoplanktondan boshlanadi",
+   "Aylanmaydi",
+   "Faqat baliq",
+   "Havo"
+  ],
+  "correct": 0,
+  "explanation": "Mikroskopik o'simliklar — asosiy producentlar."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Chumolilar va asalarilar qaysi turkumda?",
+  "options": [
+   "Hasharotlar",
+   "Baliqlar",
+   "Surgichlar",
+   "Qushlar"
+  ],
+  "correct": 0,
+  "explanation": "Insecta — olti oyquli, uchaymoq."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Baliq nafas olishi?",
+  "options": [
+   "Tarozi orqali",
+   "O'pka",
+   "Yaproq",
+   "Teri"
+  ],
+  "correct": 0,
+  "explanation": "Tarozi suvdan kislorodni ajratadi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Surgichlar qaysi muhitda?",
+  "options": [
+   "Suvda va quruqlikda yarim",
+   "Faqat dengizda",
+   "Faqat tuproqda",
+   "Havoda"
+  ],
+  "correct": 0,
+  "explanation": "Amfibiya — suv va quruqlik davri."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Aralash urug'lantirish foydasi?",
+  "options": [
+   "Genetik xilma-xillik oshadi",
+   "Kamayadi",
+   "Nolga teng",
+   "O'simlik o'ladi"
+  ],
+  "correct": 0,
+  "explanation": "Yangi kombinatsiyalar moslashuvchanlik beradi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Endokrin bezlar gormonlar?",
+  "options": [
+   "Qonga chiqaradi",
+   "Faqat oshqozonga",
+   "Nerv orqali",
+   "Havo orqali"
+  ],
+  "correct": 0,
+  "explanation": "Gormonlar qon orqali hujayralarga ta'sir qiladi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Qalqonsimon bez gormoni?",
+  "options": [
+   "Tireoksin",
+   "Insulin",
+   "Adrenalin",
+   "Melatonin"
+  ],
+  "correct": 0,
+  "explanation": "Tireoksin metabolizmni boshqaradi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Insulin qaysi bezda ishlab chiqariladi?",
+  "options": [
+   "Oshqozon osti bezi",
+   "Jigar",
+   "Buyrak",
+   "Miya"
+  ],
+  "correct": 0,
+  "explanation": "Langerhans orollarida beta-hujayralar insulinni ishlab chiqaradi."
+ },
+ {
+  "subject": "Biologiya",
+  "emoji": "🧬",
+  "topic": "Genetika va ekologiya",
+  "level": "qiyin",
+  "question": "Adrenalin qachon ko'payadi?",
+  "options": [
+   "Xavf va stress paytida",
+   "Uxlashda",
+   "Ovqat hazmida",
+   "Tinch o'tirganda"
+  ],
+  "correct": 0,
+  "explanation": "'Fight or flight' javobi uchun."
+ }
+]

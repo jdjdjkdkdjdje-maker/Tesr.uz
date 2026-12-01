@@ -1,0 +1,1367 @@
+[
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Kuch birligi?",
+  "options": [
+   "Nyuton",
+   "Joul",
+   "Vatt",
+   "Paskal"
+  ],
+  "correct": 0,
+  "explanation": "Kuch SI birlikda nyuton (N) bilan o'lchanadi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Massa birligi?",
+  "options": [
+   "Kilogramm",
+   "Metr",
+   "Sekund",
+   "Litri"
+  ],
+  "correct": 0,
+  "explanation": "Massa birligi — kilogramm (kg)."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Uzunlik birligi?",
+  "options": [
+   "Metr",
+   "Kilogramm",
+   "Joul",
+   "Nyuton"
+  ],
+  "correct": 0,
+  "explanation": "Uzunlik SI birligi — metr (m)."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Vaqt birligi?",
+  "options": [
+   "Sekund",
+   "Metr",
+   "Kilogramm",
+   "Vatt"
+  ],
+  "correct": 0,
+  "explanation": "Vaqt birligi — sekund (s)."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Tezlik formulasi?",
+  "options": [
+   "v = s/t",
+   "v = m·t",
+   "v = s·t",
+   "v = m/s²"
+  ],
+  "correct": 0,
+  "explanation": "Tezlik = yo'l : vaqt."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Tezlik birligi?",
+  "options": [
+   "m/s",
+   "kg",
+   "N",
+   "J"
+  ],
+  "correct": 0,
+  "explanation": "Tezlik metr/sekund bilan o'lchanadi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Sekundiga 20 m yurgan mashina tezligi?",
+  "options": [
+   "20 m/s",
+   "0,05 m/s",
+   "200 m/s",
+   "2 m/s"
+  ],
+  "correct": 0,
+  "explanation": "v = 20 m / 1 s = 20 m/s."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Erkin tushish tezlanishi (Yerda)?",
+  "options": [
+   "9,8 m/s²",
+   "1,8 m/s²",
+   "98 m/s²",
+   "0,98 m/s²"
+  ],
+  "correct": 0,
+  "explanation": "g ≈ 9,8 m/s²."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Inersiya qonuni kimga tegishli?",
+  "options": [
+   "Nyuton",
+   "Eynshteyn",
+   "Galiley",
+   "Paskal"
+  ],
+  "correct": 0,
+  "explanation": "Nyutoning birinchi qonuni — inersiya qonuni."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "F = m·a — bu?",
+  "options": [
+   "Nyutonning ikkinchi qonuni",
+   "Boyl qonuni",
+   "Ohm qonuni",
+   "Arximed qonuni"
+  ],
+  "correct": 0,
+  "explanation": "Kuch = massa × tezlanish."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Jisim sirtidan siqib olinadigan kuchga nima deyiladi?",
+  "options": [
+   "Bosim",
+   "Tezlik",
+   "Energiya",
+   "Quvvat"
+  ],
+  "correct": 0,
+  "explanation": "Bosim = kuch : yuza."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Bosim birligi?",
+  "options": [
+   "Paskal",
+   "Nyuton",
+   "Joul",
+   "Vatt"
+  ],
+  "correct": 0,
+  "explanation": "1 Pa = 1 N/m²."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Suv qatlamining bosimi nima bilan o'zgaradi?",
+  "options": [
+   "Chuqurlik bilan",
+   "Rang bilan",
+   "Hajm bilan doimo",
+   "O'zgarmaydi"
+  ],
+  "correct": 0,
+  "explanation": "Suv bosimi chuqurlikka proporsional."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Arximed kushi qaysi holda paydo bo'ladi?",
+  "options": [
+   "Jism suyuq yoki gaz ichida bo'lganda",
+   "Faqat havoda",
+   "Faqat vakuumda",
+   "Hech qachon"
+  ],
+  "correct": 0,
+  "explanation": "Suyuq ichidagi jismga Arximed kushi ta'sir qiladi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Yengil jism suyuqlikda nima qiladi?",
+  "options": [
+   "Suzadi (cho'kmaydi)",
+   "Darhol cho'kadi",
+   "Eriydi",
+   "Yonadi"
+  ],
+  "correct": 0,
+  "explanation": "Zichligi suyuqlikdan kichik jism suzadi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Issiqlik — bu?",
+  "options": [
+   "Energiya turi",
+   "Kuch turi",
+   "Massa turi",
+   "Zaryad turi"
+  ],
+  "correct": 0,
+  "explanation": "Issiqlik — energiyaning bir ko'rinishi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Energiya birligi?",
+  "options": [
+   "Joul",
+   "Nyuton",
+   "Paskal",
+   "Kelvin"
+  ],
+  "correct": 0,
+  "explanation": "Energiya joul (J) bilan o'lchanadi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Kinetik energiya — bu?",
+  "options": [
+   "Harakatdagi jism energiyasi",
+   "Tinch turuvchi jism",
+   "Issiqlik",
+   "Yorug'lik"
+  ],
+  "correct": 0,
+  "explanation": "Kinetik energiya harakat bilan bog'liq."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Potensial energiya — bu?",
+  "options": [
+   "Balandlikdagi jism energiyasi",
+   "Harakat energiyasi",
+   "Zaryad energiyasi emas",
+   "Ovoz energiyasi"
+  ],
+  "correct": 0,
+  "explanation": "Gravitatsion potensial energiya balandlikka bog'liq."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Quvvat nima ko'rsatadi?",
+  "options": [
+   "Ish bajarilish tezligini",
+   "Faqat massani",
+   "Faqat tezlikni",
+   "Bosimni"
+  ],
+  "correct": 0,
+  "explanation": "Quvvat — ish bajarilish tezligi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Quvvat birligi?",
+  "options": [
+   "Vatt",
+   "Joul",
+   "Nyuton",
+   "Paskal"
+  ],
+  "correct": 0,
+  "explanation": "1 Vatt = 1 J/s."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "1 kVt — bu nechta Vatt?",
+  "options": [
+   "1000",
+   "100",
+   "10",
+   "10000"
+  ],
+  "correct": 0,
+  "explanation": "kilo — 1000 prefiksi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Yorug'lik qancha tezlikda tarqaladi?",
+  "options": [
+   "300 000 km/s",
+   "3000 km/s",
+   "30 km/s",
+   "3 000 000 km/s"
+  ],
+  "correct": 0,
+  "explanation": "Vakuumda yorug'lik tezligi ≈ 3×10⁸ m/s."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Ovoz havoda qancha tezlikda tarqaladi?",
+  "options": [
+   "Taxminan 340 m/s",
+   "3400 m/s",
+   "34 m/s",
+   "300 000 m/s"
+  ],
+  "correct": 0,
+  "explanation": "Havo ichida ovoz tezligi ≈ 340 m/s (20 °C)."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Yorug'lik qaysi holda singaradi?",
+  "options": [
+   "Boshqa muhitga o'tganda",
+   "Hech qachon",
+   "Faqat suvda",
+   "Faqat oynada emas"
+  ],
+  "correct": 0,
+  "explanation": "Muhit o'zgarsa tezlik o'zgaradi va sinish sodir bo'ladi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Linzaning vazifasi?",
+  "options": [
+   "Yorug'likni yig'ish yoki sochish",
+   "Ovozni kuchaytirish",
+   "Issiqlikni saqlash",
+   "Zaryadlash"
+  ],
+  "correct": 0,
+  "explanation": "Linsa yorug'lik nurlarini yig'adi yoki sochadi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Ko'z qaysi organ?",
+  "options": [
+   "Ko'rish organi",
+   "Eshitish",
+   "Hid bilish",
+   "Ta'm"
+  ],
+  "correct": 0,
+  "explanation": "Ko'z — ko'rish analizatori."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Quloq qaysi vazifani bajaradi?",
+  "options": [
+   "Eshitish",
+   "Ko'rish",
+   "Hid bilish",
+   "Teginish"
+  ],
+  "correct": 0,
+  "explanation": "Quloq — eshitish organi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "Temperatura nima bilan o'lchanadi?",
+  "options": [
+   "Kelvin yoki Selsiy",
+   "Nyuton",
+   "Joul",
+   "Paskal"
+  ],
+  "correct": 0,
+  "explanation": "Harorat kelvin (K) va Selsiy (°C) shkalasida."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "oson",
+  "question": "0 °C — bu nechta Kelvin?",
+  "options": [
+   "273",
+   "100",
+   "32",
+   "0"
+  ],
+  "correct": 0,
+  "explanation": "T(K) = t(°C) + 273."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Tezlanish formulasi?",
+  "options": [
+   "a = Δv / t",
+   "a = v · t",
+   "a = s · t",
+   "a = m / t"
+  ],
+  "correct": 0,
+  "explanation": "Tezlanish — tezlikning o'zgarish sur'ati."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "20 m/s dan 40 m/s ga 4 soniyada oshsa tezlanish?",
+  "options": [
+   "5 m/s²",
+   "10 m/s²",
+   "20 m/s²",
+   "2,5 m/s²"
+  ],
+  "correct": 0,
+  "explanation": "a = (40−20)/4 = 5 m/s²."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Nyutonning 3-qonuni?",
+  "options": [
+   "Harakatga qarshi teng kuch",
+   "F=ma",
+   "Inersiya",
+   "Gravitatsiya"
+  ],
+  "correct": 0,
+  "explanation": "Harakatga qarshi kuch teng va teskari yo'nalishda."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Harakat turlari?",
+  "options": [
+   "Tekis, o'zgaruvchan tezlikli",
+   "Faqat tekis",
+   "Faqat aylanma",
+   "Faqat tez"
+  ],
+  "correct": 0,
+  "explanation": "Harakat tezlikka qarab tekis va o'zgaruvchan bo'ladi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Bir tekis harakatda tezlanish?",
+  "options": [
+   "Nol",
+   "Doimiy musbat",
+   "Doimiy manfiy",
+   "O'zgaruvchan"
+  ],
+  "correct": 0,
+  "explanation": "Tezlik o'zgarmasa a = 0."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Erkin tushishda tezlanish?",
+  "options": [
+   "Doimiy g = 9,8 m/s²",
+   "0",
+   "O'sib boradi",
+   "Kamayadi"
+  ],
+  "correct": 0,
+  "explanation": "Yer yaqinida g taxminan doimiy."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Issiqlik o'tkazinish usullari?",
+  "options": [
+   "Kонveksiya, radiatsiya, o'tkazish",
+   "Faqat radiatsiya",
+   "Faqat konveksiya",
+   "Faqat ovoz"
+  ],
+  "correct": 0,
+  "explanation": "Uch usul: o'tkazish, konveksiya, radiatsiya."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Metall issiqlikni yaxshi o'tkazadi, chunki?",
+  "options": [
+   "Erkin elektronlari ko'p",
+   "Zichligi katta",
+   "Rangi qorong'i",
+   "Hidlanadi"
+  ],
+  "correct": 0,
+  "explanation": "Metallarda erkin elektronlar issiqlikni o'tkazadi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Havo qanday o'tkazadi?",
+  "options": [
+   "Yomon o'tkazadi (yaxshi izolyator)",
+   " Juda yaxshi",
+   "Metalldan yaxshi",
+   "Hech o'tkazmaydi"
+  ],
+  "correct": 0,
+  "explanation": "Havo yomon issiqlik o'tkazgichi — izolyator."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Konveksiya — bu?",
+  "options": [
+   "Suyuq yoki gaz harakati orqali issiqlik o'tishi",
+   "Faqat nur",
+   "Faqat kontakt",
+   "Muzlash"
+  ],
+  "correct": 0,
+  "explanation": "Issiqlik oqimi — muhit zarrachalari harakati bilan."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Radiatsiya — bu?",
+  "options": [
+   "Elektromagnit to'lqinlar orqali energiya",
+   "Faqat havo",
+   "Faqat suv",
+   "Ovoz"
+  ],
+  "correct": 0,
+  "explanation": "Quyosh energiyasi radiatsiya orqali keladi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Erish harorati nima?",
+  "options": [
+   "Moddaning suyuqlikka aylanish harorati",
+   "Qaynash",
+   "Muzlash",
+   "Qizish boshlanishi"
+  ],
+  "correct": 0,
+  "explanation": "Erish — qattiq moddaning suyuqlikka o'tishi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Qaynash harorati nima bosimga bog'liq?",
+  "options": [
+   "Bosimga to'liq bog'liq",
+   "Hech qanday",
+   "Faqat rangga",
+   "Faqat hajmga"
+  ],
+  "correct": 0,
+  "explanation": "Bosim oshsa qaynash harorati ko'tariladi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Bug'lanish — bu?",
+  "options": [
+   "Suyuqlikdan gazga o'tish",
+   "Gazdan suyuqlikka",
+   "Qattiqdan suyuqqa",
+   "Muzlash"
+  ],
+  "correct": 0,
+  "explanation": "Bug'lanish — suyuqlik yuzasidan tez bug'lanish."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Dimlanish — bu?",
+  "options": [
+   "Suyuqlikning asta-sekin bug'lanishi",
+   "Qaynash",
+   "Muzlash",
+   "Erish"
+  ],
+  "correct": 0,
+  "explanation": "Dimlanish — harorat pastgina suyuqlik bug'lanishi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Ohm qonuni?",
+  "options": [
+   "I = U / R",
+   "U = I · R",
+   "R = U · I",
+   "P = U · I"
+  ],
+  "correct": 0,
+  "explanation": "Tok kuchi = kuchlanish : qarshilik."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Tok kuchi birligi?",
+  "options": [
+   "Amper",
+   "Vatt",
+   "Volt",
+   "Om"
+  ],
+  "correct": 0,
+  "explanation": "Tok amper (A) bilan o'lchanadi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Kuchlanish birligi?",
+  "options": [
+   "Volt",
+   "Amper",
+   "Om",
+   "Vatt"
+  ],
+  "correct": 0,
+  "explanation": "Kuchlanish volt (V)."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Qarshilik birligi?",
+  "options": [
+   "Om",
+   "Amper",
+   "Volt",
+   "Vatt"
+  ],
+  "correct": 0,
+  "explanation": "Qarshilik om (Ω)."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "U = 12 V, R = 4 Ω bo'lsa I?",
+  "options": [
+   "3 A",
+   "48 A",
+   "0,33 A",
+   "8 A"
+  ],
+  "correct": 0,
+  "explanation": "I = 12/4 = 3 A."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Seriya ulanishda qarshilik?",
+  "options": [
+   "Qo'shiladi",
+   "Kamayadi",
+   "O'zgarmaydi",
+   "Nolga teng"
+  ],
+  "correct": 0,
+  "explanation": "R = R1 + R2 + ..."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Parallel ulanishda qarshilik?",
+  "options": [
+   "Kamayadi",
+   "Qo'shiladi",
+   "O'zgarmaydi",
+   "Oshadi"
+  ],
+  "correct": 0,
+  "explanation": "Parallel ulanishda umumiy qarshilik kamayadi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Elektr stansiyasida energiya qanday hosil bo'ladi?",
+  "options": [
+   "Generator orqali",
+   "Faqat quyoshdan",
+   "Faqat shamoldan",
+   "Batareyadan"
+  ],
+  "correct": 0,
+  "explanation": "Generator mexanik energiyani elektr energiyasiga aylantiradi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Transformator nima qiladi?",
+  "options": [
+   "Kuchlanish darajasini o'zgartiradi",
+   "Tokni to'xtatadi",
+   "Rangni o'zgartiradi",
+   "Ovozni kuchaytiradi"
+  ],
+  "correct": 0,
+  "explanation": "Transformator AC kuchlanishni ko'taradi yoki pasaytiradi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Elektr energiyasi birligi?",
+  "options": [
+   "kilovatt-saat (kW·s)",
+   "Amper",
+   "Volt",
+   "Om"
+  ],
+  "correct": 0,
+  "explanation": "W = P · t; amaliyotda kW·s ishlatiladi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Lamba75 W 4 soat ishlansa nechta kWh?",
+  "options": [
+   "0,3 kWh",
+   "75 kWh",
+   "4 kWh",
+   "300 kWh"
+  ],
+  "correct": 0,
+  "explanation": "W = 0,075 kW × 4 s = 0,3 kW·s."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Issiqlik enerigisi qaysi qonun bilan o'lchanadi?",
+  "options": [
+   "Joul qonuni",
+   "Ohm",
+   "Arximed",
+   "Gay-Lüssac"
+  ],
+  "correct": 0,
+  "explanation": "Q = cmΔt — Joul qonuni."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Spetsifik issiqlik — bu?",
+  "options": [
+   "1 kg moddaning 1 °C qizishi uchun kerakli issiqlik",
+   "Umumiy issiqlik",
+   "Faqat suv uchun",
+   "Harorat"
+  ],
+  "correct": 0,
+  "explanation": "c — moddaning xossasi (J/(kg·°C))."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Suvning spetsifik issiqlik kattaligi?",
+  "options": [
+   "Katta (4200 J/(kg·°C))",
+   "Kichik",
+   "Nol",
+   "Metallardan katta emas"
+  ],
+  "correct": 0,
+  "explanation": "Suv yuqori issiqlik sig'imga ega — sovutgich sifatida."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Mexanika va energiya",
+  "level": "orta",
+  "question": "Yorug'lik qaytishi qonuni?",
+  "options": [
+   "Kelish burchagi = ketish burchagi",
+   "Katta har doim",
+   "Nolga teng",
+   "90°"
+  ],
+  "correct": 0,
+  "explanation": "Yorug'lik aks ettirilganda burchaklar teng."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Ikkinchi harakat qonuni: s = v0·t + ...",
+  "options": [
+   "a·t²/2",
+   "a·t",
+   "v·a",
+   "m·a"
+  ],
+  "correct": 0,
+  "explanation": "To'g'ri tezlanishli harakat: s = v₀t + at²/2."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "v0 = 0, a = 2 m/s², t = 5 s bo'lsa s?",
+  "options": [
+   "25 m",
+   "10 m",
+   "50 m",
+   "5 m"
+  ],
+  "correct": 0,
+  "explanation": "s = 0 + 2·25/2 = 25 m."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "v² = v0² + 2as formulasi qachon ishlatiladi?",
+  "options": [
+   "Vaqt berilmaganda",
+   "Doimiy tezlanishda",
+   "Faqat tushishda",
+   "Aylanishda"
+  ],
+  "correct": 0,
+  "explanation": "Vaqt o'rniga yo'l va tezlanish orqali."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Impuls formulasi?",
+  "options": [
+   "p = m·v",
+   "p = m/a",
+   "p = v/m",
+   "p = F·t"
+  ],
+  "correct": 0,
+  "explanation": "Mexanik impuls = massa × tezlik."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Saqlanish qonuni: impulslar?",
+  "options": [
+   "Teng bo'ladi (tashqi kuch yo'qda)",
+   "Nolga teng",
+   "Katta",
+   "O'zgaradi"
+  ],
+  "correct": 0,
+  "explanation": "Tashqi kuch ta'sirida umumiy impuls saqlanadi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Molyar tezlik qanday ifodalanadi?",
+  "options": [
+   "v = √(8RT/(πM))",
+   "v = RT",
+   "v = P·V",
+   "v = m·g"
+  ],
+  "correct": 0,
+  "explanation": "Maksimal tezlik statistik formulada."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Ideal gazning ichki energiyasi nima bog'liq?",
+  "options": [
+   "Faqat haroratga",
+   "Faqat bosimga",
+   "Faqat hajmga",
+   "Rangga"
+  ],
+  "correct": 0,
+  "explanation": "U = n·(i/2)·R·T — faqat T ga bog'liq."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Karno sikli qanday haroratlar orasida?",
+  "options": [
+   "Ikki manba orasida",
+   "Bitta haroratda",
+   "Nol haroratda",
+   "Faqat muzda"
+  ],
+  "correct": 0,
+  "explanation": "Issiqlik manbalari T1 va T2 orasida."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Karno koeffitsienti?",
+  "options": [
+   "1 − T2/T1",
+   "T1/T2",
+   "T2·T1",
+   "1 − T1/T2"
+  ],
+  "correct": 0,
+  "explanation": "η = 1 − T₂/T₁ (absolut haroratlarda)."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Entropiya nima?",
+  "options": [
+   "Bezatilish darajasi",
+   "Energiya",
+   "Kuch",
+   "Massa"
+  ],
+  "correct": 0,
+  "explanation": "Entropiya — tizimning tartibsizlik darajasi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Ikkinchi termodinamika qonuni?",
+  "options": [
+   "Entropiya oshib boradi",
+   "Energiya yo'qoladi",
+   "Massa o'zgaradi",
+   "Tezlik nolga teng"
+  ],
+  "correct": 0,
+  "explanation": "Yopiq tizimda entropiya kamaymaydi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Elektr maydon kuchi qaysi formulada?",
+  "options": [
+   "E = F/q",
+   "E = m·g",
+   "E = I·R",
+   "E = P·t"
+  ],
+  "correct": 0,
+  "explanation": "Maydon kuchi = kuch : zaryad."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Koulomb qonuni?",
+  "options": [
+   "F = k·q1q2/r²",
+   "F = m·a",
+   "F = I·U",
+   "F = p/t"
+  ],
+  "correct": 0,
+  "explanation": "Zaryadlangan jismalar orasidagi kuch."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Elektr maydon kuchlanishi?",
+  "options": [
+   "U = E·d",
+   "U = I·R",
+   "U = F/q",
+   "U = mgh"
+  ],
+  "correct": 0,
+  "explanation": "Bir tekis maydonda U = E·d."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Diektrik nima?",
+  "options": [
+   "Elektr o'tkazmaydigan modda",
+   "Yaxshi o'tkazgich",
+   "Gaz",
+   "Metall"
+  ],
+  "correct": 0,
+  "explanation": "Dielektrik — elektr maydonini o'tkazuvchi, tok o'tkazmaydigan."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Kondensator nima saqlaydi?",
+  "options": [
+   "Elektr zaryadini",
+   "Issiqlikni",
+   "Ovozni",
+   "Yorug'likni"
+  ],
+  "correct": 0,
+  "explanation": "Kondensator elektr maydonida energiya saqlaydi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Magnit maydon kuchi qayerda?",
+  "options": [
+   "Harakatdagi zaryadga",
+   "Tinch zaryadga",
+   "Faqat suvga",
+   "Faqat gazga"
+  ],
+  "correct": 0,
+  "explanation": "Harakatdagi zaryad magnit kuchga uchraydi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Faraday qonuni?",
+  "options": [
+   "Induksiya kuchlanishi o'zgarishga proporsional",
+   "F = ma",
+   "I = U/R",
+   "p = mv"
+  ],
+  "correct": 0,
+  "explanation": "Flux o'zgarsa EMK paydo bo'ladi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Lents qonuni?",
+  "options": [
+   "Induksiya oqimi o'zgarishga qarshi",
+   "Oqim katta",
+   "Oqim nol",
+   "Oqim teskari emas"
+  ],
+  "correct": 0,
+  "explanation": "Induksiya oqimi o'zgarishga qarshi yo'nalishda."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Alternativ tok chastotasi (O'zbekiston)?",
+  "options": [
+   "50 Gz",
+   "60 Gz",
+   "100 Gz",
+   "5 Gz"
+  ],
+  "correct": 0,
+  "explanation": "Tarmoq chastotasi 50 Gz."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Yarim o'tkazgich nima?",
+  "options": [
+   "Tok o'tkazish qobiliyati o'rta",
+   "Metall",
+   "Dielektrik",
+   "Gaz"
+  ],
+  "correct": 0,
+  "explanation": "Yarim o'tkazgichlar — tranzistorlar asosi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Fotoreaksiyada o'tkazgichlik oshadi, bu effekt?",
+  "options": [
+   "Fotorezistivlik",
+   "Ker",
+   "Pyezo",
+   "Termoelektr"
+  ],
+  "correct": 0,
+  "explanation": "Yorug'lik ta'sirida qarshilik kamayadi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Yorug'lik qayta hosil qiluvchi material?",
+  "options": [
+   "Lyuminofor",
+   "Metall",
+   "Suv",
+   "Havo"
+  ],
+  "correct": 0,
+  "explanation": "Lyuminoforlar fluoresensiya beradi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Laser qisqartmasi inglizcha?",
+  "options": [
+   "Light Amplification by Stimulated Emission",
+   "Long Wave",
+   "Low Energy",
+   "Linear Amplifier"
+  ],
+  "correct": 0,
+  "explanation": "LASER — kuchaytirilgan yorug'lik."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Atom yadrosida kuch?",
+  "options": [
+   "Yadroviy kuch",
+   "Gravitatsiya",
+   "Elektr only",
+   "Magnit"
+  ],
+  "correct": 0,
+  "explanation": "Zaif yadroviy kuch proton va neytronlarni ushlaydi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Yadroviy reaksiya energiyasi?",
+  "options": [
+   "Katta miqdorda",
+   "Kichik",
+   "Nol",
+   "Salbiy"
+  ],
+  "correct": 0,
+  "explanation": "Yadroviy reaksiyada massa energiyaga aylanadi (E=mc²)."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "E = mc² kimning formulasi?",
+  "options": [
+   "Eynshteyn",
+   "Nyuton",
+   "Bohr",
+   "Planck"
+  ],
+  "correct": 0,
+  "explanation": "Nisbiylik nazariyasi — massaviy energiya tengligi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Kvant energiyasi?",
+  "options": [
+   "E = h·ν",
+   "E = mc²",
+   "E = ½mv²",
+   "E = IUt"
+  ],
+  "correct": 0,
+  "explanation": "Planck formulasi: E = hν."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Planck o'zgaruvchisi qiymati?",
+  "options": [
+   "6,63×10⁻³⁴ J·s",
+   "9,8",
+   "3×10⁸",
+   "1,6×10⁻¹⁹"
+  ],
+  "correct": 0,
+  "explanation": "h ≈ 6,626×10⁻³⁴ J·s."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Elektron kuchi qachon aniqlanadi?",
+  "options": [
+   "Millikan tajribasida",
+   "Arximed",
+   "Ohm",
+   "Kelvin"
+  ],
+  "correct": 0,
+  "explanation": "Millikan - elektron zaryadini o'lchadi."
+ },
+ {
+  "subject": "Fizika",
+  "emoji": "⚛️",
+  "topic": "Elektr va optika",
+  "level": "qiyin",
+  "question": "Elektron massasi protondan?",
+  "options": [
+   "Kichikroq (~1836 marta)",
+   "Katta",
+   "Teng",
+   "2 marta katta"
+  ],
+  "correct": 0,
+  "explanation": "mp / me ≈ 1836."
+ }
+]

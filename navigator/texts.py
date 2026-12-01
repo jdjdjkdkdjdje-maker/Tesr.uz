@@ -47,19 +47,43 @@ BTN_HOME = "🏠 Bosh menyu"
 CORRECT_HEADLINE = f"🎉 Barakalla! To'g'ri javob! +{POINTS_PER_CORRECT} ball"
 WRONG_HEADLINE = "🙂 Afsus, bu safar xato. To'g'ri javob:"
 
-# Fan qisqartmalari bo'lim tugmalari → fan nomi
+# Kategoriya tugmalari (reply-klavishatura) → kategoriya kaliti
+BTN_CAT_STEM = "📐 Aniq fanlar"
+BTN_CAT_NATURE = "🌿 Tabiat fanlari"
+BTN_CAT_LANG = "🔤 Til va adabiyot"
+BTN_CAT_SOCIAL = "🏛 Ijtimoiy fanlar"
+BTN_CAT_LOGIC = "🧠 Mantiq va masalalar"
+
+CATEGORY_BUTTONS: list[tuple[str, str]] = [
+    (BTN_CAT_STEM, "stem"),
+    (BTN_CAT_NATURE, "nature"),
+    (BTN_CAT_LANG, "lang"),
+    (BTN_CAT_SOCIAL, "social"),
+    (BTN_CAT_LOGIC, "logic"),
+]
+
+# To'g'ridan-to'g'ri fan tugmalari (eski bog'liqlik saqlanadi)
 SUBJECT_BUTTONS: list[tuple[str, str]] = [
-    (BTN_EN, "Ingliz tili"),
     (BTN_MATH, "Matematika"),
-    (BTN_GEO, "Geografiya"),
-    (BTN_HISTORY_SUBJ, "Tarix"),
-    (BTN_CHEM, "Kimyo"),
     (BTN_PHYS, "Fizika"),
-    (BTN_BIO, "Biologiya"),
+    (BTN_CHEM, "Kimyo"),
     (BTN_IT, "Informatika"),
+    (BTN_BIO, "Biologiya"),
+    (BTN_GEO, "Geografiya"),
+    (BTN_EN, "Ingliz tili"),
+    (BTN_LANG, "Ona tili"),  # maxsus handler: Ona tili + Adabiyot
+    (BTN_HISTORY_SUBJ, "Tarix"),
     (BTN_LAW, "Huquq"),
     (BTN_LOGIC, "Mantiqiy savollar"),
 ]
+
+CATEGORY_TITLES: dict[str, str] = {
+    "stem": "📐 Aniq fanlar",
+    "nature": "🌿 Tabiat fanlari",
+    "lang": "🔤 Til va adabiyot",
+    "social": "🏛 Ijtimoiy fanlar",
+    "logic": "🧠 Mantiq va masalalar",
+}
 
 
 def e(s) -> str:
