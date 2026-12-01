@@ -1,8 +1,13 @@
-"""Telegram handlerlari (aiogram 3)."""
+"""Telegram handlerlari (aiogram 3) — asosiy test oqimi.
+
+Sections modullari shu yerdagi ``_user``, ``_edit_or_send``, ``send_next``,
+``send_summary`` yordamchilaridan foydalanadi.
+"""
 from __future__ import annotations
 
 import json
 import logging
+import sys
 
 from aiogram import Bot, F, Router
 from aiogram.exceptions import TelegramBadRequest
@@ -11,13 +16,22 @@ from aiogram.types import CallbackQuery, Message
 
 from . import keyboards as kb
 from . import texts
-from .config import Config
+from .config import MIN_TEST_QUESTIONS, Config
 from .content.catalog import count_questions, generate_for, import_questions, topic_has_generator
 from .effects import Celebrator
-from .quiz import ActiveTestExists, NotEnoughQuestions, QuizError, QuizService, TestNotActive
+from .quiz import (
+    ActiveTestExists,
+    NotEnoughQuestions,
+    QuizError,
+    QuizService,
+    TestNotActive,
+    TimeExpired,
+)
 
 log = logging.getLogger(__name__)
 router = Router(name="navigator")
+
+_STARTED_STATE = {"last_error": "yo'q"}
 
 
 def _user(obj: Message | CallbackQuery, quiz: QuizService) -> int:
@@ -44,20 +58,25 @@ async def cmd_help(message: Message, quiz: QuizService):
 @router.message(F.text == texts.BTN_PROFILE)
 async def cmd_profile(message: Message, quiz: QuizService):
     uid = _user(message, quiz)
-    await message.answer(texts.profile_text(quiz.profile(uid)))
+    p = quiz.profile(uid)
+    await message.answer(texts.profile_text(p), reply_markup=kb.profile_kb(p))
 
 
 @router.message(Command("history"))
 @router.message(F.text == texts.BTN_HISTORY)
 async def cmd_history(message: Message, quiz: QuizService):
     uid = _user(message, quiz)
-    await message.answer(texts.history_text(quiz.history(uid)))
+    await message.answer(texts.history_text(quiz.history(uid)), reply_markup=kb.main_menu())
 
 
 @router.message(Command("test"))
 @router.message(F.text == texts.BTN_START_TEST)
-async def cmd_test(message: Message, quiz: QuizService):
+async def cmd_test(message: Message, bot: Bot, quiz: QuizService, celebrator: Celebrator):
     uid = _user(message, quiz)
+    expired = quiz.expire_if_needed(uid)
+    if expired:
+        await send_summary(bot, message.chat.id, uid, expired.test_id, quiz, celebrator)
+        return
     active = quiz.active_test(uid)
     if active:
         await message.answer(_active_text(active), reply_markup=kb.active_test_kb(active["id"]))
@@ -66,14 +85,26 @@ async def cmd_test(message: Message, quiz: QuizService):
 
 
 @router.callback_query(kb.MenuCb.filter(F.action == "subjects"))
-async def cb_subjects(cb: CallbackQuery, quiz: QuizService):
+async def cb_subjects(cb: CallbackQuery, bot: Bot, quiz: QuizService, celebrator: Celebrator):
     uid = _user(cb, quiz)
     await cb.answer()
+    expired = quiz.expire_if_needed(uid)
+    if expired:
+        await send_summary(bot, cb.message.chat.id, uid, expired.test_id, quiz, celebrator)
+        return
     active = quiz.active_test(uid)
     if active:
         await cb.message.answer(_active_text(active), reply_markup=kb.active_test_kb(active["id"]))
         return
     await _edit_or_send(cb, "📚 <b>Fanni tanlang:</b>", kb.subjects_kb(quiz.subjects()))
+
+
+@router.callback_query(kb.MenuCb.filter(F.action == "home"))
+async def cb_home(cb: CallbackQuery, quiz: QuizService):
+    uid = _user(cb, quiz)
+    await cb.answer()
+    name = (cb.from_user.first_name or "")
+    await cb.message.answer(texts.welcome(name), reply_markup=kb.main_menu())
 
 
 @router.callback_query(kb.SubjectCb.filter())
@@ -130,8 +161,9 @@ async def _start_normal_test(bot: Bot, chat_id: int, uid: int, quiz: QuizService
             await bot.send_message(chat_id, text, reply_markup=markup)
         return
     scope = f"{s['emoji']} {texts.e(s['name'])} › {texts.e(t['name'] if t else 'Aralash')} · {texts.level_name(level)}"
-    intro = (f"🚀 <b>Test boshlandi!</b>\n{scope}\n\n📋 Savollar soni: <b>{quiz.test_size} ta</b>\n"
-             f"⭐ Har bir to‘g‘ri javob: <b>+10 ball</b>\nOmad! 🍀")
+    n_q = quiz.db.one("SELECT total_questions FROM tests WHERE id = ?", (test_id,))["total_questions"]
+    intro = (f"🚀 <b>Test boshlandi!</b>\n{scope}\n\n📋 Savollar soni: <b>{n_q} ta</b>\n"
+             f"⭐ Har bir to'g'ri javob: <b>+10 ball</b>\nOmad! 🍀")
     if cb:
         await _edit_or_send(cb, intro, None)
     else:
@@ -175,6 +207,26 @@ async def send_summary(bot: Bot, chat_id: int, uid: int, test_id: int, quiz: Qui
         await bot.send_message(chat_id, text, reply_markup=None if blocks else markup)
     for i, block in enumerate(blocks):
         await bot.send_message(chat_id, block, reply_markup=markup if i == len(blocks) - 1 else None)
+    # 📊 Natija grafikasi (Pillow) — imkoni bo'lsa
+    try:
+        from .results_image import make_result_card
+        from aiogram.types import FSInputFile
+        import os
+        path = make_result_card(s, out_dir=os.path.join("data", "tmp"))
+        await bot.send_photo(chat_id, FSInputFile(str(path)))
+        try:
+            os.remove(path)
+        except OSError:
+            pass
+    except Exception:  # noqa: BLE001
+        log.debug("Natija rasmi yuborilmadi", exc_info=True)
+    # ⭐ Yangi yutuqlar
+    try:
+        new = quiz.check_achievements(uid)
+        if new:
+            await bot.send_message(chat_id, texts.achievements_message(new), reply_markup=markup)
+    except Exception:  # noqa: BLE001
+        log.exception("Yutuqlar tekshirilmadi")
 
 
 @router.callback_query(kb.AnswerCb.filter())
@@ -183,6 +235,15 @@ async def cb_answer(cb: CallbackQuery, callback_data: kb.AnswerCb, bot: Bot, qui
     uid = _user(cb, quiz)
     try:
         r = quiz.answer(uid, callback_data.test_id, callback_data.pos, callback_data.opt)
+    except TimeExpired:
+        await cb.answer("⏱ Vaqt tugadi!", show_alert=True)
+        try:
+            await cb.message.edit_reply_markup(reply_markup=None)
+        except TelegramBadRequest:
+            pass
+        await cb.message.answer(texts.TIME_UP_NOTICE)
+        await send_summary(bot, cb.message.chat.id, uid, callback_data.test_id, quiz, celebrator)
+        return
     except TestNotActive:
         await cb.answer("Bu test allaqachon yakunlangan.", show_alert=True)
         return
@@ -210,11 +271,16 @@ async def cb_answer(cb: CallbackQuery, callback_data: kb.AnswerCb, bot: Bot, qui
 
 
 @router.callback_query(kb.NextCb.filter())
-async def cb_next(cb: CallbackQuery, callback_data: kb.NextCb, bot: Bot, quiz: QuizService, celebrator: Celebrator):
+async def cb_next(cb: CallbackQuery, callback_data: kb.NextCb, bot: Bot, quiz: QuizService,
+                  celebrator: Celebrator):
     uid = _user(cb, quiz)
     active = quiz.active_test(uid)
     if not active or active["id"] != callback_data.test_id:
         await cb.answer("Bu test yakunlangan yoki bekor qilingan.", show_alert=True)
+        return
+    if quiz.is_expired(active):
+        await cb.answer("⏱ Vaqt tugadi!", show_alert=True)
+        await send_summary(bot, cb.message.chat.id, uid, callback_data.test_id, quiz, celebrator)
         return
     await cb.answer()
     try:
@@ -231,12 +297,16 @@ async def cb_active(cb: CallbackQuery, callback_data: kb.ActiveCb, bot: Bot, qui
     if callback_data.action == "drop":
         ok = quiz.abandon_test(uid, callback_data.test_id)
         await cb.answer("Test bekor qilindi" if ok else "Test topilmadi")
-        await _edit_or_send(cb, "🗑 Test bekor qilindi. To‘plangan ballar saqlanib qoladi.\n\n📚 <b>Fanni tanlang:</b>",
+        await _edit_or_send(cb, "🗑 Test bekor qilindi. To'plangan ballar saqlanib qoladi.\n\n📚 <b>Fanni tanlang:</b>",
                             kb.subjects_kb(quiz.subjects()))
         return
     active = quiz.active_test(uid)
     if not active or active["id"] != callback_data.test_id:
         await cb.answer("Bu test yakunlangan.", show_alert=True)
+        return
+    if quiz.is_expired(active):
+        await cb.answer("⏱ Vaqt tugadi!", show_alert=True)
+        await send_summary(bot, cb.message.chat.id, uid, callback_data.test_id, quiz, celebrator)
         return
     await cb.answer()
     await send_next(bot, cb.message.chat.id, uid, callback_data.test_id, quiz, celebrator)
@@ -253,12 +323,13 @@ async def cb_generate(cb: CallbackQuery, callback_data: kb.FillCb, bot: Bot, qui
     for tid in topic_ids:
         need = max(40, quiz.test_size - count_questions(quiz.db, d.subject_id, tid, d.level) + 10)
         added += generate_for(quiz.db, tid, d.level, need)
-    await cb.message.answer(f"✅ Bazaga <b>{added} ta</b> yangi noyob savol qo‘shildi.")
+    await cb.message.answer(f"✅ Bazaga <b>{added} ta</b> yangi noyob savol qo'shildi.")
     await _start_normal_test(bot, cb.message.chat.id, uid, quiz, d.subject_id, d.topic_id, d.level)
 
 
 @router.callback_query(kb.FillCb.filter(F.action == "import"))
-async def cb_import_info(cb: CallbackQuery, callback_data: kb.FillCb, bot: Bot, quiz: QuizService, config: Config):
+async def cb_import_info(cb: CallbackQuery, callback_data: kb.FillCb, bot: Bot, quiz: QuizService,
+                         config: Config):
     uid = _user(cb, quiz)
     await cb.answer()
     if uid in config.admin_ids:
@@ -267,9 +338,9 @@ async def cb_import_info(cb: CallbackQuery, callback_data: kb.FillCb, bot: Bot, 
     s = quiz.subject(callback_data.subject_id)
     t = quiz.topic(callback_data.topic_id) if callback_data.topic_id else None
     have = count_questions(quiz.db, callback_data.subject_id, callback_data.topic_id or None, callback_data.level)
-    note = (f"📥 So‘rov: {texts.e(s['name'])} › {texts.e(t['name'] if t else 'Aralash')} · "
-            f"{texts.level_name(callback_data.level)} — hozir {have} ta savol, 30 ta kerak. "
-            f"Foydalanuvchi: {uid}")
+    note = (f"📥 So'rov: {texts.e(s['name'])} › {texts.e(t['name'] if t else 'Aralash')} · "
+            f"{texts.level_name(callback_data.level)} — hozir {have} ta savol, kamida "
+            f"{MIN_TEST_QUESTIONS} ta kerak. Foydalanuvchi: {uid}")
     sent = 0
     for admin in config.admin_ids:
         try:
@@ -277,8 +348,8 @@ async def cb_import_info(cb: CallbackQuery, callback_data: kb.FillCb, bot: Bot, 
             sent += 1
         except TelegramBadRequest:
             pass
-    await cb.message.answer("📨 Adminlarga bazani to‘ldirish haqida so‘rov yuborildi. Rahmat!" if sent else
-                            "ℹ️ Bazani faqat adminlar to‘ldira oladi. Hozircha boshqa mavzu yoki darajani tanlang.")
+    await cb.message.answer("📨 Adminlarga bazani to'ldirish haqida so'rov yuborildi. Rahmat!" if sent else
+                            "ℹ️ Bazani faqat adminlar to'ldira oladi. Hozircha boshqa mavzu yoki darajani tanlang.")
 
 
 @router.message(F.document, F.caption.startswith("/import"))
@@ -291,10 +362,10 @@ async def doc_import(message: Message, bot: Bot, quiz: QuizService, config: Conf
         buf = await bot.download(message.document)
         data = json.loads(buf.read().decode("utf-8-sig"))
     except (ValueError, UnicodeDecodeError) as e:
-        await message.answer(f"❌ JSON o‘qilmadi: {texts.e(e)}")
+        await message.answer(f"❌ JSON o'qilmadi: {texts.e(e)}")
         return
     added, errors = import_questions(quiz.db, data, source=f"tg:{uid}")
-    text = f"✅ Import yakunlandi: <b>{added} ta</b> yangi savol qo‘shildi."
+    text = f"✅ Import yakunlandi: <b>{added} ta</b> yangi savol qo'shildi."
     if errors:
         text += f"\n⚠️ Xatolar ({len(errors)}):\n" + "\n".join(texts.e(x) for x in errors[:15])
     await message.answer(text)
@@ -320,12 +391,12 @@ async def cb_mistakes_menu(cb: CallbackQuery, quiz: QuizService):
 def _mistakes_view(uid: int, quiz: QuizService):
     n = quiz.count_mistakes(uid)
     if not n:
-        return "🌟 Sizda ishlanmagan xatolar yo‘q! Yangi test bilan bilimingizni sinang.", None
+        return "🌟 Sizda ishlanmagan xatolar yo'q! Yangi test bilan bilimingizni sinang.", None
     lines = [f"🔁 <b>Xatolarim ustida ishlash</b>\n\nIshlanmagan xatolar: <b>{n} ta</b>\n"]
     for row in quiz.mistakes_overview(uid)[:10]:
         lines.append(f"• {texts.e(row['subject'])} › {texts.e(row['topic'])}: {row['n']} ta")
-    lines.append(f"\nBir mashg‘ulotda {min(n, quiz.test_size)} ta savol. To‘g‘ri javob — +10 ball va savol "
-                 "ro‘yxatdan chiqariladi. Xato bo‘lsa, ro‘yxatda qoladi.")
+    lines.append(f"\nBir mashg'ulotda {min(n, quiz.test_size)} ta savol. To'g'ri javob — +10 ball va savol "
+                 "ro'yxatdan chiqariladi. Xato bo'lsa, ro'yxatda qoladi.")
     return "\n".join(lines), kb.mistakes_kb()
 
 
@@ -339,8 +410,59 @@ async def cb_mistakes_start(cb: CallbackQuery, bot: Bot, quiz: QuizService, cele
         await cb.message.answer(_active_text(quiz.active_test(uid)), reply_markup=kb.active_test_kb(e.test_id))
         return
     except NotEnoughQuestions:
-        await cb.answer("Ishlanmagan xatolar yo‘q 🎉", show_alert=True)
+        await cb.answer("Ishlanmagan xatolar yo'q 🎉", show_alert=True)
         return
     await cb.answer()
     await _edit_or_send(cb, "🔁 <b>Xatolar ustida ishlash boshlandi!</b> Omad! 🍀", None)
     await send_next(bot, cb.message.chat.id, uid, test_id, quiz, celebrator)
+
+
+# ------------------------------------------------------------------ qo'shimcha buyruqlar
+@router.message(Command("rating"))
+async def cmd_rating(message: Message, quiz: QuizService, db):
+    from .sections.social import btn_rating
+    await btn_rating(message, quiz, db)
+
+
+@router.message(Command("result"))
+async def cmd_result(message: Message, bot, quiz: QuizService, db):
+    from .sections.social import btn_results
+    await btn_results(message, bot, quiz, db)
+
+
+@router.message(Command("daily"))
+async def cmd_daily(message: Message, quiz: QuizService):
+    from .sections.social import btn_daily
+    await btn_daily(message, quiz)
+
+
+# ------------------------------------------------------------------ diagnostika
+@router.message(Command("debug"))
+async def cmd_debug(message: Message):
+    import aiogram
+    import platform
+    import time
+    from .diagnostics import _rss_mb, STARTED
+    await message.answer(
+        "🛠 <b>Diagnostika</b>\n"
+        f"Ishlash vaqti: {int(time.time() - STARTED)} s\n"
+        f"Xotira: {_rss_mb():.0f} MB\n"
+        f"Python: {platform.python_version()}\n"
+        f"aiogram: {aiogram.__version__}\n"
+        f"Oxirgi xato: {texts.e(str(_STARTED_STATE['last_error'])[:500])}"
+    )
+
+
+@router.error()
+async def on_error(event):
+    import traceback
+    exc = event.exception
+    _STARTED_STATE["last_error"] = repr(exc)
+    log.error("HANDLER XATOSI: %r", exc, exc_info=True)
+    try:
+        msg = event.update.message or (event.update.callback_query.message if event.update.callback_query else None)
+        if msg:
+            await msg.answer("⚠️ Xato: " + texts.e(repr(exc)[:400]))
+    except Exception:  # noqa: BLE001
+        pass
+    return True

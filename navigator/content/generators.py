@@ -365,6 +365,117 @@ def all_verbs(level: int) -> list[Draft]:
     return out
 
 
+# ---------------------------------------------------------------- mantiqiy savollar
+def gen_logic(level: int, rng: random.Random) -> Draft | None:
+    """Mantiqiy masalalar: ketma-ketlik, yosh, yo'l, raqamlar, ish masalalari."""
+    kind = rng.randrange(5)
+
+    if kind == 0:  # ketma-ketlik
+        if level == 1:
+            a, d = rng.randint(1, 30), rng.randint(2, 9)
+            seq = [a + d * i for i in range(4)]
+            return _num_draft(f"Qatordagi keyingi sonni toping: {', '.join(map(str, seq))}, ?",
+                              seq[-1] + d, f"Har bir qadam +{d}. {seq[-1]} + {d} = {seq[-1] + d}", rng)
+        if level == 2:
+            a, r = rng.randint(2, 6), rng.choice([2, 3])
+            seq = [a * r ** i for i in range(4)]
+            return _num_draft(f"Qatordagi keyingi sonni toping: {', '.join(map(str, seq))}, ?",
+                              seq[-1] * r, f"Har bir qadam ×{r}. {seq[-1]} × {r} = {seq[-1] * r}", rng)
+        # level 3: farqlar oshib boradi (+2, +3, +4, ...)
+        a = rng.randint(1, 10)
+        seq, inc = [a], 1
+        for _ in range(5):
+            inc += 1
+            seq.append(seq[-1] + inc)
+        return _num_draft(f"Qatordagi keyingi sonni toping: {', '.join(map(str, seq))}, ?",
+                          seq[-1] + inc + 1,
+                          f"Farqlar oshib boradi. Keyingi qadam +{inc + 1} → {seq[-1] + inc + 1}", rng)
+
+    if kind == 1:  # yosh masalalari
+        if level == 1:
+            you = rng.randint(7, 15)
+            k = rng.randint(3, 8)
+            return _num_draft(f"Bugun siz {you} yoshdasiz. {k} yildan keyin necha yoshda bo'lasiz?",
+                              you + k, f"{you} + {k} = {you + k}", rng)
+        if level == 2:
+            # farq d; A B dan 2 marta katta → B = d, A = 2d
+            d = rng.randint(5, 30)
+            a = 2 * d
+            return _num_draft(
+                f"Ikki kishining yoshi farqi {d} yosh. Kattasi kichigidan 2 marta katta bo'lganda "
+                f"kattaning yoshi nechaga teng?",
+                a, f"Farq o'zgarmaydi: B = {d}, A = 2 × {d} = {a}", rng, extra=[d, a + d, a - d])
+        # level 3: yig'indi va farq
+        s = rng.randint(20, 60) * 2
+        d = rng.randint(4, 20)
+        if (s - d) % 2:
+            return None
+        young = (s - d) // 2
+        return _num_draft(
+            f"Ikki kishining yoshi yig'indisi {s}, farqi {d}. Kichik yoshdagi kishi necha yoshda?",
+            young, f"Kichigi = (yig'indi − farq) : 2 = ({s} − {d}) : 2 = {young}", rng,
+            extra=[s - young, young + d])
+
+    if kind == 2:  # yo'l / masofa
+        if level <= 2:
+            a, b = rng.choice([(3, 4), (6, 8), (5, 12), (9, 12), (8, 15)])
+            c = int((a * a + b * b) ** 0.5)
+            return _num_draft(
+                f"Shimoldan {a} km janubga, so'ng {b} km sharqga yurildi. Boshlang'ich nuqtadan necha km uzoqda?",
+                c, f"Pifagor teoremasi: √({a}² + {b}²) = √{a * a + b * b} = {c} km", rng)
+        v, t = rng.randint(30, 90), rng.randint(2, 6)
+        return _num_draft(f"Tezlik {v} km/soat bo'lgan transport {t} soatda necha km yo'l oladi?",
+                          v * t, f"S = v × t = {v} × {t} = {v * t} km", rng, extra=[v + t, v * (t + 1)])
+
+    if kind == 3:  # raqamlar
+        if level == 1:
+            n = rng.randint(11, 99)
+            s = n // 10 + n % 10
+            return _num_draft(f"{n} sonining raqamlari yig'indisi nechaga teng?",
+                              s, f"{n // 10} + {n % 10} = {s}", rng, extra=[n % 10, n // 10])
+        if level == 2:
+            k = rng.randint(10, 18)
+            tens, ones = 1, k - 1
+            if ones > 9:
+                tens, ones = k - 9, 9
+            val = tens * 10 + ones
+            if not (10 <= val <= 99 and tens + ones == k):
+                return None
+            return _num_draft(f"Raqamlari yig'indisi {k} bo'lgan eng kichik ikki xonali son qaysi?",
+                              val, f"O'nlik imkon qadar kichik: {tens} va {ones} → {val}", rng,
+                              extra=[val + 9, val + 18])
+        # level 3: uch xonali, yig'indisi k, eng kichik
+        k = rng.randint(10, 20)
+        a, b, c = 1, 0, k - 1
+        if c > 9:
+            b, c = k - 10, 9
+            if b > 9 or b < 0:
+                return None
+        val = a * 100 + b * 10 + c
+        if not (100 <= val <= 999 and a + b + c == k):
+            return None
+        return _num_draft(f"Raqamlari yig'indisi {k} bo'lgan eng kichik uch xonali son qaysi?",
+                          val, f"Yuzlik imkon qadar kichik (1): {a}, {b}, {c} → {val}", rng,
+                          extra=[val + 9, val + 90])
+
+    # kind == 4 — ish masalalari
+    if level == 1:
+        a = rng.randint(2, 9)
+        if a % 2:
+            a += 1
+        return _num_draft(f"Bir ishchi bir ishni {a} soatda bajaradi. Uning yarmi necha soat oladi?",
+                          a // 2, f"{a} : 2 = {a // 2} soat", rng, extra=[a * 2, a + 2])
+    t1, t2 = rng.choice([(6, 3), (12, 4), (10, 15), (12, 6), (20, 5)])
+    num, den = t1 * t2, t1 + t2
+    if num % den:
+        return None
+    r = num // den
+    return _num_draft(
+        f"Birinchi quvur hovuzni {t1} soatda, ikkinchisi {t2} soatda to'ldiradi. Ikkalasi birga necha soatda to'ldiradi?",
+        r, f"1/{t1} + 1/{t2} = {t1 + t2}/{num} = 1/{r} → birga {r} soatda", rng,
+        extra=[t1 + t2, max(t1, t2)])
+
+
 # ---------------------------------------------------------------- registry
 @dataclass(frozen=True)
 class Generator:
@@ -396,4 +507,5 @@ GENERATORS: dict[str, Generator] = {
     "geo.capitals": Generator("geo.capitals", False, make_all=all_capitals),
     "en.words": Generator("en.words", False, make_all=all_words),
     "en.verbs": Generator("en.verbs", False, make_all=all_verbs),
+    "logic.puzzles": Generator("logic.puzzles", True, make=gen_logic),
 }

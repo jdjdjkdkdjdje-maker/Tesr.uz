@@ -1,0 +1,2702 @@
+[
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "oson",
+  "question": "Qaysi qatorda faqat unli tovushlar berilgan?",
+  "options": [
+   "b, d, g, k",
+   "a, m, o, n",
+   "a, o, u, i",
+   "i, r, e, l"
+  ],
+  "correct": 2,
+  "explanation": "Unlilar: a, o, u, e, i, o‘."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "oson",
+  "question": "«Kitob» so‘zida nechta bo‘g‘in bor?",
+  "options": [
+   "4",
+   "3",
+   "1",
+   "2"
+  ],
+  "correct": 3,
+  "explanation": "Ki-tob — ikki bo‘g‘in."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "oson",
+  "question": "«Maktabimiz» so‘zida nechta bo‘g‘in bor?",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "5"
+  ],
+  "correct": 1,
+  "explanation": "Mak-ta-bi-miz."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "oson",
+  "question": "«Ona» so‘zida nechta tovush bor?",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "correct": 0,
+  "explanation": "O-n-a."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "oson",
+  "question": "So‘roq gap oxiriga qaysi tinish belgisi qo‘yiladi?",
+  "options": [
+   "So‘roq belgisi",
+   "Undov belgisi",
+   "Nuqta",
+   "Vergul"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "oson",
+  "question": "Gap qanday harf bilan boshlanadi?",
+  "options": [
+   "Kichik harf bilan",
+   "Tire bilan",
+   "Qavs bilan",
+   "Bosh harf bilan"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "oson",
+  "question": "Qaysi so‘z bosh harf bilan yoziladi?",
+  "options": [
+   "daryo",
+   "tog‘",
+   "Toshkent",
+   "shahar"
+  ],
+  "correct": 2,
+  "explanation": "Atoqli otlar bosh harf bilan yoziladi."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "oson",
+  "question": "Qaysi qatorda faqat undosh tovushlar berilgan?",
+  "options": [
+   "d, e, k, m",
+   "b, d, k, m",
+   "b, o, k, m",
+   "u, d, k, m"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "oson",
+  "question": "Tovushlar qanday ikki guruhga bo‘linadi?",
+  "options": [
+   "Unli va undosh",
+   "Bosh va kichik",
+   "Uzun va qisqa",
+   "Katta va kichik"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "oson",
+  "question": "«Tong» so‘zi oxirida qaysi harf birikmasi bor?",
+  "options": [
+   "g‘",
+   "ng",
+   "sh",
+   "ch"
+  ],
+  "correct": 1,
+  "explanation": "«ng» bitta tovushni bildiradi."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "orta",
+  "question": "Qaysi so‘zda tutuq belgisi (’) yoziladi?",
+  "options": [
+   "kitob",
+   "maktab",
+   "ma’lumot",
+   "daftar"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "orta",
+  "question": "«Sh» va «ch» harf birikmalari nechta tovushni bildiradi?",
+  "options": [
+   "Ikkitadan",
+   "Uchtadan",
+   "Hech qaysini",
+   "Bittadan"
+  ],
+  "correct": 3,
+  "explanation": "Har biri bitta tovush."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "orta",
+  "question": "Qaysi qatorda faqat jarangsiz undoshlar berilgan?",
+  "options": [
+   "b, d, g, z",
+   "p, d, k, s",
+   "t, g, k, z",
+   "p, t, k, s"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "orta",
+  "question": "Qaysi qatorda faqat jarangli undoshlar berilgan?",
+  "options": [
+   "d, k, g, s",
+   "b, t, g, z",
+   "b, d, g, z",
+   "p, t, k, s"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "orta",
+  "question": "«Kitobxona» so‘zi qaysi variantda to‘g‘ri bo‘g‘inlarga ajratilgan?",
+  "options": [
+   "ki-tob-xo-na",
+   "ki-to-bxo-na",
+   "kito-bxo-na",
+   "kit-ob-xo-na"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "orta",
+  "question": "Qaysi gapda tinish belgisi to‘g‘ri qo‘yilgan?",
+  "options": [
+   "Ali kitobni olib kel,",
+   "Ali, kitobni olib kel.",
+   "Ali. kitobni olib kel.",
+   "Ali kitobni, olib kel."
+  ],
+  "correct": 1,
+  "explanation": "Murojaat vergul bilan ajratiladi."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "orta",
+  "question": "Qaysi so‘zda bo‘g‘in soni to‘rtta?",
+  "options": [
+   "kitoblar",
+   "daftar",
+   "o‘qituvchi",
+   "maktab"
+  ],
+  "correct": 2,
+  "explanation": "O‘-qi-tuv-chi."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "orta",
+  "question": "Imlosi to‘g‘ri bo‘lgan so‘zni toping.",
+  "options": [
+   "ojoyib",
+   "ajayib",
+   "ajoyip",
+   "ajoyib"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "orta",
+  "question": "Qaysi variantda xatosiz yozilgan so‘z berilgan?",
+  "options": [
+   "samalyod",
+   "samolyot",
+   "samolyod",
+   "samalyot"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "orta",
+  "question": "Qaysi so‘zning yozilishida xato yo‘q?",
+  "options": [
+   "mehmon",
+   "mehman",
+   "mexmon",
+   "mexman"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "qiyin",
+  "question": "Qaysi so‘z to‘g‘ri yozilgan?",
+  "options": [
+   "muallem",
+   "mo‘allim",
+   "muallim",
+   "mualim"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "qiyin",
+  "question": "Imlosi to‘g‘ri bo‘lgan so‘zni toping.",
+  "options": [
+   "mutaxassiz",
+   "mutaxassis",
+   "mutahassis",
+   "mutaxasis"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "qiyin",
+  "question": "Qaysi juft so‘z to‘g‘ri yozilgan?",
+  "options": [
+   "ota-ona",
+   "otaona",
+   "ota ona",
+   "ota—ona"
+  ],
+  "correct": 0,
+  "explanation": "Juft so‘zlar chiziqcha bilan yoziladi."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "qiyin",
+  "question": "Qaysi so‘zda ikki unli yonma-yon kelgan?",
+  "options": [
+   "daftar",
+   "kitob",
+   "maktab",
+   "shoir"
+  ],
+  "correct": 3,
+  "explanation": "Sho-ir: «o» va «i» yonma-yon."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "qiyin",
+  "question": "Qaysi so‘zda undoshlar unlilardan ko‘p?",
+  "options": [
+   "uzum",
+   "oila",
+   "ona",
+   "maktab"
+  ],
+  "correct": 3,
+  "explanation": "Maktab: 4 undosh, 2 unli."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "qiyin",
+  "question": "«Chilonzor» so‘zida nechta tovush bor?",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "correct": 1,
+  "explanation": "«ch» bitta tovush: ch-i-l-o-n-z-o-r."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "qiyin",
+  "question": "«Tong» so‘zida nechta harf va nechta tovush bor?",
+  "options": [
+   "4 ta harf, 3 ta tovush",
+   "4 ta harf, 4 ta tovush",
+   "3 ta harf, 3 ta tovush",
+   "3 ta harf, 4 ta tovush"
+  ],
+  "correct": 0,
+  "explanation": "«ng» — ikki harf, bitta tovush."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "qiyin",
+  "question": "Qaysi variantda xatosiz yozilgan so‘z berilgan?",
+  "options": [
+   "o‘qivchi",
+   "o‘kuvchi",
+   "o‘quvchi",
+   "oquvchi"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "qiyin",
+  "question": "Qaysi so‘zning yozilishida xato yo‘q?",
+  "options": [
+   "tarbiya",
+   "tarbiyya",
+   "tarbia",
+   "tarbeya"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Fonetika va imlo",
+  "level": "qiyin",
+  "question": "To‘g‘ri yozilgan so‘zni belgilang.",
+  "options": [
+   "halqaro",
+   "xalqoro",
+   "xalkaro",
+   "xalqaro"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "oson",
+  "question": "«Kim? Nima?» so‘rog‘iga javob bo‘ladigan so‘z turkumi qaysi?",
+  "options": [
+   "Fe’l",
+   "Ot",
+   "Sifat",
+   "Son"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "oson",
+  "question": "«Qanday? Qanaqa?» so‘rog‘iga javob bo‘ladigan so‘z turkumi qaysi?",
+  "options": [
+   "Son",
+   "Ot",
+   "Sifat",
+   "Olmosh"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "oson",
+  "question": "«Nima qildi?» so‘rog‘iga javob bo‘ladigan so‘z turkumi qaysi?",
+  "options": [
+   "Ot",
+   "Fe’l",
+   "Son",
+   "Sifat"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "oson",
+  "question": "«Nechta? Necha?» so‘rog‘iga javob bo‘ladigan so‘z turkumi qaysi?",
+  "options": [
+   "Son",
+   "Sifat",
+   "Ot",
+   "Fe’l"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "oson",
+  "question": "Qaysi so‘z ot?",
+  "options": [
+   "uchinchi",
+   "chiroyli",
+   "daftar",
+   "yozdi"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "oson",
+  "question": "Qaysi so‘z sifat?",
+  "options": [
+   "yugurdi",
+   "uchta",
+   "kitob",
+   "baland"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "oson",
+  "question": "Qaysi so‘z fe’l?",
+  "options": [
+   "ikki",
+   "kitob",
+   "oq",
+   "o‘qidi"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "oson",
+  "question": "«Men, sen, u» qaysi so‘z turkumiga kiradi?",
+  "options": [
+   "Ot",
+   "Olmosh",
+   "Fe’l",
+   "Son"
+  ],
+  "correct": 1,
+  "explanation": "Kishilik olmoshlari."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "oson",
+  "question": "Qaysi so‘z son?",
+  "options": [
+   "o‘n",
+   "yashil",
+   "uchdi",
+   "gul"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "oson",
+  "question": "«Kitoblar» so‘zidagi «-lar» qo‘shimchasi nimani bildiradi?",
+  "options": [
+   "Kelishikni",
+   "Egalikni",
+   "Ko‘plikni",
+   "Zamonni"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "orta",
+  "question": "«Maktabdan» so‘zi qaysi kelishikda?",
+  "options": [
+   "Tushum kelishigi",
+   "Jo‘nalish kelishigi",
+   "Qaratqich kelishigi",
+   "Chiqish kelishigi"
+  ],
+  "correct": 3,
+  "explanation": "«-dan» — chiqish kelishigi."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "orta",
+  "question": "«Kitobni» so‘zi qaysi kelishikda?",
+  "options": [
+   "Tushum kelishigi",
+   "Bosh kelishik",
+   "O‘rin-payt kelishigi",
+   "Qaratqich kelishigi"
+  ],
+  "correct": 0,
+  "explanation": "«-ni» — tushum kelishigi."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "orta",
+  "question": "«Uyga» so‘zi qaysi kelishikda?",
+  "options": [
+   "Tushum kelishigi",
+   "Jo‘nalish kelishigi",
+   "Chiqish kelishigi",
+   "Qaratqich kelishigi"
+  ],
+  "correct": 1,
+  "explanation": "«-ga» — jo‘nalish kelishigi."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "orta",
+  "question": "«Daftarning» so‘zi qaysi kelishikda?",
+  "options": [
+   "Jo‘nalish kelishigi",
+   "Tushum kelishigi",
+   "Qaratqich kelishigi",
+   "O‘rin-payt kelishigi"
+  ],
+  "correct": 2,
+  "explanation": "«-ning» — qaratqich kelishigi."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "orta",
+  "question": "«Bog‘da» so‘zi qaysi kelishikda?",
+  "options": [
+   "Chiqish kelishigi",
+   "Tushum kelishigi",
+   "Jo‘nalish kelishigi",
+   "O‘rin-payt kelishigi"
+  ],
+  "correct": 3,
+  "explanation": "«-da» — o‘rin-payt kelishigi."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "orta",
+  "question": "O‘zbek tilida nechta kelishik bor?",
+  "options": [
+   "5",
+   "6",
+   "4",
+   "7"
+  ],
+  "correct": 1,
+  "explanation": "Bosh, qaratqich, tushum, jo‘nalish, o‘rin-payt, chiqish."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "orta",
+  "question": "«Eng chiroyli» birikmasi sifatning qaysi darajasiga kiradi?",
+  "options": [
+   "Orttirma daraja",
+   "Qiyosiy daraja",
+   "Oddiy daraja",
+   "Sifat darajasi emas"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "orta",
+  "question": "Fe’lning zamonlari qaysilar?",
+  "options": [
+   "Birlik, ko‘plik, juft",
+   "Bosh, qaratqich, tushum",
+   "O‘tgan, hozirgi, kelasi",
+   "Oson, o‘rta, qiyin"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "orta",
+  "question": "«Yozmoq» fe’lning qaysi shakli?",
+  "options": [
+   "Harakat nomi",
+   "Sifatdosh",
+   "O‘tgan zamon",
+   "Buyruq mayli"
+  ],
+  "correct": 0,
+  "explanation": "«-moq» — harakat nomi qo‘shimchasi."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "orta",
+  "question": "«Biz» olmoshi qaysi shaxs va sonda?",
+  "options": [
+   "2-shaxs, birlik",
+   "3-shaxs, ko‘plik",
+   "1-shaxs, birlik",
+   "1-shaxs, ko‘plik"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "qiyin",
+  "question": "«Ko‘rdim» so‘zi qaysi zamon va shaxs-sondagi fe’l?",
+  "options": [
+   "Hozirgi zamon, 1-shaxs birlik",
+   "O‘tgan zamon, 1-shaxs birlik",
+   "O‘tgan zamon, 2-shaxs birlik",
+   "Kelasi zamon, 1-shaxs birlik"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "qiyin",
+  "question": "Qaysi qo‘shimcha fe’l yasaydi?",
+  "options": [
+   "-chi",
+   "-li",
+   "-la",
+   "-lik"
+  ],
+  "correct": 2,
+  "explanation": "Masalan: ish → ishla."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "qiyin",
+  "question": "Qaysi qo‘shimcha ot yasaydi?",
+  "options": [
+   "-lan",
+   "-ar",
+   "-la",
+   "-chi"
+  ],
+  "correct": 3,
+  "explanation": "Masalan: paxta → paxtachi."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "qiyin",
+  "question": "Qaysi qo‘shimcha sifat yasaydi?",
+  "options": [
+   "-chi",
+   "-lik",
+   "-li",
+   "-la"
+  ],
+  "correct": 2,
+  "explanation": "Masalan: aql → aqlli."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "qiyin",
+  "question": "«Kitobim» so‘zidagi «-im» qo‘shimchasi qaysi?",
+  "options": [
+   "Kelishik qo‘shimchasi",
+   "Egalik qo‘shimchasi",
+   "Zamon qo‘shimchasi",
+   "Ko‘plik qo‘shimchasi"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "qiyin",
+  "question": "Qaysi so‘z sifatdosh?",
+  "options": [
+   "o‘qigan",
+   "o‘qib",
+   "o‘qish",
+   "o‘qi"
+  ],
+  "correct": 0,
+  "explanation": "«-gan» — sifatdosh qo‘shimchasi."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "qiyin",
+  "question": "«O‘qib» so‘zi fe’lning qaysi shakli?",
+  "options": [
+   "Harakat nomi",
+   "Buyruq mayli",
+   "Sifatdosh",
+   "Ravishdosh"
+  ],
+  "correct": 3,
+  "explanation": "«-ib» — ravishdosh qo‘shimchasi."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "qiyin",
+  "question": "Sanoq son nimani bildiradi?",
+  "options": [
+   "Predmetning tartibini",
+   "Harakatni",
+   "Predmetning miqdorini",
+   "Belgini"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "qiyin",
+  "question": "«Uchinchi» so‘zi qaysi son turiga kiradi?",
+  "options": [
+   "Sanoq son",
+   "Tartib son",
+   "Chama son",
+   "Kasr son"
+  ],
+  "correct": 1,
+  "explanation": "«-inchi» — tartib son yasaydi."
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "So‘z turkumlari",
+  "level": "qiyin",
+  "question": "«Ammo» so‘zi qaysi so‘z turkumiga kiradi?",
+  "options": [
+   "Bog‘lovchi",
+   "Undov",
+   "Ko‘makchi",
+   "Yuklama"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "oson",
+  "question": "«Katta» so‘zining antonimi qaysi?",
+  "options": [
+   "kichik",
+   "uzun",
+   "baland",
+   "keng"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "oson",
+  "question": "«Yaxshi» so‘zining antonimi qaysi?",
+  "options": [
+   "go‘zal",
+   "yomon",
+   "katta",
+   "yangi"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "oson",
+  "question": "«Issiq» so‘zining antonimi qaysi?",
+  "options": [
+   "iliq",
+   "qaynoq",
+   "sovuq",
+   "mayin"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "oson",
+  "question": "«Baland» so‘zining antonimi qaysi?",
+  "options": [
+   "katta",
+   "yo‘g‘on",
+   "uzun",
+   "past"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "oson",
+  "question": "«Chiroyli» so‘zining sinonimi qaysi?",
+  "options": [
+   "go‘zal",
+   "yomon",
+   "katta",
+   "xunuk"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "oson",
+  "question": "«Dono» so‘zining sinonimi qaysi?",
+  "options": [
+   "dangasa",
+   "aqlli",
+   "qo‘rqoq",
+   "ahmoq"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "oson",
+  "question": "«Olim» so‘zi qanday odamni bildiradi?",
+  "options": [
+   "Quruvchini",
+   "Haydovchini",
+   "Ilm egasini",
+   "Dehqonni"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "oson",
+  "question": "Ma’nodosh so‘zlar nima deyiladi?",
+  "options": [
+   "Omonimlar",
+   "Paronimlar",
+   "Antonimlar",
+   "Sinonimlar"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "oson",
+  "question": "Zid ma’noli so‘zlar nima deyiladi?",
+  "options": [
+   "Sinonimlar",
+   "Antonimlar",
+   "Paronimlar",
+   "Omonimlar"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "oson",
+  "question": "«Tez» so‘zining antonimi qaysi?",
+  "options": [
+   "darhol",
+   "chaqqon",
+   "shoshilinch",
+   "sekin"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "orta",
+  "question": "Shakli bir, ma’nosi har xil so‘zlar nima deyiladi?",
+  "options": [
+   "Antonimlar",
+   "Paronimlar",
+   "Omonimlar",
+   "Sinonimlar"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "orta",
+  "question": "Qaysi gapda «o‘t» so‘zi «olov» ma’nosida?",
+  "options": [
+   "Uyda o‘t yonib turibdi.",
+   "Safdan o‘t, ukam.",
+   "Dalada o‘t o‘sib yotibdi.",
+   "Sigir o‘t yemoqda."
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "orta",
+  "question": "«Tez» so‘zining sinonimi qaysi?",
+  "options": [
+   "og‘ir",
+   "sekin",
+   "past",
+   "chaqqon"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "orta",
+  "question": "Xalq donoligini ixcham, o‘gitli shaklda ifodalovchi so‘z birikmasi nima deyiladi?",
+  "options": [
+   "Ertak",
+   "Doston",
+   "Maqol",
+   "Topishmoq"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "orta",
+  "question": "Qaysi qatorda faqat sinonimlar berilgan?",
+  "options": [
+   "go‘zal, chiroyli, ko‘rkam",
+   "issiq, sovuq, iliq",
+   "katta, kichik, uzun",
+   "yaxshi, yomon, zo‘r"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "orta",
+  "question": "Qaysi juftlik antonim?",
+  "options": [
+   "katta – ulkan",
+   "yorug‘ – qorong‘u",
+   "chiroyli – go‘zal",
+   "yorug‘ – ravshan"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "orta",
+  "question": "Frazeologik birikma nima?",
+  "options": [
+   "Yangi yasalgan so‘z",
+   "Bir so‘zdan iborat ibora",
+   "Ko‘chma ma’noli turg‘un birikma",
+   "Gapning bir bo‘lagi"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "orta",
+  "question": "«Qo‘li ochiq» iborasi nimani bildiradi?",
+  "options": [
+   "Saxiy",
+   "Qo‘rqoq",
+   "Kasal",
+   "Dangasa"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "orta",
+  "question": "«Og‘zi bo‘sh» iborasi qanday odamni bildiradi?",
+  "options": [
+   "Kam gapiradigan",
+   "Sirni saqlay olmaydigan",
+   "Kasal",
+   "Och qolgan"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "orta",
+  "question": "So‘zning o‘z, asl ma’nosi nima deyiladi?",
+  "options": [
+   "Shaxsiy ma’no",
+   "Qo‘shimcha ma’no",
+   "Ko‘chma ma’no",
+   "To‘g‘ri ma’no"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "qiyin",
+  "question": "Paronimlar qanday so‘zlar?",
+  "options": [
+   "Shakli bir, ma’nosi har xil so‘zlar",
+   "Talaffuzi o‘xshash, ma’nosi har xil so‘zlar",
+   "Ma’nosi o‘xshash so‘zlar",
+   "Ma’nosi qarama-qarshi so‘zlar"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "qiyin",
+  "question": "Eskirib, iste’moldan chiqqan so‘zlar nima deyiladi?",
+  "options": [
+   "Terminlar",
+   "Dialektizmlar",
+   "Arxaizmlar",
+   "Neologizmlar"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "qiyin",
+  "question": "Tilda yangi paydo bo‘lgan so‘zlar nima deyiladi?",
+  "options": [
+   "Neologizmlar",
+   "Arxaizmlar",
+   "Paronimlar",
+   "Omonimlar"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "qiyin",
+  "question": "Faqat ma’lum hududda ishlatiladigan so‘zlar nima deyiladi?",
+  "options": [
+   "Arxaizmlar",
+   "Terminlar",
+   "Neologizmlar",
+   "Dialektal (shevaga oid) so‘zlar"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "qiyin",
+  "question": "Fan yoki kasb sohasidagi aniq tushunchani bildiruvchi so‘z nima deyiladi?",
+  "options": [
+   "Termin",
+   "Sinonim",
+   "Dialektizm",
+   "Frazeologizm"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "qiyin",
+  "question": "Qaysi gapda «ko‘z» so‘zi ko‘chma ma’noda ishlatilgan?",
+  "options": [
+   "Ko‘zoynak ko‘zga taqiladi.",
+   "Bu masalaga ko‘z yumib bo‘lmaydi.",
+   "Bolaning ko‘zi og‘ridi.",
+   "U ko‘zini ochdi."
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "qiyin",
+  "question": "Qaysi so‘z omonim bo‘la oladi (ot — hayvon va ot — ism)?",
+  "options": [
+   "kitob",
+   "qalam",
+   "ot",
+   "daftar"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "qiyin",
+  "question": "Qaysi qatorda faqat antonim juftliklari berilgan?",
+  "options": [
+   "katta – ulkan, yaxshi – yaxshiroq",
+   "keng – katta, ochiq – ravshan",
+   "tor – kichik, yopiq – berk",
+   "keng – tor, ochiq – yopiq"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "qiyin",
+  "question": "«Tilga olmoq» iborasining ma’nosi qaysi?",
+  "options": [
+   "Eslab o‘tmoq, zikr qilmoq",
+   "Yig‘lamoq",
+   "Tilini kesmoq",
+   "Gapirishdan to‘xtamoq"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Ona tili",
+  "emoji": "🇺🇿",
+  "topic": "Leksika va ma’no",
+  "level": "qiyin",
+  "question": "«Boshi osmonga yetdi» iborasining ma’nosi qaysi?",
+  "options": [
+   "Juda charchadi",
+   "Juda xursand bo‘ldi",
+   "Juda g‘azablandi",
+   "Baland bo‘yli bo‘ldi"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "oson",
+  "question": "Kompyuterning «miyasi» hisoblangan qurilma qaysi?",
+  "options": [
+   "Monitor",
+   "Sichqoncha",
+   "Klaviatura",
+   "Protsessor"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "oson",
+  "question": "Axborotni ekranga chiqaruvchi qurilma qaysi?",
+  "options": [
+   "Skaner",
+   "Klaviatura",
+   "Monitor",
+   "Sichqoncha"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "oson",
+  "question": "Matn kiritish uchun qaysi qurilma ishlatiladi?",
+  "options": [
+   "Klaviatura",
+   "Karnay",
+   "Monitor",
+   "Printer"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "oson",
+  "question": "Axborotni qog‘ozga chiqaruvchi qurilma qaysi?",
+  "options": [
+   "Mikrofon",
+   "Printer",
+   "Monitor",
+   "Skaner"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "oson",
+  "question": "Kursorni boshqaruvchi qurilma qaysi?",
+  "options": [
+   "Monitor",
+   "Printer",
+   "Karnay",
+   "Sichqoncha"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "oson",
+  "question": "Tovushni chiqaruvchi qurilma qaysi?",
+  "options": [
+   "Skaner",
+   "Mikrofon",
+   "Karnay",
+   "Klaviatura"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "oson",
+  "question": "Rasm yoki hujjatni kompyuterga kiritadigan qurilma qaysi?",
+  "options": [
+   "Printer",
+   "Karnay",
+   "Skaner",
+   "Monitor"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "oson",
+  "question": "Axborotning eng kichik birligi qaysi?",
+  "options": [
+   "Bit",
+   "Kilobayt",
+   "Bayt",
+   "Megabayt"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "oson",
+  "question": "1 bayt nechta bitga teng?",
+  "options": [
+   "4",
+   "8",
+   "16",
+   "10"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "oson",
+  "question": "Informatika fani nimani o‘rganadi?",
+  "options": [
+   "Faqat chizmachilikni",
+   "Faqat jonivorlar hayotini",
+   "Faqat til qoidalarini",
+   "Axborotni qayta ishlash va uzatishni"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "orta",
+  "question": "1 kilobayt necha baytga teng?",
+  "options": [
+   "512",
+   "100",
+   "1000",
+   "1024"
+  ],
+  "correct": 3,
+  "explanation": "Maktab darsliklarida 1 KB = 1024 bayt."
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "orta",
+  "question": "1 megabayt nechta kilobaytga teng?",
+  "options": [
+   "1024",
+   "1000 bayt",
+   "8",
+   "100"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "orta",
+  "question": "Kompyuter o‘chirilganda ma’lumotni saqlab qoladigan qurilma qaysi?",
+  "options": [
+   "Monitor",
+   "Qattiq disk",
+   "Videokarta",
+   "Operativ xotira (RAM)"
+  ],
+  "correct": 1,
+  "explanation": "RAM o‘chganda tozalanadi."
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "orta",
+  "question": "RAM nimani bildiradi?",
+  "options": [
+   "Videokarta",
+   "Elektr manbai",
+   "Operativ xotira",
+   "Qattiq disk"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "orta",
+  "question": "Operatsion tizim nima?",
+  "options": [
+   "Faqat antivirus",
+   "Kompyuterning korpusi",
+   "Kompyuter ishini boshqaruvchi asosiy dastur",
+   "Faqat o‘yin dasturi"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "orta",
+  "question": "Qaysi biri operatsion tizim?",
+  "options": [
+   "Chrome",
+   "Windows",
+   "Word",
+   "Excel"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "orta",
+  "question": "Qaysi dastur matn muharriri?",
+  "options": [
+   "Excel",
+   "Windows",
+   "Paint",
+   "Microsoft Word"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "orta",
+  "question": "Jadval bilan ishlash uchun qaysi dastur mo‘ljallangan?",
+  "options": [
+   "Microsoft Excel",
+   "Paint",
+   "Word",
+   "Notepad"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "orta",
+  "question": "Taqdimot (slayd) yaratish uchun qaysi dastur ishlatiladi?",
+  "options": [
+   "Paint",
+   "Excel",
+   "PowerPoint",
+   "Notepad"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "orta",
+  "question": "«.txt» kengaytmali fayl qanday fayl?",
+  "options": [
+   "Matn fayli",
+   "Video fayl",
+   "Audio fayl",
+   "Rasm fayli"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "qiyin",
+  "question": "Ikkilik sanoq sistemasidagi 101 soni o‘nlik sistemada nechaga teng?",
+  "options": [
+   "6",
+   "5",
+   "3",
+   "7"
+  ],
+  "correct": 1,
+  "explanation": "1·4 + 0·2 + 1·1 = 5."
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "qiyin",
+  "question": "Ikkilikdagi 1010 soni o‘nlikda nechaga teng?",
+  "options": [
+   "5",
+   "12",
+   "8",
+   "10"
+  ],
+  "correct": 3,
+  "explanation": "8 + 2 = 10."
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "qiyin",
+  "question": "O‘nlikdagi 7 soni ikkilik sistemada qanday yoziladi?",
+  "options": [
+   "111",
+   "110",
+   "101",
+   "1000"
+  ],
+  "correct": 0,
+  "explanation": "4 + 2 + 1 = 7."
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "qiyin",
+  "question": "O‘nlikdagi 8 soni ikkilik sistemada qanday yoziladi?",
+  "options": [
+   "1001",
+   "1000",
+   "111",
+   "100"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "qiyin",
+  "question": "2 gigabayt necha megabaytga teng?",
+  "options": [
+   "4096",
+   "2000",
+   "1024",
+   "2048"
+  ],
+  "correct": 3,
+  "explanation": "2 · 1024 = 2048."
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "qiyin",
+  "question": "Quyidagilardan qaysi biri eng katta hajm birligi?",
+  "options": [
+   "Gigabayt",
+   "Megabayt",
+   "Terabayt",
+   "Kilobayt"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "qiyin",
+  "question": "CPU qisqartmasi nimani bildiradi?",
+  "options": [
+   "Markaziy protsessor",
+   "Quvvat bloki",
+   "Videokarta",
+   "Operativ xotira"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "qiyin",
+  "question": "Qaysi kengaytma odatda bajariladigan dasturga tegishli?",
+  "options": [
+   ".mp3",
+   ".exe",
+   ".jpg",
+   ".txt"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "qiyin",
+  "question": "ASCII jadvali nimani kodlaydi?",
+  "options": [
+   "Faqat raqamlarni",
+   "Tovushlarni",
+   "Belgilarni",
+   "Ranglarni"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Kompyuter asoslari",
+  "level": "qiyin",
+  "question": "3 bit yordamida nechta turli qiymatni kodlash mumkin?",
+  "options": [
+   "9",
+   "6",
+   "3",
+   "8"
+  ],
+  "correct": 3,
+  "explanation": "2³ = 8."
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "oson",
+  "question": "Internet nima?",
+  "options": [
+   "Dasturlash tili",
+   "Butun dunyo kompyuter tarmoqlarining birlashmasi",
+   "Bitta kompyuter",
+   "Printer turi"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "oson",
+  "question": "Internetdagi saytlarni ko‘rish uchun qaysi dastur ishlatiladi?",
+  "options": [
+   "Brauzer",
+   "Printer",
+   "Skaner",
+   "Monitor"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "oson",
+  "question": "Qaysi biri brauzer?",
+  "options": [
+   "Word",
+   "Paint",
+   "Google Chrome",
+   "Windows"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "oson",
+  "question": "Qaysi biri qidiruv tizimi?",
+  "options": [
+   "Word",
+   "Paint",
+   "Excel",
+   "Google"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "oson",
+  "question": "Elektron pochta manzilida qaysi belgi albatta bo‘ladi?",
+  "options": [
+   "@",
+   "#",
+   "$",
+   "%"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "oson",
+  "question": "Parol nima uchun kerak?",
+  "options": [
+   "Tezlikni oshirish uchun",
+   "Rasm chizish uchun",
+   "Chiroyli ko‘rinish uchun",
+   "Hisobni himoya qilish uchun"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "oson",
+  "question": "Qaysi parol eng kuchli?",
+  "options": [
+   "Tug‘ilgan yilingiz",
+   "Harf, raqam va belgilar aralash, uzun parol",
+   "12345",
+   "Faqat ismingiz"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "oson",
+  "question": "Parolni kimga aytish mumkin?",
+  "options": [
+   "Hammaga",
+   "Notanishlarga",
+   "Hech kimga",
+   "Do‘stlarga"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "oson",
+  "question": "Kompyuter virusi nima?",
+  "options": [
+   "Monitor qismi",
+   "Brauzer turi",
+   "Foydali o‘yin",
+   "Zarar yetkazuvchi zararli dastur"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "oson",
+  "question": "Virusdan himoya qiluvchi dastur qaysi?",
+  "options": [
+   "Paint",
+   "Skaner",
+   "Antivirus",
+   "Brauzer"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "orta",
+  "question": "WWW qisqartmasi nimani bildiradi?",
+  "options": [
+   "World Wide Wire",
+   "World Wide Web",
+   "Wide World Web",
+   "Web World Window"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "orta",
+  "question": "URL nima?",
+  "options": [
+   "Veb-sahifaning internetdagi manzili",
+   "Parol turi",
+   "Antivirus nomi",
+   "Fayl turi"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "orta",
+  "question": "Wi-Fi nima?",
+  "options": [
+   "Printer turi",
+   "Qattiq disk turi",
+   "Simsiz tarmoq texnologiyasi",
+   "Dasturlash tili"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "orta",
+  "question": "Fishing (phishing) nima?",
+  "options": [
+   "Antivirus turi",
+   "Aldov yo‘li bilan maxfiy ma’lumotni qo‘lga kiritish",
+   "Tezlikni oshirish usuli",
+   "Baliq ovlash dasturi"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "orta",
+  "question": "Notanish odam yuborgan havolaga kirish kerakmi?",
+  "options": [
+   "Yo‘q, xavfli bo‘lishi mumkin",
+   "Ha, har doim",
+   "Ha, parol bilan",
+   "Faqat kechasi"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "orta",
+  "question": "Ikki bosqichli autentifikatsiya nima?",
+  "options": [
+   "Parolni ikki marta yozish",
+   "Ikkita brauzer ishlatish",
+   "Ikkita antivirus o‘rnatish",
+   "Kirishda paroldan tashqari qo‘shimcha tasdiqlash"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "orta",
+  "question": "Spam nima?",
+  "options": [
+   "Fayl turi",
+   "Antivirus dasturi",
+   "So‘ralmagan ommaviy xabarlar",
+   "Tarmoq kabeli"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "orta",
+  "question": "«HTTPS» dagi «S» harfi nimani bildiradi?",
+  "options": [
+   "Server",
+   "Secure (xavfsiz)",
+   "Site",
+   "Speed"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "orta",
+  "question": "Qaysi biri ijtimoiy tarmoq?",
+  "options": [
+   "Instagram",
+   "Paint",
+   "Word",
+   "Excel"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "orta",
+  "question": "Shaxsiy ma’lumotlarni internetda qanday e’lon qilish kerak?",
+  "options": [
+   "Manzilni hammaga aytish",
+   "Hammasini e’lon qilish",
+   "Parolni ham yozish",
+   "Ehtiyotkorlik bilan, keraksiz bo‘lsa e’lon qilmaslik"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "qiyin",
+  "question": "IP-manzil nima?",
+  "options": [
+   "Dasturlash tili",
+   "Brauzer nomi",
+   "Tarmoqdagi qurilmaning noyob raqamli manzili",
+   "Parol turi"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "qiyin",
+  "question": "DNS ning vazifasi nima?",
+  "options": [
+   "Domen nomini IP-manzilga aylantirish",
+   "Viruslarni o‘chirish",
+   "Parolni shifrlash",
+   "Fayllarni siqish"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "qiyin",
+  "question": "Veb-sahifalarni uzatishda qaysi protokol ishlatiladi?",
+  "options": [
+   "SMTP",
+   "HTTP",
+   "FTP",
+   "POP3"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "qiyin",
+  "question": "Elektron pochta yuborishda qaysi protokol ishlatiladi?",
+  "options": [
+   "FTP",
+   "HTTP",
+   "HTML",
+   "SMTP"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "qiyin",
+  "question": "HTML nima?",
+  "options": [
+   "Veb-sahifalarni belgilash tili",
+   "Antivirus",
+   "Qidiruv tizimi",
+   "Operatsion tizim"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "qiyin",
+  "question": "Shifrlash (kriptografiya) maqsadi nima?",
+  "options": [
+   "Rasmni chiroyli qilish",
+   "Tezlikni oshirish",
+   "Faylni kichraytirish",
+   "Ma’lumotni ruxsatsiz o‘qishdan himoyalash"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "qiyin",
+  "question": "Brandmauer (firewall) vazifasi nima?",
+  "options": [
+   "Rasm chizish",
+   "Tovush yozish",
+   "Tarmoq trafigini nazorat qilib himoyalash",
+   "Matn yozish"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "qiyin",
+  "question": "Troyan dasturi qanday ishlaydi?",
+  "options": [
+   "Operatsion tizimni yangilaydi",
+   "Foydali ko‘rinib, yashirincha zarar yetkazadi",
+   "Faqat antivirus vazifasini bajaradi",
+   "Brauzerni tezlashtiradi"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "qiyin",
+  "question": "Qaysi zararli dastur tarmoq orqali o‘zini o‘zi ko‘paytiradi?",
+  "options": [
+   "Qidiruv tizimi",
+   "Antivirus",
+   "Kompyuter qurti (worm)",
+   "Brauzer"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Internet va xavfsizlik",
+  "level": "qiyin",
+  "question": "Bulutli saqlash (cloud) nima?",
+  "options": [
+   "Ma’lumotni internetdagi serverlarda saqlash",
+   "Qog‘ozga chop etish",
+   "Monitorda ko‘rsatish",
+   "Faqat diskda saqlash"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "oson",
+  "question": "Algoritm nima?",
+  "options": [
+   "Brauzer",
+   "Kompyuterning qismi",
+   "Parol turi",
+   "Masalani yechish uchun ketma-ket aniq buyruqlar"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "oson",
+  "question": "Algoritmni grafik tasvirlash usuli qaysi?",
+  "options": [
+   "Antivirus",
+   "Blok-sxema",
+   "Qidiruv tizimi",
+   "Parol"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "oson",
+  "question": "Dasturlash tili nima?",
+  "options": [
+   "Brauzer",
+   "Printer turi",
+   "Kompyuterga buyruq berish uchun til",
+   "Parol"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "oson",
+  "question": "Qaysi biri dasturlash tili?",
+  "options": [
+   "Word",
+   "Python",
+   "Paint",
+   "Excel"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "oson",
+  "question": "Dastur nima?",
+  "options": [
+   "Monitor turi",
+   "Qurilma",
+   "Sichqoncha",
+   "Kompyuter bajaradigan buyruqlar ketma-ketligi"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "oson",
+  "question": "Python’da ekranga chiqarish buyrug‘i qaysi?",
+  "options": [
+   "print()",
+   "input()",
+   "len()",
+   "int()"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "oson",
+  "question": "Python’da ma’lumot kiritish buyrug‘i qaysi?",
+  "options": [
+   "print()",
+   "input()",
+   "len()",
+   "range()"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "oson",
+  "question": "print(2 + 3) ekranga nimani chiqaradi?",
+  "options": [
+   "6",
+   "2+3",
+   "23",
+   "5"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "oson",
+  "question": "Blok-sxemada boshlanish va tugash belgisi qaysi shakl?",
+  "options": [
+   "Uchburchak",
+   "To‘rtburchak",
+   "Oval",
+   "Romb"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "oson",
+  "question": "Blok-sxemada shart (tanlov) belgisi qaysi shakl?",
+  "options": [
+   "Romb",
+   "To‘rtburchak",
+   "Doira",
+   "Oval"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "orta",
+  "question": "Algoritm turlari: chiziqli, tarmoqlanuvchi va qaysi?",
+  "options": [
+   "Elektron",
+   "Tovushli",
+   "Rangli",
+   "Takrorlanuvchi (siklik)"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "orta",
+  "question": "Python’da «if» nima uchun ishlatiladi?",
+  "options": [
+   "Sonlarni qo‘shish uchun",
+   "Ekranni tozalash uchun",
+   "Shartni tekshirib, tarmoqlanish uchun",
+   "Faylni o‘chirish uchun"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "orta",
+  "question": "«for» sikli nima uchun ishlatiladi?",
+  "options": [
+   "Amalni takrorlash uchun",
+   "Ekranni o‘chirish uchun",
+   "Fayl nomini o‘zgartirish uchun",
+   "Faqat shart tekshirish uchun"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "orta",
+  "question": "Python’da o‘zgaruvchi nima?",
+  "options": [
+   "Operator belgisi",
+   "Qiymat saqlovchi nomlangan xotira joyi",
+   "Faqat son turi",
+   "Dastur xatosi"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "orta",
+  "question": "x = 5; y = x + 2; print(y) natijasi nima?",
+  "options": [
+   "7",
+   "52",
+   "2",
+   "5"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "orta",
+  "question": "Python’da izoh (kommentariy) qaysi belgi bilan boshlanadi?",
+  "options": [
+   "--",
+   "#",
+   "//",
+   "/*"
+  ],
+  "correct": 1,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "orta",
+  "question": "Python’da butun son turi qaysi?",
+  "options": [
+   "float",
+   "str",
+   "bool",
+   "int"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "orta",
+  "question": "Python’da matn turi qaysi?",
+  "options": [
+   "bool",
+   "float",
+   "str",
+   "int"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "orta",
+  "question": "print(len('salom')) natijasi nima?",
+  "options": [
+   "1",
+   "4",
+   "5",
+   "6"
+  ],
+  "correct": 2,
+  "explanation": "«salom» — 5 ta harf."
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "orta",
+  "question": "for i in range(3): print(i) qaysi sonlarni chiqaradi?",
+  "options": [
+   "1, 2, 3",
+   "0, 1, 2, 3",
+   "1, 2",
+   "0, 1, 2"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "qiyin",
+  "question": "Quyidagilardan qaysi biri algoritmning xossasi?",
+  "options": [
+   "Chekliligi (natijaviyligi)",
+   "Rangliligi",
+   "Ovozliligi",
+   "Elektr quvvati"
+  ],
+  "correct": 0,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "qiyin",
+  "question": "print(10 // 3) natijasi nima?",
+  "options": [
+   "1",
+   "3",
+   "3.33",
+   "4"
+  ],
+  "correct": 1,
+  "explanation": "«//» — butun qismli bo‘lish."
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "qiyin",
+  "question": "print(10 % 3) natijasi nima?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "0"
+  ],
+  "correct": 1,
+  "explanation": "«%» — bo‘lishdan qoldiq."
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "qiyin",
+  "question": "print(2 ** 4) natijasi nima?",
+  "options": [
+   "16",
+   "6",
+   "24",
+   "8"
+  ],
+  "correct": 0,
+  "explanation": "«**» — darajaga oshirish."
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "qiyin",
+  "question": "print('5' + '3') natijasi nima?",
+  "options": [
+   "35",
+   "15",
+   "53",
+   "8"
+  ],
+  "correct": 2,
+  "explanation": "Matnlar qo‘shilganda birlashadi."
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "qiyin",
+  "question": "print(int('7') + 3) natijasi nima?",
+  "options": [
+   "73",
+   "7",
+   "Xato chiqadi",
+   "10"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "qiyin",
+  "question": "while sikli qachon to‘xtaydi?",
+  "options": [
+   "Hech qachon to‘xtamaydi",
+   "Shart rost bo‘lganda",
+   "Shart yolg‘on (False) bo‘lganda",
+   "Bir marta bajarilgach"
+  ],
+  "correct": 2,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "qiyin",
+  "question": "for i in range(1, 4): print(i) — nechta marta chop etadi?",
+  "options": [
+   "3",
+   "1",
+   "4",
+   "2"
+  ],
+  "correct": 0,
+  "explanation": "1, 2, 3."
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "qiyin",
+  "question": "x = 10; agar x > 5 bo‘lsa «A», aks holda «B» chiqarilsa, natija nima?",
+  "options": [
+   "AB",
+   "Hech narsa",
+   "B",
+   "A"
+  ],
+  "correct": 3,
+  "explanation": ""
+ },
+ {
+  "subject": "Informatika",
+  "emoji": "💻",
+  "topic": "Algoritm va dasturlash",
+  "level": "qiyin",
+  "question": "1 dan 5 gacha bo‘lgan sonlar yig‘indisi nechaga teng?",
+  "options": [
+   "20",
+   "15",
+   "10",
+   "14"
+  ],
+  "correct": 1,
+  "explanation": "1+2+3+4+5 = 15."
+ }
+]

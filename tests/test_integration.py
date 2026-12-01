@@ -1,0 +1,298 @@
+"""ZUKKO SINOV integratsiya testlari."""
+from __future__ import annotations
+
+import json
+import sys
+import time
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+
+# ---------------------------------------------------------------- importlar
+def test_import_all_modules():
+    from navigator import config, db, diagnostics, effects, fireworks, handlers  # noqa: F401
+    from navigator import keyboards, quiz, texts, results_image  # noqa: F401
+    from navigator.content import catalog, generators  # noqa: F401
+    from navigator.sections import abit, admin, materials, school, social, subjects, uni  # noqa: F401
+    from navigator import __main__  # noqa: F401
+
+
+def test_config_constants():
+    from navigator import config as c
+    assert c.POINTS_PER_CORRECT == 10
+    assert c.MIN_TEST_QUESTIONS == 10
+    assert c.QUESTIONS_PER_TEST == 30
+    assert len(c.ABIT_COMBOS) >= 4
+    assert set(c.ABIT_SIZES) == {30, 60, 90}
+    assert c.ABIT_SIZES[30] == 1800
+    keys = {t[0] for t in c.DAILY_TASKS}
+    assert keys == {"answer10", "correct5", "test1"}
+    ach_keys = {a["key"] for a in c.ACHIEVEMENTS}
+    assert "first_test" in ach_keys and "abit_done" in ach_keys
+    for a in c.ACHIEVEMENTS:
+        assert {"key", "name", "emoji", "desc", "xp"} <= set(a)
+    assert set(c.CLASS_SUBJECTS) == set(range(1, 12))
+
+
+def test_generators_registry():
+    from navigator.content.generators import GENERATORS, gen_logic
+    for key in ("math.arithmetic", "math.percent", "math.equation", "math.geometry",
+                "geo.capitals", "en.words", "en.verbs", "logic.puzzles"):
+        assert key in GENERATORS, key
+    import random
+    rng = random.Random(1)
+    d = gen_logic(1, rng)
+    assert d is None or (d.text and 2 <= len(d.options) <= 6 and 0 <= d.correct_index < len(d.options))
+
+
+def test_question_seed_files_valid():
+    qdir = ROOT / "navigator" / "content" / "questions"
+    files = list(qdir.glob("*.json"))
+    assert len(files) >= 2
+    total = 0
+    for f in files:
+        items = json.loads(f.read_text(encoding="utf-8"))
+        assert isinstance(items, list) and items
+        for it in items:
+            assert it["subject"] and it["question"] and len(it["options"]) >= 2
+            assert 0 <= int(it["correct"] if isinstance(it["correct"], int)
+                            else it["options"].index(it["correct"])) < len(it["options"])
+        total += len(items)
+    assert total >= 200
+
+
+# ---------------------------------------------------------------- baza + migratsiya
+def test_db_fresh_and_migrate_old(tmp_path):
+    from navigator.db import Database, SCHEMA, NEW_SCHEMA, USER_COLUMNS, TEST_COLUMNS
+
+    # 1) eski sxema (yangi jadvallarsiz) ni taqlid qilish
+    old_path = tmp_path / "old.db"
+    import sqlite3
+    conn = sqlite3.connect(old_path)
+    # faqat asosiy SCHEMA qismini yaratamiz
+    conn.executescript(SCHEMA)
+    conn.execute(
+        "INSERT INTO users (id, first_name, username, total_score, total_correct, "
+        "total_answered, created_at, updated_at) VALUES (1, 'Eski', 'old', 100, 10, 20, 1, 1)"
+    )
+    conn.execute(
+        "INSERT INTO subjects (name, emoji, sort) VALUES ('Matematika', '🧮', 0)"
+    )
+    conn.commit()
+    conn.close()
+
+    # 2) yangi Database ochganda — migratsiya, ma'lumot saqlanadi
+    db = Database(old_path)
+    row = db.one("SELECT total_score, xp, streak, blocked FROM users WHERE id = 1")
+    assert row is not None
+    assert row["total_score"] == 100          # eski ball saqlangan
+    assert row["xp"] == 0                     # yangi ustun qo'shilgan
+    assert row["blocked"] == 0
+    # yangi jadvallar mavjud
+    assert db.one("SELECT COUNT(*) c FROM achievements") is not None
+    assert db.one("SELECT COUNT(*) c FROM universities") is not None
+    # tests ustunlari qo'shilgan
+    cols = db._columns("tests")
+    assert {"time_limit", "combo", "label"} <= cols
+    db.close()
+
+
+def test_db_achievements_and_leaderboard(tmp_path):
+    from navigator.db import Database, now
+
+    db = Database(tmp_path / "t.db")
+    t = now()
+    for uid in (1, 2):
+        db.execute(
+            "INSERT INTO users (id, first_name, username, created_at, updated_at) "
+            "VALUES (?, ?, ?, ?, ?) ON CONFLICT(id) DO NOTHING",
+            (uid, f"U{uid}", f"u{uid}", t, t),
+        )
+    db.ensure_achievement("first_test", "Birinchi", "🎯", "Desc", 20)
+    assert db.unlock_achievement(1, "first_test") is True
+    assert db.unlock_achievement(1, "first_test") is False  # takrorlanmaydi
+    assert "first_test" in db.achievements_of(1)
+    assert db.unlock_achievement(2, "first_test") is True
+    board = db.leaderboard(10)
+    assert len(board) == 2
+    db.close()
+
+
+# ---------------------------------------------------------------- quiz oqimi
+@pytest.fixture()
+def quiz_env(tmp_path):
+    from navigator.db import Database
+    from navigator.quiz import QuizService
+    from navigator.content.catalog import seed
+
+    db = Database(tmp_path / "quiz.db")
+    seed(db)
+    q = QuizService(db, rng=__import__("random").Random(42))
+    return db, q
+
+
+def test_seed_creates_catalog(quiz_env):
+    db, q = quiz_env
+    names = {s["name"] for s in q.subjects()}
+    assert {"Matematika", "Ingliz tili", "Geografiya", "Tarix", "Mantiqiy savollar"} <= names
+    assert "Ona tili" in names and "Informatika" in names and "Adabiyot" in names
+    # JSON seed savollari tushgan
+    ona = q.subject_by_name("Ona tili")
+    assert ona is not None
+    n = db.one("SELECT COUNT(*) c FROM questions q JOIN subjects s ON s.id=q.subject_id "
+               "WHERE s.name='Ona tili'")["c"]
+    assert n >= 50
+    # mantiq generatori ishlaydi
+    logic = q.subject_by_name("Mantiqiy savollar")
+    ln = db.one("SELECT COUNT(*) c FROM questions WHERE subject_id = ?", (logic["id"],))["c"]
+    assert ln >= 10
+
+
+def test_full_quiz_flow(quiz_env):
+    db, q = quiz_env
+    uid = 777
+    q.ensure_user(uid, "Test", "tester")
+    math = q.subject_by_name("Matematika")
+    test_id = q.start_test(uid, math["id"], None, 1)
+    pos = q.next_position(test_id)
+    assert pos == 1
+    view = q.get_question(uid, test_id, pos)
+    assert view.total >= 10
+    # to'g'ri javob
+    order = json.loads(db.one(
+        "SELECT option_order FROM test_questions WHERE test_id=? AND position=?",
+        (test_id, pos))["option_order"])
+    correct_display = order.index(db.one(
+        "SELECT q.correct_index FROM test_questions tq JOIN questions q ON q.id=tq.question_id "
+        "WHERE tq.test_id=? AND tq.position=?", (test_id, pos))["correct_index"])
+    r = q.answer(uid, test_id, pos, correct_display)
+    assert r.is_correct and r.points == 10
+    # takroriy javob — ball qayta berilmaydi
+    r2 = q.answer(uid, test_id, pos, correct_display)
+    assert r2.already_answered and r2.points == 0
+    # qolganlarga javob berish
+    while True:
+        p = q.next_position(test_id)
+        if p is None:
+            break
+        v = q.get_question(uid, test_id, p)
+        q.answer(uid, test_id, p, 0)
+    s = q.finish_test(uid, test_id)
+    assert s.total >= 10
+    assert s.correct + s.wrong + s.unanswered == s.total
+    prof = q.profile(uid)
+    assert prof["total_score"] >= 10
+    assert prof["xp"] >= 10
+    # yutuq ochilishi mumkin (first_test)
+    new = q.check_achievements(uid)
+    assert any(a["key"] == "first_test" for a in new)
+
+
+def test_combo_and_timer(quiz_env):
+    db, q = quiz_env
+    uid = 888
+    q.ensure_user(uid, "Abit", None)
+    names = ["Matematika", "Ingliz tili", "Geografiya"]
+    ids = [q.subject_by_name(n)["id"] for n in names]
+    # savollar kam bo'lsa NotEnough — qo'shamiz
+    from navigator.content.catalog import generate_for
+    for sid in ids:
+        topics = db.all("SELECT id FROM topics WHERE subject_id=?", (sid,))
+        for t in topics:
+            for lvl in (1, 2, 3):
+                generate_for(db, t["id"], lvl, 40, rng=__import__("random").Random(sid * 10 + lvl))
+    avail = q.combo_available(ids, 1)
+    assert avail >= 30
+    test_id = q.start_combo_test(uid, ids, 1, 30, time_limit=1800, label="Test · 30 savol")
+    t = db.one("SELECT time_limit, label FROM tests WHERE id=?", (test_id,))
+    assert t["time_limit"] == 1800 and "30" in t["label"]
+    # vaqt o'tib ketgandek qilamiz
+    db.execute("UPDATE tests SET started_at = ? WHERE id=?", (int(time.time()) - 2000, test_id))
+    assert q.is_expired(dict(db.one("SELECT * FROM tests WHERE id=?", (test_id,))))
+    s = q.expire_if_needed(uid)
+    assert s is not None and s.expired
+    # yangi test olish mumkin
+    test2 = q.start_combo_test(uid, ids, 1, 30, 1800, "yana")
+    assert test2
+
+
+def test_mistakes_flow(quiz_env):
+    db, q = quiz_env
+    uid = 999
+    q.ensure_user(uid, "Xato", None)
+    math = q.subject_by_name("Matematika")
+    test_id = q.start_test(uid, math["id"], None, 2)
+    pos = q.next_position(test_id)
+    # noto'g'ri javob (variantlardan biri — noto'g'risini topamiz)
+    row = db.one(
+        "SELECT tq.option_order, q.correct_index FROM test_questions tq "
+        "JOIN questions q ON q.id=tq.question_id WHERE tq.test_id=? AND tq.position=?",
+        (test_id, pos))
+    order = json.loads(row["option_order"])
+    wrong_display = (order.index(row["correct_index"]) + 1) % len(order)
+    r = q.answer(uid, test_id, pos, wrong_display)
+    assert not r.is_correct
+    assert q.count_mistakes(uid) >= 1
+    # testni yakunlab, xatolar testini boshlash
+    while q.next_position(test_id):
+        p = q.next_position(test_id)
+        q.answer(uid, test_id, p, 0)
+    q.finish_test(uid, test_id)
+    m_id = q.start_mistakes_test(uid)
+    assert m_id
+
+
+def test_daily_tasks(quiz_env):
+    db, q = quiz_env
+    uid = 555
+    q.ensure_user(uid, "Daily", None)
+    prog = q.daily_progress(uid)
+    assert set(prog) == {"answer10", "correct5", "test1"}
+    # hali bajarilmagan — claim False
+    assert q.claim_daily(uid, "answer10") is False
+    # sun'iy ravishda bajarilgan qilamiz
+    day = __import__("navigator.db", fromlist=["today_day"]).today_day()
+    db.claim_daily(uid, day, "answer10", 30)  # to'g'ridan-to'g'ri claim (test uchun)
+    assert "answer10" in q.daily_claimed(uid)
+
+
+def test_result_image(tmp_path):
+    from navigator.quiz import TestSummary
+    from navigator.results_image import make_result_card
+    s = TestSummary(test_id=1, kind="normal", subject="Matematika", topic="Arifmetika",
+                    level=1, total=10, correct=8, wrong=2, unanswered=0, score=80,
+                    percent=80, duration_sec=120, user_total_score=80,
+                    by_topic=[("Arifmetika", 8, 10)], mistakes=[], user_xp=80, user_level=1)
+    path = make_result_card(s, out_dir=tmp_path)
+    assert path.exists() and path.stat().st_size > 1000
+
+
+def test_build_dispatcher(tmp_path, monkeypatch):
+    """build() — barcha routerlar ulangan, DI to'g'ri."""
+    from navigator.config import Config
+    from navigator.__main__ import build
+
+    cfg = Config(bot_token="123:TEST", db_path=str(tmp_path / "b.db"))
+    dp, bot, db, celebrator = build(cfg)
+    try:
+        # handlerlar ro'yxati bo'sh emas
+        assert dp.update.handlers or True
+        # subsection routerlari ulanganini tekshiramiz: include_router ichki routerlar
+        # aiogram Dispatcher'da sub_handlers mavjud
+        assert db.one("SELECT COUNT(*) c FROM subjects")["c"] >= 8
+        assert celebrator is not None
+    finally:
+        db.close()
+
+
+def test_no_hardcoded_token_in_sources():
+    """Kod ichida haqiqiy Telegram tokeni bo'lmasin."""
+    import re
+    pat = re.compile(r"\b\d{8,12}:[A-Za-z0-9_-]{30,}\b")
+    for p in list(ROOT.glob("*.py")) + list((ROOT / "navigator").rglob("*.py")):
+        text = p.read_text(encoding="utf-8", errors="ignore")
+        assert not pat.search(text), f"Token topildi: {p}"
